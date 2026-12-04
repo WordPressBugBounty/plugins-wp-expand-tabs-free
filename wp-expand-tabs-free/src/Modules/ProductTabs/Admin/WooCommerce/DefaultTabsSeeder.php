@@ -51,9 +51,9 @@ class DefaultTabsSeeder {
 		global $wpdb;
 
 		$default_tabs = array(
-			'description'            => 'Description',
-			'additional_information' => 'Additional Information',
-			'reviews'                => 'Reviews',
+			'description'            => __( 'Description', 'wp-expand-tabs-free' ),
+			'additional_information' => __( 'Additional Information', 'wp-expand-tabs-free' ),
+			'reviews'                => __( 'Reviews', 'wp-expand-tabs-free' ),
 		);
 
 		// Get all existing slugs in one query.

@@ -58,10 +58,22 @@ class Plugin {
 	 * @since    2.0.0
 	 */
 	public function __construct() {
+		$this->set_locale();
 		$this->load_dependencies();
 		$this->register_admin_services();
 		$this->load_modules();
 		$this->load_shared_assets();
+	}
+
+	/**
+	 * Register the bundled languages directory for the plugin text domain.
+	 *
+	 * Only records the path; translations load just in time on first use.
+	 *
+	 * @access   private
+	 */
+	private function set_locale() {
+		load_plugin_textdomain( 'wp-expand-tabs-free', false, dirname( Constants::basename() ) . '/languages' );
 	}
 
 	/**

@@ -85,7 +85,7 @@ class General {
 					array(
 						'id'         => 'product_tabs_alignemnt',
 						'type'       => 'image_select',
-						'title'      => __( 'Tabs Alignemnt', 'wp-expand-tabs-free' ),
+						'title'      => __( 'Tabs Alignment', 'wp-expand-tabs-free' ),
 						'options'    => array(
 							'left'          => array(
 								'image'       => Constants::product_tabs_url() . 'Admin/Assets/img/product-tabs-alignment/tab_left.svg',
@@ -131,7 +131,7 @@ class General {
 						'title_info' => sprintf(
 							'<div class="wptabspro-info-label">%1$s</div>%2$s ',
 							__( 'AutoPlay Delay Time', 'wp-expand-tabs-free' ),
-							__( 'Set autoplay delay or interval time. The amount of time to delay between automatically cycling a weather item. e.g. 1000 milliseconds(ms) = 1 second.', 'wp-expand-tabs-free' )
+							__( 'Set autoplay delay or interval time. The amount of time to delay between automatically cycling to the next tab. e.g. 1000 milliseconds(ms) = 1 second.', 'wp-expand-tabs-free' )
 						),
 						'unit'       => 'ms',
 						'min'        => 1000,
@@ -164,7 +164,7 @@ class General {
 						'ignore_db'  => true,
 						'class'      => 'only_pro_fixed_height',
 						'title'      => __( 'Content Height', 'wp-expand-tabs-free' ),
-						'title_help' => '<div class="wptabspro-img-tag"><img src="' . Constants::cs_framework_assets() . 'images/help-visuals/content-height.svg" alt="Content Height"></div><div class="wptabspro-info-label"> ' . __( 'Content Height', 'wp-expand-tabs-free' ) . '</div><a class="wptabspro-open-docs" href="https://wptabs.com/docs/style/display-settings/" target="_blank">Open Docs</a><a class="wptabspro-open-live-demo" href="https://wptabs.com/tabs-fixed-content-height/" target="_blank">Live Demo</a>',
+						'title_help' => '<div class="wptabspro-img-tag"><img src="' . Constants::cs_framework_assets() . 'images/help-visuals/content-height.svg" alt="Content Height"></div><div class="wptabspro-info-label"> ' . __( 'Content Height', 'wp-expand-tabs-free' ) . '</div><a class="wptabspro-open-docs" href="https://wptabs.com/docs/style/display-settings/" target="_blank">' . __( 'Open Docs', 'wp-expand-tabs-free' ) . '</a><a class="wptabspro-open-live-demo" href="https://wptabs.com/tabs-fixed-content-height/" target="_blank">' . __( 'Live Demo', 'wp-expand-tabs-free' ) . '</a>',
 
 						'options'    => array(
 							'auto'   => __( 'Auto', 'wp-expand-tabs-free' ),

@@ -38,8 +38,7 @@ class WooTabsGroup {
 						'content' => sprintf(
 							// translators: %s is the link to the Woo Product Tabs generator page.
 							__(
-								'⚠️ Note: We\'ve introduced a new and powerful %s feature that gives you full control to create and 	customize individual tabs per product — with advanced options, flexible layouts, and complete content freedom.
-							Your existing Woo Tabs Group settings will continue to work as before. However, we recommend switching to the new Woo Product Tabs style to take advantage of all the new capabilities.',
+								'⚠️ Note: We\'ve introduced a new and powerful %s feature that gives you full control to create and customize individual tabs per product — with advanced options, flexible layouts, and complete content freedom. Your existing Woo Tabs Group settings will continue to work as before. However, we recommend switching to the new Woo Product Tabs style to take advantage of all the new capabilities.',
 								'wp-expand-tabs-free'
 							),
 							'<a href="' . esc_url( admin_url( 'edit.php?post_type=sp_products_tabs' ) ) . '" target="_blank" rel="noopener noreferrer">' . __( 'Woo Product Tabs', 'wp-expand-tabs-free' ) . '</a>'

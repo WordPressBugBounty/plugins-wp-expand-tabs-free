@@ -70,7 +70,7 @@ class ProductTabsCPT {
 			'not_found_in_trash' => esc_html__( 'No tabs found in trash.', 'wp-expand-tabs-free' ),
 			'parent_item_colon'  => esc_html__( 'Parent Item:', 'wp-expand-tabs-free' ),
 			'menu_name'          => esc_html__( 'Product Tabs', 'wp-expand-tabs-free' ),
-			'all_items'          => esc_html__( 'Product Tabs', 'wp-expand-tabs-free' ) . '<span class="sp-tabs-menu-new-indicator" style="color: #f18200;font-size: 9px; padding-left: 3px;">' . esc_html__( ' NEW!', 'wp-expand-tabs-free' ) . '</span>',
+			'all_items'          => esc_html__( 'Product Tabs', 'wp-expand-tabs-free' ) . '<span class="sp-tabs-menu-new-indicator" style="color: #f18200;font-size: 9px; padding-left: 3px;"> ' . esc_html__( 'NEW!', 'wp-expand-tabs-free' ) . '</span>',
 		);
 
 		$args = array(
@@ -82,6 +82,8 @@ class ProductTabsCPT {
 			'show_in_menu'        => 'edit.php?post_type=sp_wp_tabs', // This is the key line!
 			'show_in_admin_bar'   => false,
 			'capability_type'     => 'post',
+			'map_meta_cap'        => true,
+			'capabilities'        => array( 'create_posts' => $capability ),
 			'rewrite'             => false,
 			'query_var'           => false,
 			'supports'            => array( 'page-attributes' ),

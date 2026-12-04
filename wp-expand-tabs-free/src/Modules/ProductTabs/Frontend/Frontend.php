@@ -139,6 +139,7 @@ class Frontend {
 		$args = array(
 			'post_type'              => 'sp_products_tabs',
 			'post_status'            => 'publish',
+			'has_password'           => false, // A product tab has no password form, so protected tabs are left out.
 			'ignore_sticky_posts'    => true,
 			'posts_per_page'         => -1,
 			'orderby'                => 'menu_order',
@@ -377,7 +378,11 @@ class Frontend {
 			return;
 		}
 
-		$tab_id     = $this->tab_post_ids[ $key ];
+		$tab_id = $this->tab_post_ids[ $key ];
+		if ( post_password_required( $tab_id ) ) {
+			return;
+		}
+
 		$_tabs_data = get_post_meta( $tab_id, 'sptpro_woo_product_tabs_settings', true );
 		$tab_type   = isset( $_tabs_data['tabs_content_type'] ) ? $_tabs_data['tabs_content_type'] : 'content';
 

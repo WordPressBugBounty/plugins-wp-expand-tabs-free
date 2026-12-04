@@ -142,6 +142,13 @@ if ( $is_horizontal_layout ) {
 			$horizontal_aligment_value
 		);
 	}
+
+	// Tabs wrap onto more rows when they don't fit; space the rows like the tabs.
+	$sptpro_dynamic_style .= sprintf(
+		'#sp-wp-tabs-wrapper_%d.sp-tab__lay-default > ul { row-gap: %dpx; }',
+		(int) $post_id,
+		(int) $sptpro_margin_between_tabs
+	);
 } elseif ( 'vertical-right' === $sptpro_tabs_layout ) {
 	$vertical_alignment_value = isset( $vertical_map[ $sptpro_tabs_vertical_alignment ] ) ? $vertical_map[ $sptpro_tabs_vertical_alignment ] : 'flex-start';
 

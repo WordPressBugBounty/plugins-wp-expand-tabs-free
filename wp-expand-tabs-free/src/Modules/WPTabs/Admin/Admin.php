@@ -143,7 +143,7 @@ class Admin {
 				foreach ( $values as $value ) {
 					if ( is_serialized( $value ) ) {
 						// If the value is serialized, we need to unserialize it.
-						$value = unserialize( $value, array( 'allowed_classes' => false ) );
+						$value = unserialize( $value, array( 'allowed_classes' => false ) ); // phpcs:ignore WordPress.PHP.DiscouragedPHPFunctions.serialize_unserialize -- allowed_classes false blocks object injection.
 					}
 					$value = wp_slash( $value );
 					add_post_meta( $new_post_id, $key, $value );
@@ -154,7 +154,8 @@ class Admin {
 
 			exit;
 		} else {
-			wp_die( esc_html__( 'Tabs creation failed, could not find original tabs: ', 'wp-expand-tabs-free' ) . esc_html( $post_id ) );
+			/* translators: %s: original tab group ID. */
+			wp_die( esc_html( sprintf( __( 'Tabs creation failed, could not find original tabs: %s', 'wp-expand-tabs-free' ), $post_id ) ) );
 		}
 	}
 

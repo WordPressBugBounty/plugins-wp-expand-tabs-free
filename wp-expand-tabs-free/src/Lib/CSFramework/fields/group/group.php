@@ -148,8 +148,8 @@ if ( ! class_exists( 'SP_WP_TABS_Field_group' ) ) {
 
 				echo '</div>';
 
-				echo '<div class="wptabspro-cloneable-alert wptabspro-cloneable-max">' . esc_html__( 'You can not add more than', 'wp-expand-tabs-free' ) . ' ' . esc_attr( $args['max'] ) . '</div>';
-				echo '<div class="wptabspro-cloneable-alert wptabspro-cloneable-min">' . esc_html__( 'You can not remove less than', 'wp-expand-tabs-free' ) . ' ' . esc_attr( $args['min'] ) . '</div>';
+				echo '<div class="wptabspro-cloneable-alert wptabspro-cloneable-max">' . esc_html( sprintf( /* translators: %s: maximum number of items. */ __( 'You can not add more than %s', 'wp-expand-tabs-free' ), $args['max'] ) ) . '</div>';
+				echo '<div class="wptabspro-cloneable-alert wptabspro-cloneable-min">' . esc_html( sprintf( /* translators: %s: minimum number of items. */ __( 'You can not remove less than %s', 'wp-expand-tabs-free' ), $args['min'] ) ) . '</div>';
 
 				echo '<a href="#" class="button button-primary wptabspro-cloneable-add">' . wp_kses_post( $args['button_title'] ) . '</a>';
 

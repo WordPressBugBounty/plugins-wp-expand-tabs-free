@@ -74,8 +74,12 @@ class TabMeta {
 						'class'       => 'sp_product_tabs_content_type full-width pro-preset-style',
 						'type'        => 'image_select',
 						'title'       => __( 'Tab Content Type', 'wp-expand-tabs-free' ),
-						'title_video' => '<div class="wptabspro-img-tag"><video autoplay loop muted playsinline><source src="' . plugin_dir_url( __DIR__ ) . 'partials/models/assets/images/tab-content-type.webm" type="video/webm"></video></div><div class="wcgs-info-label">' . esc_html__( 'Access More Powerful Tab Content Types in', 'wp-expand-tabs-free' ) . '
-                        <a href="' . esc_url( Constants::PRO_LINK ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Pro!', 'wp-expand-tabs-free' ) . '</a></div>',
+						'title_video' => '<div class="wptabspro-img-tag"><video autoplay loop muted playsinline><source src="' . plugin_dir_url( __DIR__ ) . 'partials/models/assets/images/tab-content-type.webm" type="video/webm"></video></div><div class="wcgs-info-label">' . sprintf(
+							/* translators: 1: opening "Pro!" link tag, 2: closing link tag. */
+							esc_html__( 'Access More Powerful Tab Content Types in %1$sPro!%2$s', 'wp-expand-tabs-free' ),
+							'<a href="' . esc_url( Constants::PRO_LINK ) . '" target="_blank" rel="noopener noreferrer">',
+							'</a>'
+						) . '</div>',
 						'options'     => array(
 							'content'   => array(
 								'icon'        => 'icon-content',
@@ -121,11 +125,12 @@ class TabMeta {
 							'best_sell' => __( 'Best Selling (Pro)', 'wp-expand-tabs-free' ),
 						),
 						'desc'       => sprintf(
-							// translators: %s is the link to the Woo Product Tabs generator page.
-							__( 'Hide WooCommerce default related products %s.', 'wp-expand-tabs-free' ),
+							/* translators: 1: opening link tag to the Advanced settings page, 2: closing link tag. */
+							__( 'Hide WooCommerce default related products %1$shere%2$s.', 'wp-expand-tabs-free' ),
 							'<a href="' . esc_url(
 								admin_url( 'edit.php?post_type=sp_wp_tabs&page=tab_advanced' )
-							) . '" target="_blank" rel="noopener noreferrer">' . __( 'here', 'wp-expand-tabs-free' ) . '</a>'
+							) . '" target="_blank" rel="noopener noreferrer">',
+							'</a>'
 						),
 						'default'    => 'latest',
 						'dependency' => array( 'tabs_content_type', '==', 'products' ),

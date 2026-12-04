@@ -126,7 +126,8 @@ registerBlockType("sp-wp-tabs-pro/shortcode", {
               escapeHTML(__("Smart Tabs", "wp-expand-tabs-free"))
             ),
             el("div", { className: "components-placeholder__instructions" },
-              escapeHTML(__("No shortcode found. ", "wp-expand-tabs-free")),
+              escapeHTML(__("No shortcode found.", "wp-expand-tabs-free")),
+              " ",
               el("a", { href: escapeAttribute(sp_tab_free_gb_block.link) },
                 escapeHTML(__("Create a shortcode now!", "wp-expand-tabs-free"))
               )

@@ -3024,7 +3024,7 @@
           link.href = window.URL.createObjectURL(blob);
           link.download = "wp-tabs-export-" + eap_time + ".json";
           link.click();
-          $('.wptabspro-form-result.wptabspro-form-success').text('Exported successfully!').show();
+          $('.wptabspro-form-result.wptabspro-form-success').text(window.wptabspro_vars.i18n.exported_success).show();
           setTimeout(function () {
             $('.wptabspro-form-result.wptabspro-form-success').hide().text('');
             $('.tabs_post_ids select').val('').trigger('chosen:updated');
@@ -3032,7 +3032,7 @@
         }
       });
     } else {
-      $('.wptabspro-form-result.wptabspro-form-success').text('No tabs group selected.').show();
+      $('.wptabspro-form-result.wptabspro-form-success').text(window.wptabspro_vars.i18n.no_tabs_selected).show();
       setTimeout(function () {
         $('.wptabspro-form-result.wptabspro-form-success').hide().text('');
       }, 3000);
@@ -3063,7 +3063,7 @@
             unSanitize,
           },
           success: function (resp) {
-            $('.wptabspro-form-result.wptabspro-form-success').text('Imported successfully!').show();
+            $('.wptabspro-form-result.wptabspro-form-success').text(window.wptabspro_vars.i18n.imported_success).show();
             $this.prop('disabled', false).css('opacity', '1').text(button_text);
             setTimeout(function () {
               $('.wptabspro-form-result.wptabspro-form-success').hide().text('');
@@ -3076,7 +3076,7 @@
             }, 2000);
           },
           error: function (error) {
-            $('.wptabspro-form-result.wptabspro-form-success').text('Something went wrong!').addClass('wptabspro-import-warning').show();
+            $('.wptabspro-form-result.wptabspro-form-success').text(window.wptabspro_vars.i18n.something_wrong).addClass('wptabspro-import-warning').show();
             setTimeout(function () {
               $this.prop('disabled', false).css('opacity', '1').text(button_text);
               $('.wptabspro-form-result.wptabspro-form-success').hide().removeClass('wptabspro-import-warning').text('');
@@ -3086,7 +3086,7 @@
         });
       }
     } else {
-      $('.wptabspro-form-result.wptabspro-form-success').text('No exported json file chosen.').show();
+      $('.wptabspro-form-result.wptabspro-form-success').text(window.wptabspro_vars.i18n.no_json_chosen).show();
       setTimeout(function () {
         $('.wptabspro-form-result.wptabspro-form-success').hide().text('');
       }, 3000);
@@ -3152,11 +3152,11 @@
   $(document).on('keyup change', '.sp_wp_tabs_page_tabs_settings #wptabspro-form,.sp-woo_product_tabs__options #wptabspro-form', function (e) {
     e.preventDefault();
     var $button = $(this).find('.wptabspro-save');
-    $button.css({ "background-color": "#00C263", "pointer-events": "initial" }).val('Save Settings');
+    $button.css({ "background-color": "#00C263", "pointer-events": "initial" }).val(window.wptabspro_vars.i18n.save_settings);
   });
   $('.sp_wp_tabs_page_tabs_settings .wptabspro-save,.sp-woo_product_tabs__options .wptabspro-save').on('click', function (e) {
     e.preventDefault();
-    $(this).css({ "background-color": "#C5C5C6", "pointer-events": "none" }).val('Changes Saved');
+    $(this).css({ "background-color": "#C5C5C6", "pointer-events": "none" }).val(window.wptabspro_vars.i18n.changes_saved);
   })
 
   /**
@@ -3201,7 +3201,7 @@
           nonce: wptabspro_vars.tabs_order_nonce,
         }, function (response) {
           if (!response.success) {
-            alert('Order saving failed.');
+            alert(window.wptabspro_vars.i18n.order_save_failed);
           }
         });
       }
@@ -3246,7 +3246,7 @@
 
       // Display tab enable/disable message.
       showNotificationMessage(
-        newState === 'enabled' ? 'Tab enabled successfully' : 'Tab disabled successfully',
+        newState === 'enabled' ? window.wptabspro_vars.i18n.tab_enabled : window.wptabspro_vars.i18n.tab_disabled,
         2000
       );
 

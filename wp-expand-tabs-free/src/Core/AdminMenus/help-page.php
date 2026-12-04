@@ -27,10 +27,11 @@ use ShapedPlugin\SmartTabsFree\Shared\DependencyChecker;
 		<p>
 		<?php
 			printf(
-				/* translators: %1$s is the plugin name in bold, %2$s is the upgrade link in bold */
-				esc_html__( 'You’re currently using %1$s. To access additional features, consider %2$s', 'wp-expand-tabs-free' ),
+				/* translators: 1: plugin name in bold, 2: opening upgrade link and bold tags, 3: closing bold and link tags. */
+				esc_html__( 'You’re currently using %1$s. To access additional features, consider %2$supgrading to Pro!%3$s', 'wp-expand-tabs-free' ),
 				'<b>' . esc_html__( 'Smart Tabs Lite', 'wp-expand-tabs-free' ) . '</b>',
-				'<a target="_blank" href="' . esc_url( Constants::PRO_LINK ) . '" ><b>' . esc_html__( 'upgrading to Pro!', 'wp-expand-tabs-free' ) . '</b></a>'
+				'<a target="_blank" href="' . esc_url( Constants::PRO_LINK ) . '" ><b>',
+				'</b></a>'
 			);
 			?>
 		🚀</p>
@@ -44,7 +45,7 @@ use ShapedPlugin\SmartTabsFree\Shared\DependencyChecker;
 			</div>
 			<div class="sptabs-header-logo-shape">
 
-				<img src="<?php echo esc_url( Constants::help_page_assets() . 'img/smart-tabs-logo.svg' ); ?>" alt="">
+				<img src="<?php echo esc_url( Constants::cs_framework_assets() . 'images/smart-tabs-logo.svg' ); ?>" alt="">
 			</div>
 		</div>
 		<div class="sptabs-header-nav">
@@ -74,12 +75,12 @@ use ShapedPlugin\SmartTabsFree\Shared\DependencyChecker;
 						<?php
 						if ( DependencyChecker::is_woocommerce_active() ) {
 							?>
-							<li><a class='sptabs-medium-btn' href="<?php echo esc_url( home_url( '/' ) . 'wp-admin/edit.php?post_type=sp_products_tabs' ); ?>">Add Product Tabs</a></li>
-							<b class="sptabs-separator-or">Or</b>
+							<li><a class='sptabs-medium-btn' href="<?php echo esc_url( home_url( '/' ) . 'wp-admin/edit.php?post_type=sp_products_tabs' ); ?>"><?php esc_html_e( 'Add Product Tabs', 'wp-expand-tabs-free' ); ?></a></li>
+							<b class="sptabs-separator-or"><?php esc_html_e( 'Or', 'wp-expand-tabs-free' ); ?></b>
 							<?php
 						}
 						?>
-						<li class='sptabs-create-tab-group'><a class='sptabs-medium-btn' href="<?php echo esc_url( home_url( '/' ) . 'wp-admin/edit.php?post_type=sp_wp_tabs' ); ?>">Create Tab Group</a></li>
+						<li class='sptabs-create-tab-group'><a class='sptabs-medium-btn' href="<?php echo esc_url( home_url( '/' ) . 'wp-admin/edit.php?post_type=sp_wp_tabs' ); ?>"><?php esc_html_e( 'Create Tab Group', 'wp-expand-tabs-free' ); ?></a></li>
 						<li><a target="_blank" class='sptabs-medium-btn arrow-btn' href="https://wptabs.com/"><?php esc_html_e( 'Explore Smart Tabs', 'wp-expand-tabs-free' ); ?> <i class="sptabs-icon-button-arrow-icon"></i></a></li>
 					</ul>
 				</div>
@@ -89,14 +90,14 @@ use ShapedPlugin\SmartTabsFree\Shared\DependencyChecker;
 							<h4><i class="sptabs-icon-doc-icon"></i> <?php esc_html_e( 'Documentation', 'wp-expand-tabs-free' ); ?></h4>
 						</div>
 						<span class='sptabs-normal-paragraph'><?php esc_html_e( 'Explore Smart Tabs plugin capabilities in our enriched documentation.', 'wp-expand-tabs-free' ); ?></span>
-						<a target="_blank" class='sptabs-small-btn' href="https://wptabs.com/docs/">Browse Now</a>
+						<a target="_blank" class='sptabs-small-btn' href="https://wptabs.com/docs/"><?php esc_html_e( 'Browse Now', 'wp-expand-tabs-free' ); ?></a>
 					</div>
 					<div class="sptabs-start-page-sidebar-info-box">
 						<div class="sptabs-info-box-title">
 							<h4><i class="sptabs-icon-support"></i> <?php esc_html_e( 'Technical Support', 'wp-expand-tabs-free' ); ?></h4>
 						</div>
 						<span class='sptabs-normal-paragraph'><?php esc_html_e( 'For personalized assistance, reach out to our skilled support team for prompt help.', 'wp-expand-tabs-free' ); ?></span>
-						<a target="_blank" class='sptabs-small-btn' href="https://shapedplugin.com/create-new-ticket/"><?php esc_html_e( 'Ask Now', 'wp-expand-tabs-free' ); ?></a>
+						<a target="_blank" class='sptabs-small-btn' href="https://wordpress.org/support/plugin/wp-expand-tabs-free/"><?php esc_html_e( 'Ask Now', 'wp-expand-tabs-free' ); ?></a>
 					</div>
 					<div class="sptabs-start-page-sidebar-info-box">
 						<div class="sptabs-info-box-title">
@@ -334,7 +335,7 @@ use ShapedPlugin\SmartTabsFree\Shared\DependencyChecker;
 						</li>
 						<li class='sptabs-body'>
 							<span class='sptabs-title'><?php esc_html_e( 'Flexible Content Types (Text, Image & Video Gallery)', 'wp-expand-tabs-free' ); ?></span>
-							<span class='sptabs-free'><b>Text Only</b></span>
+							<span class='sptabs-free'><b><?php esc_html_e( 'Text Only', 'wp-expand-tabs-free' ); ?></b></span>
 							<span class='sptabs-pro sptabs-check-icon'></span>
 						</li>
 						<li class='sptabs-body'>
@@ -385,8 +386,8 @@ use ShapedPlugin\SmartTabsFree\Shared\DependencyChecker;
 
 						<li class='sptabs-body'>
 							<span class='sptabs-title'><?php esc_html_e( 'Tab Triggers (Click, Mouseover, AutoPlay)', 'wp-expand-tabs-free' ); ?></span>
-							<span class='sptabs-free'><b>2 types</b></span>
-							<span class='sptabs-pro'><b>3 types</b></span>
+							<span class='sptabs-free'><b><?php /* translators: %s: number of types. */ echo esc_html( sprintf( _n( '%s type', '%s types', 2, 'wp-expand-tabs-free' ), number_format_i18n( 2 ) ) ); ?></b></span>
+							<span class='sptabs-pro'><b><?php /* translators: %s: number of types. */ echo esc_html( sprintf( _n( '%s type', '%s types', 3, 'wp-expand-tabs-free' ), number_format_i18n( 3 ) ) ); ?></b></span>
 						</li>
 						<li class='sptabs-body'>
 							<span class='sptabs-title'><?php esc_html_e( 'Custom Tab Open by Default 🔥', 'wp-expand-tabs-free' ); ?></span>
@@ -465,7 +466,10 @@ use ShapedPlugin\SmartTabsFree\Shared\DependencyChecker;
 					<div class="sptabs-upgrade-to-pro-btn">
 						<div class="sptabs-action-btn">
 							<a target="_blank" href="<?php echo esc_url( Constants::PRO_LINK ); ?>" class='sptabs-big-btn'><?php esc_html_e( 'Upgrade to Pro Now!', 'wp-expand-tabs-free' ); ?></a>
-							<span class='sptabs-small-paragraph'><?php esc_html_e( '14-Day No-Questions-Asked', 'wp-expand-tabs-free' ); ?> <a target="_blank" href="https://shapedplugin.com/refund-policy/"><?php esc_html_e( 'Refund Policy', 'wp-expand-tabs-free' ); ?></a></span>
+							<span class='sptabs-small-paragraph'><?php
+							/* translators: 1: opening "Refund Policy" link tag, 2: closing link tag. */
+							printf( esc_html__( '14-Day No-Questions-Asked %1$sRefund Policy%2$s', 'wp-expand-tabs-free' ), '<a target="_blank" href="https://shapedplugin.com/refund-policy/">', '</a>' );
+							?></span>
 						</div>
 						<a target="_blank" href="https://wptabs.com" class='sptabs-big-btn-border'><?php esc_html_e( 'See All Features', 'wp-expand-tabs-free' ); ?></a>
 						<a target="_blank" href="https://wptabs.com/horizontal-tabs/" class='sptabs-big-btn-border sptabs-pro-live-demo'><?php esc_html_e( 'Pro Live Demo', 'wp-expand-tabs-free' ); ?></a>

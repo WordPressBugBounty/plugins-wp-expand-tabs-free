@@ -16,6 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 use ShapedPlugin\SmartTabsFree\Modules\ProductTabs\TabHelper;
+use ShapedPlugin\SmartTabsFree\Modules\WPTabs\Frontend\Shortcode;
 use ShapedPlugin\SmartTabsFree\Shared\SettingsHelper;
 
 /**
@@ -81,6 +82,10 @@ class DeprecatedTabGroup {
 					}
 
 					foreach ( $sptpro_woo_tab_shortcode_ids as $key => $sptpro_woo_tab_shortcode_id ) {
+						// Same gate as the shortcode, block and widgets: only published, unprotected tab groups (or ones the viewer may read).
+						if ( 'sp_wp_tabs' !== get_post_type( $sptpro_woo_tab_shortcode_id ) || ! Shortcode::is_viewable( $sptpro_woo_tab_shortcode_id ) ) {
+							continue;
+						}
 						$sptpro_data_src = get_post_meta( $sptpro_woo_tab_shortcode_id, 'sp_tab_source_options', true );
 						$sptpro_tab_type = ( isset( $sptpro_data_src['sptpro_tab_type'] ) ? $sptpro_data_src['sptpro_tab_type'] : '' );
 						$sptpro_data_src = isset( $sptpro_data_src['sptpro_content_source'] ) ? $sptpro_data_src['sptpro_content_source'] : '';

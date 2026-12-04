@@ -177,7 +177,7 @@ class ImportExport {
 							$value = str_replace( '{#ID#}', $new_tabs_id, $value );
 							if ( is_serialized( $value ) ) {
 								// If the value is serialized, we need to unserialize it.
-								$value = unserialize( $value, array( 'allowed_classes' => false ) );
+								$value = unserialize( $value, array( 'allowed_classes' => false ) ); // phpcs:ignore WordPress.PHP.DiscouragedPHPFunctions.serialize_unserialize -- allowed_classes false blocks object injection.
 							}
 							$sanitize_value = $this->sanitize_and_collect_metabox_data( $key, $value );
 

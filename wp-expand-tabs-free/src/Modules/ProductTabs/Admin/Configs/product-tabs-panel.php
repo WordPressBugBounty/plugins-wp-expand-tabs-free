@@ -124,8 +124,8 @@ foreach ( $all_tabs as $tab_id ) {
 	echo '</div>';
 	echo '<div class="sp-product-tabs-notice">
 	<div class="wptabspro-notice wptabspro-notice-normal">
-	Want to add custom tab content types, such as Image Gallery, Videos, FAQs, Downloads, Map, or Forms — and override/edit them per product?
-	<a href="https://wptabs.com/pricing/?ref=1" target="_blank"><b>Upgrade to Pro!</b></a>
+	' . esc_html__( 'Want to add custom tab content types, such as Image Gallery, Videos, FAQs, Downloads, Map, or Forms — and override/edit them per product?', 'wp-expand-tabs-free' ) . '
+	<a href="https://wptabs.com/pricing/?ref=1" target="_blank"><b>' . esc_html__( 'Upgrade to Pro!', 'wp-expand-tabs-free' ) . '</b></a>
 	</div>
 	<div class="clear"></div>
 	</div>';

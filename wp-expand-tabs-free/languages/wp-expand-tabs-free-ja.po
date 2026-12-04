@@ -1,0 +1,3433 @@
+# Copyright (C) 2026 ShapedPlugin LLC
+# This file is distributed under the GPL-2.0+.
+msgid ""
+msgstr ""
+"Project-Id-Version: Smart Tabs – Custom Product Tabs for WooCommerce & Tabs Builder 3.1.9\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wp-expand-tabs-free\n"
+"POT-Creation-Date: 2026-11-17T04:23:15+00:00\n"
+"PO-Revision-Date: 2026-11-17T00:00:00+00:00\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: support@shapedplugin.com\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: wp-expand-tabs-free\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. Plugin Name of the plugin
+#: plugin-main.php
+msgid "Smart Tabs – Custom Product Tabs for WooCommerce & Tabs Builder"
+msgstr "Smart Tabs – WooCommerce 用カスタム商品タブ & タブビルダー"
+
+#. Plugin URI of the plugin
+#: plugin-main.php
+msgid "https://wptabs.com/?ref=1"
+msgstr "https://wptabs.com/?ref=1"
+
+#. Description of the plugin
+#: plugin-main.php
+msgid "Smart Tabs (formerly WP Tabs) is a powerful, highly customizable plugin to build and manage WooCommerce Product Tabs and WordPress Tabs — perfect for store owners, agencies, and developers alike."
+msgstr "Smart Tabs (旧 WP Tabs) は、WooCommerce の商品タブと WordPress のタブを作成・管理できる、強力で高度にカスタマイズ可能なプラグインです。ストアオーナー、制作会社、開発者に最適です。"
+
+#. Author of the plugin
+#: plugin-main.php
+msgid "ShapedPlugin LLC"
+msgstr "ShapedPlugin LLC"
+
+#. Author URI of the plugin
+#: plugin-main.php
+msgid "https://shapedplugin.com/"
+msgstr "https://shapedplugin.com/"
+
+#: src/Core/AdminMenus/AdminMenus.php:108
+#: src/Core/AdminMenus/AdminMenus.php:115 src/Core/AdminMenus/help-page.php:654
+#: src/Core/AdminMenus/help-page.php:655
+#: src/Integration/ElementorAddons/Widgets/ShortcodeWidget.php:55
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:37
+#: src/Modules/WPTabs/Admin/Configs/Metabox.php:67
+#: src/Modules/WPTabs/Admin/TabsPostType.php:50
+#: src/Integration/GutenbergBlock/build/index.js:1
+#: src/Integration/GutenbergBlock/src/index.js:26
+#: src/Integration/GutenbergBlock/src/index.js:126
+#: src/Integration/GutenbergBlock/src/index.js:157
+msgid "Smart Tabs"
+msgstr "Smart Tabs"
+
+#: src/Core/AdminMenus/AdminMenus.php:109 src/Core/AdminMenus/help-page.php:56
+msgid "Recommended"
+msgstr "おすすめ"
+
+#: src/Core/AdminMenus/AdminMenus.php:116
+msgid "Lite vs Pro"
+msgstr "Lite と Pro の比較"
+
+#: src/Core/AdminMenus/AdminMenus.php:122
+msgid "Smart Tabs Help"
+msgstr "Smart Tabs ヘルプ"
+
+#: src/Core/AdminMenus/AdminMenus.php:123
+#: src/Lib/CSFramework/fields/heading/heading.php:48
+msgid "Get Help"
+msgstr "ヘルプを見る"
+
+#: src/Core/AdminMenus/AdminMenus.php:133
+#: src/Core/AdminMenus/AdminMenus.php:136
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:582
+msgid "Upgrade to Pro"
+msgstr "Pro にアップグレード"
+
+#: src/Core/AdminMenus/AdminMenus.php:249
+msgid "Active"
+msgstr "有効"
+
+#: src/Core/AdminMenus/AdminMenus.php:254
+msgid "Activate"
+msgstr "有効化"
+
+#: src/Core/AdminMenus/AdminMenus.php:261
+msgid "Install Now"
+msgstr "今すぐインストール"
+
+#: src/Core/AdminMenus/AdminMenus.php:267
+msgid "More Details"
+msgstr "詳細情報"
+
+#. translators: %s: plugin author link.
+#: src/Core/AdminMenus/AdminMenus.php:276
+#, php-format
+msgid "By %s"
+msgstr "作成者: %s"
+
+#: src/Core/AdminMenus/AdminMenus.php:302
+msgid "Version:"
+msgstr "バージョン:"
+
+#. translators: %s: number of active installations.
+#: src/Core/AdminMenus/AdminMenus.php:313
+#, php-format
+msgid "%s+ Active Installations"
+msgstr "%s以上のアクティブインストール"
+
+#: src/Core/AdminMenus/AdminMenus.php:322
+msgid "Last Updated:"
+msgstr "最終更新:"
+
+#. translators: %s: human-readable time difference, e.g. "2 days".
+#: src/Core/AdminMenus/AdminMenus.php:325
+#, php-format
+msgid "%s ago"
+msgstr "%s前"
+
+#: src/Core/AdminMenus/AdminMenus.php:438
+#: src/Modules/WPTabs/Admin/Configs/Settings.php:40
+#: src/Modules/WPTabs/Admin/Configs/Settings.php:52
+msgid "Settings"
+msgstr "設定"
+
+#: src/Core/AdminMenus/AdminMenus.php:440
+msgid "Go Pro!"
+msgstr "Pro にアップグレード!"
+
+#. translators: 1: start strong tag, 2: close strong tag, 3: start a tag, 4: close a tag.
+#: src/Core/AdminMenus/AdminMenus.php:460
+#, php-format
+msgid "Enjoying %1$sSmart Tabs?%2$s Please rate us %3$sWordPress.org%4$s. Your positive feedback will help us grow more. Thank you! 😊"
+msgstr "%1$sSmart Tabs%2$s をお楽しみいただいていますか? %3$sWordPress.org%4$s で評価をお願いします。皆さまの高評価が私たちの成長につながります。ありがとうございます! 😊"
+
+#. translators: 1: plugin name in bold, 2: opening upgrade link and bold tags, 3: closing bold and link tags.
+#: src/Core/AdminMenus/help-page.php:31
+#, php-format
+msgid "You’re currently using %1$s. To access additional features, consider %2$supgrading to Pro!%3$s"
+msgstr "現在 %1$s をご利用中です。追加機能を利用するには、%2$sPro へのアップグレード%3$sをご検討ください!"
+
+#: src/Core/AdminMenus/help-page.php:32
+msgid "Smart Tabs Lite"
+msgstr "Smart Tabs Lite"
+
+#: src/Core/AdminMenus/help-page.php:55
+msgid "Get Started"
+msgstr "はじめに"
+
+#: src/Core/AdminMenus/help-page.php:57
+msgid "Lite Vs Pro"
+msgstr "Lite と Pro の比較"
+
+#: src/Core/AdminMenus/help-page.php:58
+msgid "About Us"
+msgstr "私たちについて"
+
+#: src/Core/AdminMenus/help-page.php:71
+msgid "Welcome to Smart Tabs!"
+msgstr "Smart Tabs へようこそ!"
+
+#: src/Core/AdminMenus/help-page.php:72
+msgid "Thank you for installing Smart Tabs! This video will help you get started with the plugin. Enjoy!"
+msgstr "Smart Tabs をインストールいただきありがとうございます!この動画でプラグインの使い方をご紹介します。お楽しみください!"
+
+#: src/Core/AdminMenus/help-page.php:78
+msgid "Add Product Tabs"
+msgstr "商品タブを追加"
+
+#: src/Core/AdminMenus/help-page.php:79
+msgid "Or"
+msgstr "または"
+
+#: src/Core/AdminMenus/help-page.php:83
+msgid "Create Tab Group"
+msgstr "タブグループを作成"
+
+#: src/Core/AdminMenus/help-page.php:84 src/Core/AdminMenus/help-page.php:575
+msgid "Explore Smart Tabs"
+msgstr "Smart Tabs を詳しく見る"
+
+#: src/Core/AdminMenus/help-page.php:90
+#: src/Lib/CSFramework/fields/heading/heading.php:48
+msgid "Documentation"
+msgstr "ドキュメント"
+
+#: src/Core/AdminMenus/help-page.php:92
+msgid "Explore Smart Tabs plugin capabilities in our enriched documentation."
+msgstr "充実したドキュメントで Smart Tabs プラグインの機能をご確認ください。"
+
+#: src/Core/AdminMenus/help-page.php:93
+msgid "Browse Now"
+msgstr "今すぐ見る"
+
+#: src/Core/AdminMenus/help-page.php:97
+msgid "Technical Support"
+msgstr "テクニカルサポート"
+
+#: src/Core/AdminMenus/help-page.php:99
+msgid "For personalized assistance, reach out to our skilled support team for prompt help."
+msgstr "個別のサポートが必要な場合は、経験豊富なサポートチームが迅速に対応します。"
+
+#: src/Core/AdminMenus/help-page.php:100
+msgid "Ask Now"
+msgstr "今すぐ質問"
+
+#: src/Core/AdminMenus/help-page.php:104
+msgid "Join The Community"
+msgstr "コミュニティに参加"
+
+#: src/Core/AdminMenus/help-page.php:106
+msgid "Join the official ShapedPlugin community to share your experiences, thoughts, and ideas."
+msgstr "ShapedPlugin 公式コミュニティに参加して、体験や考え、アイデアを共有しましょう。"
+
+#: src/Core/AdminMenus/help-page.php:107
+msgid "Join Now"
+msgstr "今すぐ参加"
+
+#: src/Core/AdminMenus/help-page.php:118
+msgid "Lite vs Pro Comparison"
+msgstr "Lite と Pro の比較"
+
+#: src/Core/AdminMenus/help-page.php:119 src/Core/AdminMenus/help-page.php:468
+msgid "Upgrade to Pro Now!"
+msgstr "今すぐ Pro にアップグレード!"
+
+#: src/Core/AdminMenus/help-page.php:125
+msgid "FEATURES"
+msgstr "機能"
+
+#: src/Core/AdminMenus/help-page.php:126
+msgid "Lite"
+msgstr "Lite"
+
+#: src/Core/AdminMenus/help-page.php:127
+msgid "PRO"
+msgstr "PRO"
+
+#: src/Core/AdminMenus/help-page.php:130
+msgid "WooCommerce Product Tabs"
+msgstr "WooCommerce 商品タブ"
+
+#: src/Core/AdminMenus/help-page.php:135
+msgid "Product Tab Layouts & Templates"
+msgstr "商品タブのレイアウトとテンプレート"
+
+#: src/Core/AdminMenus/help-page.php:141
+msgid "Vertical Tabs"
+msgstr "縦型タブ"
+
+#: src/Core/AdminMenus/help-page.php:147
+msgid "Accordion Layout 🔥"
+msgstr "アコーディオンレイアウト 🔥"
+
+#. translators: 1: opening strong tag, 2: closing strong tag, 3: 'more' link
+#: src/Core/AdminMenus/help-page.php:156
+#, php-format
+msgid "%1$sCustom Product Tab Types%2$s (Size Chart, Shipping, Image Gallery, Videos, FAQs, Forms, Downloads, Map/Location, and much more)"
+msgstr "%1$sカスタム商品タブの種類%2$s (サイズ表、配送、画像ギャラリー、動画、FAQ、フォーム、ダウンロード、地図/所在地など多数)"
+
+#: src/Core/AdminMenus/help-page.php:166
+msgid "Display a Tab for All Products"
+msgstr "すべての商品にタブを表示"
+
+#. translators: 1: opening strong tag, 2: closing strong tag
+#: src/Core/AdminMenus/help-page.php:175
+#, php-format
+msgid "Display a Tab for %1$sSpecific Products, Categories%2$s, or %3$sBrands%4$s 🔥"
+msgstr "%1$s特定の商品、カテゴリー%2$s、または %3$sブランド%4$s にタブを表示 🔥"
+
+#: src/Core/AdminMenus/help-page.php:188
+msgid "Exclude a Product Tab from Specific Products"
+msgstr "特定の商品から商品タブを除外"
+
+#. translators: 1: opening strong tag, 2: closing strong tag
+#: src/Core/AdminMenus/help-page.php:197
+#, php-format
+msgid "%1$sOverride/Edit%2$s Tab Content Per Product 🔥"
+msgstr "商品ごとにタブの内容を%1$s上書き/編集%2$s 🔥"
+
+#: src/Core/AdminMenus/help-page.php:208
+msgid "Custom Icons for Tab Names"
+msgstr "タブ名のカスタムアイコン"
+
+#. translators: 1: opening strong tag, 2: closing strong tag
+#: src/Core/AdminMenus/help-page.php:217
+#, php-format
+msgid "Tab Position: %1$sBelow Product Summary 🔥%2$s"
+msgstr "タブの位置: %1$s商品概要の下 🔥%2$s"
+
+#: src/Core/AdminMenus/help-page.php:228
+msgid "Tab Navigation Trigger (Click or Mouseover)"
+msgstr "タブ切り替えのトリガー (クリックまたはマウスオーバー)"
+
+#: src/Core/AdminMenus/help-page.php:233
+msgid "Custom Spacing Between Tabs"
+msgstr "タブ間のカスタム間隔"
+
+#: src/Core/AdminMenus/help-page.php:238
+msgid "Custom Tab Open by Default (Initial Tab Open) 🔥"
+msgstr "デフォルトで開くタブを指定 (初期表示タブ) 🔥"
+
+#: src/Core/AdminMenus/help-page.php:243 src/Core/AdminMenus/help-page.php:403
+msgid "Custom Height for Tab Content Area"
+msgstr "タブ内容エリアのカスタム高さ"
+
+#: src/Core/AdminMenus/help-page.php:248
+msgid "Multiple Tab Line Positions, Styles & Backgrounds"
+msgstr "タブラインの複数の位置、スタイル、背景"
+
+#: src/Core/AdminMenus/help-page.php:253
+msgid "Custom Space Between Tabs & Description"
+msgstr "タブと説明の間のカスタム間隔"
+
+#: src/Core/AdminMenus/help-page.php:260
+msgid "Horizontal Tabs Styles"
+msgstr "横型タブのスタイル"
+
+#: src/Core/AdminMenus/help-page.php:267
+msgid "Vertical Tabs Styles"
+msgstr "縦型タブのスタイル"
+
+#: src/Core/AdminMenus/help-page.php:275
+msgid "Add Image Gallery Tabs with Lightbox"
+msgstr "ライトボックス付き画像ギャラリータブを追加"
+
+#: src/Core/AdminMenus/help-page.php:281
+msgid "Add Video Gallery Tabs with Lightbox (Self-Hosted, YouTube, etc.)"
+msgstr "ライトボックス付き動画ギャラリータブを追加 (セルフホスト、YouTube など)"
+
+#: src/Core/AdminMenus/help-page.php:286
+msgid "Full Styling Controls – Highly Customizable"
+msgstr "充実したスタイル設定 – 高いカスタマイズ性"
+
+#: src/Core/AdminMenus/help-page.php:291
+msgid "Advanced Typography (1500+ Google Fonts)"
+msgstr "高度なタイポグラフィ (1500 以上の Google Fonts)"
+
+#: src/Core/AdminMenus/help-page.php:296
+msgid "Auto Switch Tabs to Accordion on Mobile 🔥"
+msgstr "モバイルでタブを自動的にアコーディオンに切り替え 🔥"
+
+#: src/Core/AdminMenus/help-page.php:301
+msgid "Custom Email Address for Contact Form Submissions"
+msgstr "お問い合わせフォーム送信先のカスタムメールアドレス"
+
+#: src/Core/AdminMenus/help-page.php:306
+msgid "Disable Default Tab Styles"
+msgstr "デフォルトのタブスタイルを無効化"
+
+#: src/Core/AdminMenus/help-page.php:311
+msgid "Rename Default WooCommerce Tabs (Description, Additional Info, Reviews)."
+msgstr "WooCommerce のデフォルトタブ (説明、追加情報、レビュー) の名前を変更。"
+
+#: src/Core/AdminMenus/help-page.php:316
+msgid "Replace Default Related Products with Custom, Specific, Best-Selling, or On-Sale Products."
+msgstr "デフォルトの関連商品を、カスタム、指定、ベストセラー、セール中の商品に置き換え。"
+
+#: src/Core/AdminMenus/help-page.php:322
+msgid "WordPress Tabs"
+msgstr "WordPress タブ"
+
+#: src/Core/AdminMenus/help-page.php:327
+msgid "Beautiful, Responsive Tab Layouts"
+msgstr "美しいレスポンシブなタブレイアウト"
+
+#: src/Core/AdminMenus/help-page.php:332
+msgid "Tabs Carousel (Scrollable, Variable Width & Infinite Loop)"
+msgstr "タブカルーセル (スクロール、可変幅、無限ループ)"
+
+#: src/Core/AdminMenus/help-page.php:337
+msgid "Flexible Content Types (Text, Image & Video Gallery)"
+msgstr "柔軟なコンテンツタイプ (テキスト、画像・動画ギャラリー)"
+
+#: src/Core/AdminMenus/help-page.php:338
+msgid "Text Only"
+msgstr "テキストのみ"
+
+#: src/Core/AdminMenus/help-page.php:342
+msgid "Supports All Content (HTML, Shortcodes, Images, Videos, Audio, etc.)"
+msgstr "あらゆるコンテンツに対応 (HTML、ショートコード、画像、動画、音声など)"
+
+#: src/Core/AdminMenus/help-page.php:347
+msgid "Create Tabs from Any Post Type, Page, or Taxonomy"
+msgstr "任意の投稿タイプ、固定ページ、タクソノミーからタブを作成"
+
+#: src/Core/AdminMenus/help-page.php:352
+msgid "Unlimited Multi-level/Nested Tabs"
+msgstr "無制限のマルチレベル/ネストタブ"
+
+#: src/Core/AdminMenus/help-page.php:357
+msgid "Font Awesome Tab Icons Library or Image Icons"
+msgstr "Font Awesome のタブアイコンライブラリまたは画像アイコン"
+
+#: src/Core/AdminMenus/help-page.php:362
+msgid "Tab Icon Styling (Size, Color, Position)"
+msgstr "タブアイコンのスタイル (サイズ、色、位置)"
+
+#: src/Core/AdminMenus/help-page.php:367
+msgid "Add Subtitles to Tabs"
+msgstr "タブにサブタイトルを追加"
+
+#: src/Core/AdminMenus/help-page.php:372
+msgid "Deep Linking / Custom Linking"
+msgstr "ディープリンク / カスタムリンク"
+
+#: src/Core/AdminMenus/help-page.php:377
+msgid "Rich Text Editor"
+msgstr "リッチテキストエディター"
+
+#: src/Core/AdminMenus/help-page.php:382
+msgid "Make Specific Tabs Inactive"
+msgstr "特定のタブを無効化"
+
+#: src/Core/AdminMenus/help-page.php:388
+msgid "Tab Triggers (Click, Mouseover, AutoPlay)"
+msgstr "タブのトリガー (クリック、マウスオーバー、自動再生)"
+
+#. translators: %s: number of types.
+#: src/Core/AdminMenus/help-page.php:389 src/Core/AdminMenus/help-page.php:390
+#, php-format
+msgid "%s type"
+msgid_plural "%s types"
+msgstr[0] "%s 種類"
+
+#: src/Core/AdminMenus/help-page.php:393
+msgid "Custom Tab Open by Default 🔥"
+msgstr "デフォルトで開くタブを指定 🔥"
+
+#: src/Core/AdminMenus/help-page.php:398
+msgid "Spacing Between Tabs & Description, and Padding"
+msgstr "タブと説明の間隔、パディング"
+
+#: src/Core/AdminMenus/help-page.php:408
+msgid "Custom HTML Tag Support for Tab Titles"
+msgstr "タブタイトルのカスタム HTML タグ対応"
+
+#: src/Core/AdminMenus/help-page.php:413
+msgid "Active Tab Arrow to Content"
+msgstr "アクティブタブからコンテンツへの矢印"
+
+#: src/Core/AdminMenus/help-page.php:418
+msgid "Active Tab Indicator Styles"
+msgstr "アクティブタブのインジケータースタイル"
+
+#: src/Core/AdminMenus/help-page.php:423
+msgid "Hide Tabs Hash (#) from Browser URL"
+msgstr "ブラウザの URL からタブのハッシュ (#) を非表示"
+
+#: src/Core/AdminMenus/help-page.php:428
+msgid "Tab Animations"
+msgstr "タブのアニメーション"
+
+#: src/Core/AdminMenus/help-page.php:433
+msgid "Full Styling + Advanced Typography (1500+ Google Fonts)"
+msgstr "充実したスタイル設定 + 高度なタイポグラフィ (1500 以上の Google Fonts)"
+
+#: src/Core/AdminMenus/help-page.php:438
+msgid "Import/Export Tab Groups"
+msgstr "タブグループのインポート/エクスポート"
+
+#: src/Core/AdminMenus/help-page.php:443
+msgid "All Premium Features & Enhancements"
+msgstr "すべてのプレミアム機能と機能強化"
+
+#: src/Core/AdminMenus/help-page.php:448
+msgid "Priority Human Support"
+msgstr "優先的な有人サポート"
+
+#: src/Core/AdminMenus/help-page.php:455
+msgid "Upgrade to PRO & Enjoy Advanced Features!"
+msgstr "PRO にアップグレードして高度な機能を活用しましょう!"
+
+#. translators: %1$s Opening <b> tag, %2$s Closing <b> tag
+#: src/Core/AdminMenus/help-page.php:460
+#, php-format
+msgid "Already, %1$s15000+%2$s people are using Smart Tabs on their websites to create beautiful showcase, why won't you!"
+msgstr "すでに %1$s15000 人以上%2$s が Smart Tabs を使ってサイトに美しいコンテンツを表示しています。あなたも始めませんか!"
+
+#. translators: 1: opening "Refund Policy" link tag, 2: closing link tag.
+#: src/Core/AdminMenus/help-page.php:471
+#, php-format
+msgid "14-Day No-Questions-Asked %1$sRefund Policy%2$s"
+msgstr "14日間無条件の%1$s返金保証%2$s"
+
+#: src/Core/AdminMenus/help-page.php:474
+msgid "See All Features"
+msgstr "すべての機能を見る"
+
+#: src/Core/AdminMenus/help-page.php:475
+msgid "Pro Live Demo"
+msgstr "Pro ライブデモ"
+
+#: src/Core/AdminMenus/help-page.php:482
+msgid "NO NEED TO TAKE OUR WORD FOR IT"
+msgstr "ユーザーの声をご覧ください"
+
+#: src/Core/AdminMenus/help-page.php:485
+msgid "Our Users Love Smart Tabs Pro!"
+msgstr "Smart Tabs Pro はユーザーに愛されています!"
+
+#: src/Core/AdminMenus/help-page.php:491
+msgid "I’ve tried 3 other Gallery / Carousel plugins and this one is by far the easiest, lightweight and does exactly what I want! I had a minor glitch and support was very quick to fix it. Very happy and highly rec..."
+msgstr "他のギャラリー / カルーセルプラグインを 3 つ試しましたが、これが圧倒的に簡単で軽量、そして求めていたことを完璧にこなしてくれます!小さな不具合がありましたが、サポートがすぐに修正してくれました。大満足で、強くおすすめ..."
+
+#: src/Core/AdminMenus/help-page.php:498
+msgid "Joyce van den Berg"
+msgstr "Joyce van den Berg"
+
+#: src/Core/AdminMenus/help-page.php:500 src/Core/AdminMenus/help-page.php:516
+#: src/Core/AdminMenus/help-page.php:532
+msgid "★★★★★"
+msgstr "★★★★★"
+
+#: src/Core/AdminMenus/help-page.php:507
+msgid "The plugin works great and is a great addition to my site. The support has been tremendously! Fast and easy! They even helped with JS errors from other plugins. THANKS!..."
+msgstr "プラグインはとてもよく動作し、サイトに素晴らしい機能を加えてくれました。サポートも本当に素晴らしい!迅速で簡単です!他のプラグインの JS エラーまで手伝ってくれました。ありがとう!..."
+
+#: src/Core/AdminMenus/help-page.php:514
+msgid "Sksposcho"
+msgstr "Sksposcho"
+
+#: src/Core/AdminMenus/help-page.php:523
+msgid "The new WP-Tabs is a tab menu for people who love more features. First of all you have to be playful when creating the tabs. If – then the Pro Version includes the things that make creating them reall..."
+msgstr "新しい WP-Tabs は、より多くの機能を求める人のためのタブメニューです。まず、タブを作成する際には遊び心が必要です。そして Pro 版には、作成を本当に..."
+
+#: src/Core/AdminMenus/help-page.php:530
+msgid "Wegerl"
+msgstr "Wegerl"
+
+#: src/Core/AdminMenus/help-page.php:545
+msgid "Enhance your Website with our Free Robust Plugins"
+msgstr "無料の高機能プラグインでサイトを強化しましょう"
+
+#: src/Core/AdminMenus/help-page.php:561
+msgid "A Highly Customizable WordPress Tabs plugin from the Smart Tabs Team, ShapedPlugin, LLC"
+msgstr "Smart Tabs チーム、ShapedPlugin, LLC による高度にカスタマイズ可能な WordPress タブプラグイン"
+
+#. translators: %1$s Opening <p> tag, %2$s Opening <b> tag, %3$s Closing <b> tag, %4$s Closing <p> tag
+#: src/Core/AdminMenus/help-page.php:565
+#, php-format
+msgid "%1$sAt %2$sShapedPlugin LLC%3$s, we have been looking for the best way to display WordPress content in a clean, organized tabbed navigation. Unfortunately, we couldn't find any suitable plugin that met our needs. Hence, we set a simple goal: to develop a responsive and drag & drop tabs builder plugin for WordPress with many customization options.%4$s"
+msgstr "%1$s%2$sShapedPlugin LLC%3$s では、WordPress のコンテンツをすっきりと整理されたタブナビゲーションで表示する最適な方法を探していました。しかし、私たちのニーズを満たすプラグインは見つかりませんでした。そこで、シンプルな目標を掲げました。それは、豊富なカスタマイズオプションを備えた、レスポンシブでドラッグ&ドロップ対応の WordPress 用タブビルダープラグインを開発することです。%4$s"
+
+#: src/Core/AdminMenus/help-page.php:573
+msgid "The Smart Tabs plugin provides a convenient way to create visually appealing Tabs sections and WooCommerce custom tabs. Check it out now and experience the difference!"
+msgstr "Smart Tabs プラグインを使えば、見栄えのよいタブセクションや WooCommerce のカスタムタブを手軽に作成できます。今すぐお試しいただき、その違いを実感してください!"
+
+#: src/Core/AdminMenus/help-page.php:576
+msgid "More About Us"
+msgstr "私たちについて詳しく"
+
+#: src/Core/AdminMenus/help-page.php:581
+msgid "Team ShapedPlugin LLC at WordCamp Sylhet"
+msgstr "WordCamp Sylhet での ShapedPlugin LLC チーム"
+
+#: src/Core/AdminMenus/help-page.php:596
+msgid "Upgrade your Website with our High-quality Plugins!"
+msgstr "高品質なプラグインでサイトをアップグレードしましょう!"
+
+#: src/Core/AdminMenus/help-page.php:601
+msgid "WP Carousel"
+msgstr "WP Carousel"
+
+#: src/Core/AdminMenus/help-page.php:602
+msgid "The most powerful and user-friendly multi-purpose carousel, slider, & gallery plugin for WordPress."
+msgstr "WordPress 向けの最も強力で使いやすい多目的カルーセル、スライダー、ギャラリープラグイン。"
+
+#: src/Core/AdminMenus/help-page.php:607
+msgid "Real Testimonials"
+msgstr "Real Testimonials"
+
+#: src/Core/AdminMenus/help-page.php:608
+msgid "Simply collect, manage, and display Testimonials on your website and boost conversions."
+msgstr "お客様の声を簡単に収集・管理・表示して、コンバージョンを向上させます。"
+
+#: src/Core/AdminMenus/help-page.php:613
+msgid "Smart Post"
+msgstr "Smart Post"
+
+#: src/Core/AdminMenus/help-page.php:614
+msgid "Filter and display posts (any post types), pages, taxonomy, custom taxonomy, and custom field, in beautiful layouts."
+msgstr "投稿 (任意の投稿タイプ)、固定ページ、タクソノミー、カスタムタクソノミー、カスタムフィールドを絞り込み、美しいレイアウトで表示します。"
+
+#: src/Core/AdminMenus/help-page.php:619
+msgid "Product Slider for WooCommerce"
+msgstr "Product Slider for WooCommerce"
+
+#: src/Core/AdminMenus/help-page.php:620
+msgid "Boost sales by interactive product Slider, Grid, and Table in your WooCommerce website or store."
+msgstr "インタラクティブな商品スライダー、グリッド、テーブルで WooCommerce サイトやストアの売上を伸ばします。"
+
+#: src/Core/AdminMenus/help-page.php:625
+msgid "WooGallery"
+msgstr "WooGallery"
+
+#: src/Core/AdminMenus/help-page.php:626
+msgid "Product gallery slider and additional variation images gallery for WooCommerce and boost your sales."
+msgstr "WooCommerce 向けの商品ギャラリースライダーと追加のバリエーション画像ギャラリーで売上を伸ばします。"
+
+#: src/Core/AdminMenus/help-page.php:631
+msgid "Smart Team"
+msgstr "Smart Team"
+
+#: src/Core/AdminMenus/help-page.php:632
+msgid "Display your team members smartly who are at the heart of your company or organization!"
+msgstr "会社や組織の中心となるチームメンバーをスマートに表示しましょう!"
+
+#: src/Core/AdminMenus/help-page.php:636 src/Core/AdminMenus/help-page.php:637
+msgid "Logo Carousel"
+msgstr "Logo Carousel"
+
+#: src/Core/AdminMenus/help-page.php:638
+msgid "Showcase a group of logo images with Title, Description, Tooltips, Links, and Popup as a grid or in a carousel."
+msgstr "ロゴ画像のグループをタイトル、説明、ツールチップ、リンク、ポップアップ付きでグリッドまたはカルーセルで紹介します。"
+
+#: src/Core/AdminMenus/help-page.php:642 src/Core/AdminMenus/help-page.php:643
+msgid "Easy Accordion"
+msgstr "Easy Accordion"
+
+#: src/Core/AdminMenus/help-page.php:644
+msgid "Minimize customer support by offering comprehensive FAQs and increasing conversions."
+msgstr "充実した FAQ を提供してカスタマーサポートの負担を減らし、コンバージョンを高めます。"
+
+#: src/Core/AdminMenus/help-page.php:648 src/Core/AdminMenus/help-page.php:649
+msgid "WooCategory"
+msgstr "WooCategory"
+
+#: src/Core/AdminMenus/help-page.php:650
+msgid "Display by filtering the list of categories aesthetically and boosting sales."
+msgstr "カテゴリーの一覧を絞り込んで美しく表示し、売上を伸ばします。"
+
+#: src/Core/AdminMenus/help-page.php:656
+msgid "Display tabbed content smartly & quickly on your WordPress site without coding skills."
+msgstr "コーディング不要で、WordPress サイトにタブ形式のコンテンツをスマートかつ素早く表示します。"
+
+#: src/Core/AdminMenus/help-page.php:660 src/Core/AdminMenus/help-page.php:661
+msgid "Location Weather"
+msgstr "Location Weather"
+
+#: src/Core/AdminMenus/help-page.php:662
+msgid "Best WordPress Weather Forecast plugin to Show Current Temperature & Weather, Daily & Hourly, Detailed Forecast up to 16 Days, and Weather Map."
+msgstr "現在の気温と天気、日別・時間別予報、最大 16 日間の詳細予報、天気マップを表示できる最高の WordPress 天気予報プラグイン。"
+
+#: src/Core/AdminMenus/help-page.php:666 src/Core/AdminMenus/help-page.php:667
+msgid "Smart Brands for WooCommerce"
+msgstr "Smart Brands for WooCommerce"
+
+#: src/Core/AdminMenus/help-page.php:668
+msgid "Smart Brands for WooCommerce Pro helps you display product brands in an attractive way on your online store."
+msgstr "Smart Brands for WooCommerce Pro を使うと、オンラインストアで商品ブランドを魅力的に表示できます。"
+
+#: src/Core/AdminMenus/help-page.php:683
+msgid "Made With"
+msgstr "Made With"
+
+#. translators: %1$s Opening <a> tag, %2$s Closing <a> tag
+#: src/Core/AdminMenus/help-page.php:686
+#, php-format
+msgid "By the %1$sShapedPlugin LLC%2$s Team"
+msgstr "%1$sShapedPlugin LLC%2$s チームより"
+
+#: src/Core/AdminMenus/help-page.php:692
+msgid "Get connected with"
+msgstr "フォローする"
+
+#. translators: %s: plugin name in bold.
+#: src/Core/Notices/Review.php:79
+#, php-format
+msgid "Enjoying %s?"
+msgstr "%s をお楽しみいただいていますか?"
+
+#. translators: 1: plugin name in bold, 2: WordPress.org review link.
+#: src/Core/Notices/Review.php:84
+#, php-format
+msgid "We hope you had a wonderful experience using %1$s. Please take a moment to leave a review on %2$s. Your positive review will help us improve. Thank you! 😊"
+msgstr "%1$s を快適にご利用いただけていれば幸いです。少しお時間をいただき、%2$s でレビューを投稿していただけませんか。皆様の高評価が改善の励みになります。ありがとうございます! 😊"
+
+#: src/Core/Notices/Review.php:91
+msgid "Ok, you deserve ★★★★★"
+msgstr "はい、★★★★★ の価値があります"
+
+#: src/Core/Notices/Review.php:92
+msgid "Nope, maybe later"
+msgstr "いいえ、また後で"
+
+#: src/Core/Notices/Review.php:94
+msgid "Never show again"
+msgstr "今後表示しない"
+
+#: src/Core/Tools/ImportExport.php:115
+msgid "You do not have permission to export."
+msgstr "エクスポートする権限がありません。"
+
+#: src/Core/Tools/ImportExport.php:284
+#: src/Lib/CSFramework/functions/actions.php:30
+msgid "Error: Nonce verification has failed. Please try again."
+msgstr "エラー: Nonce の検証に失敗しました。もう一度お試しください。"
+
+#: src/Core/Tools/ImportExport.php:289
+msgid "You do not have permission to import."
+msgstr "インポートする権限がありません。"
+
+#: src/Core/Tools/ImportExport.php:298
+msgid "Nothing to import."
+msgstr "インポートするものがありません。"
+
+#: src/Core/Tools/ImportExport.php:313
+msgid "Invalid JSON data."
+msgstr "無効な JSON データです。"
+
+#: src/Core/Tools/ImportExport.php:323
+msgid "Invalid shortcode data structure."
+msgstr "無効なショートコードのデータ構造です。"
+
+#: src/Core/Tools/ToolsConfigs.php:37 src/Core/Tools/ToolsConfigs.php:49
+msgid "Tools"
+msgstr "ツール"
+
+#: src/Core/Tools/ToolsConfigs.php:57
+msgid "Export"
+msgstr "エクスポート"
+
+#: src/Core/Tools/ToolsConfigs.php:64
+msgid "Choose What To Export"
+msgstr "エクスポートする対象を選択"
+
+#: src/Core/Tools/ToolsConfigs.php:67
+msgid "All Product Tabs"
+msgstr "すべての商品タブ"
+
+#: src/Core/Tools/ToolsConfigs.php:68
+msgid "All Tab Groups"
+msgstr "すべてのタブグループ"
+
+#: src/Core/Tools/ToolsConfigs.php:69
+msgid "Selected Tab Group(s)"
+msgstr "選択したタブグループ"
+
+#: src/Core/Tools/ToolsConfigs.php:82
+msgid "Choose group(s)"
+msgstr "グループを選択"
+
+#: src/Core/Tools/ToolsConfigs.php:104
+msgid "Import"
+msgstr "インポート"
+
+#: src/Core/Tools/ToolsConfigs.php:110
+msgid "Allow Iframe/Script Tags"
+msgstr "Iframe/Script タグを許可"
+
+#: src/Core/Tools/ToolsConfigs.php:111
+msgid "Enabling this option, you are allowing to import the tabs which contains iframe, script or embed tags"
+msgstr "このオプションを有効にすると、iframe、script、embed タグを含むタブのインポートを許可します"
+
+#: src/Core/Tools/ToolsConfigs.php:117
+msgid "Import JSON File To Upload"
+msgstr "アップロードする JSON ファイルをインポート"
+
+#: src/Integration/ElementorAddons/Widgets/ShortcodeWidget.php:132
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:87
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:96
+msgid "Content"
+msgstr "コンテンツ"
+
+#: src/Integration/ElementorAddons/Widgets/ShortcodeWidget.php:140
+msgid "Smart Tabs Shortcode(s)"
+msgstr "Smart Tabs ショートコード"
+
+#: src/Integration/ElementorAddons/Widgets/ShortcodeWidget.php:164
+msgid "Select a shortcode"
+msgstr "ショートコードを選択"
+
+#: src/Integration/ElementorAddons/Widgets/ShortcodeWidget.php:176
+msgid "This tabs group is not published."
+msgstr "このタブグループは公開されていません。"
+
+#: src/Integration/GutenbergBlock/Gutenberg_Block_Init.php:191
+msgid "Edit View"
+msgstr "ビューを編集"
+
+#: src/Integration/TabsWidget.php:28
+msgid "Create and display tabs"
+msgstr "タブを作成して表示"
+
+#: src/Integration/TabsWidget.php:79
+msgid "Title:"
+msgstr "タイトル:"
+
+#: src/Integration/TabsWidget.php:83
+msgid "Tab Groups:"
+msgstr "タブグループ:"
+
+#: src/Lib/CSFramework/Classes/metabox.class.php:352
+#: src/Lib/CSFramework/Classes/options.class.php:864
+msgid "No option provided by developer."
+msgstr "開発者によるオプションが提供されていません。"
+
+#: src/Lib/CSFramework/Classes/metabox.class.php:361
+msgid "Show Preview"
+msgstr "プレビューを表示"
+
+#: src/Lib/CSFramework/Classes/metabox.class.php:368
+msgid "Restore"
+msgstr "復元"
+
+#: src/Lib/CSFramework/Classes/metabox.class.php:369
+msgid "update post for restore"
+msgstr "復元のために投稿を更新"
+
+#: src/Lib/CSFramework/Classes/metabox.class.php:369
+msgid "Cancel"
+msgstr "キャンセル"
+
+#: src/Lib/CSFramework/Classes/options.class.php:330
+msgid "Error while saving."
+msgstr "保存中にエラーが発生しました。"
+
+#: src/Lib/CSFramework/Classes/options.class.php:470
+msgid "Default options restored."
+msgstr "デフォルトのオプションを復元しました。"
+
+#: src/Lib/CSFramework/Classes/options.class.php:483
+msgid "Default options restored for only this section."
+msgstr "このセクションのみデフォルトのオプションを復元しました。"
+
+#: src/Lib/CSFramework/Classes/options.class.php:548
+msgid "Settings saved."
+msgstr "設定を保存しました。"
+
+#: src/Lib/CSFramework/Classes/options.class.php:759
+msgid "show all options"
+msgstr "すべてのオプションを表示"
+
+#: src/Lib/CSFramework/Classes/options.class.php:761
+msgid "Search option(s)"
+msgstr "オプションを検索"
+
+#: src/Lib/CSFramework/Classes/options.class.php:764
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:414
+msgid "Save Settings"
+msgstr "設定を保存"
+
+#: src/Lib/CSFramework/Classes/options.class.php:764
+msgid "Saving..."
+msgstr "保存中..."
+
+#: src/Lib/CSFramework/Classes/options.class.php:765
+msgid "Reset Tab"
+msgstr "タブをリセット"
+
+#: src/Lib/CSFramework/Classes/options.class.php:765
+msgid "Are you sure to reset all the settings of this tab?"
+msgstr "このタブのすべての設定をリセットしてもよろしいですか?"
+
+#: src/Lib/CSFramework/Classes/options.class.php:766
+msgid "Reset All"
+msgstr "すべてリセット"
+
+#: src/Lib/CSFramework/Classes/options.class.php:766
+msgid "Are you sure to reset all options?"
+msgstr "すべてのオプションをリセットしてもよろしいですか?"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:399
+msgid "Are you sure?"
+msgstr "よろしいですか?"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:400
+msgid "Restoring options."
+msgstr "オプションを復元しています。"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:401
+msgid "Importing options."
+msgstr "オプションをインポートしています。"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:404
+#, php-format
+msgid "Please enter %s or more characters"
+msgstr "%s文字以上入力してください"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:405
+msgid "Searching..."
+msgstr "検索中..."
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:406
+msgid "No results match"
+msgstr "一致する結果がありません"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:409
+msgid "Exported successfully!"
+msgstr "エクスポートしました!"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:410
+msgid "No tabs group selected."
+msgstr "タブグループが選択されていません。"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:411
+msgid "Imported successfully!"
+msgstr "インポートしました!"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:412
+msgid "Something went wrong!"
+msgstr "問題が発生しました!"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:413
+msgid "No exported json file chosen."
+msgstr "エクスポートした JSON ファイルが選択されていません。"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:415
+msgid "Changes Saved"
+msgstr "変更を保存しました"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:416
+msgid "Order saving failed."
+msgstr "並び順の保存に失敗しました。"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:417
+msgid "Tab enabled successfully"
+msgstr "タブを有効にしました"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:418
+msgid "Tab disabled successfully"
+msgstr "タブを無効にしました"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:487
+msgid "Unlock the Full Potential of Your Product Tabs with Pro"
+msgstr "Pro で商品タブの可能性を最大限に引き出しましょう"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:488
+msgid "Upgrade to Pro and unlock powerful features that take your product pages to the next level – boosting engagement and sales, all managed in one place."
+msgstr "Pro にアップグレードして、商品ページを次のレベルへ引き上げる強力な機能を活用しましょう。エンゲージメントと売上の向上を、すべて一か所で管理できます。"
+
+#. translators: 1, 2, 3: linked layout names.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:493
+#, php-format
+msgid "6+ Product Tab Layouts (%1$s, %2$s, %3$s, etc.)"
+msgstr "6 種類以上の商品タブレイアウト (%1$s、%2$s、%3$s など)"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:494
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:89
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:48
+msgid "Horizontal"
+msgstr "横型"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:495
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:90
+msgid "Vertical"
+msgstr "縦型"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:496
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:91
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:336
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:65
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:321
+msgid "Accordion"
+msgstr "アコーディオン"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:498
+msgid "Override/Edit Tab Content Per Product"
+msgstr "商品ごとにタブの内容を上書き/編集"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:501
+#, php-format
+msgid "Create %1$sGlobal Tabs%2$s for All Products or Selected Categories"
+msgstr "すべての商品または選択したカテゴリー向けの%1$sグローバルタブ%2$sを作成"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:505
+msgid "Show Tabs for Specific Products, Categories, Tags, Brands, SKUs, etc."
+msgstr "特定の商品、カテゴリー、タグ、ブランド、SKU などにタブを表示"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:508
+#, php-format
+msgid "Add %1$sImage Gallery%2$s Tabs with Lightbox"
+msgstr "ライトボックス付き%1$s画像ギャラリー%2$sタブを追加"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:514
+#, php-format
+msgid "Add %1$sVideo Gallery%2$s Tabs with Lightbox (Self-Hosted, YouTube, etc.)"
+msgstr "ライトボックス付き%1$s動画ギャラリー%2$sタブを追加 (セルフホスト、YouTube など)"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:520
+#, php-format
+msgid "Add %1$sFAQ Tabs%2$s to Answer Common Questions"
+msgstr "よくある質問に答える%1$sFAQ タブ%2$sを追加"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:526
+#, php-format
+msgid "Add %1$sDownload Tabs%2$s for PDFs, Manuals, etc."
+msgstr "PDF やマニュアルなどの%1$sダウンロードタブ%2$sを追加"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:532
+#, php-format
+msgid "Add Google %1$sMap Tabs%2$s for Store Address & Pickup Points"
+msgstr "店舗住所や受け取り場所を示す Google %1$s地図タブ%2$sを追加"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:538
+#, php-format
+msgid "Add %1$sContact Form%2$s Tabs to Get Customer Queries"
+msgstr "顧客からの問い合わせを受け付ける%1$sお問い合わせフォーム%2$sタブを追加"
+
+#. translators: 1-5: linked tab style names.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:546
+#, php-format
+msgid "5 Horizontal Tabs Styles (%1$s, %2$s, %3$s, %4$s, %5$s, etc.)"
+msgstr "5 種類の横型タブスタイル (%1$s、%2$s、%3$s、%4$s、%5$s など)"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:547
+msgid "Bottom Line"
+msgstr "下線"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:548
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:53
+msgid "Top Line"
+msgstr "上線"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:549
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:557
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:59
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:92
+msgid "Classic"
+msgstr "クラシック"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:550
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:558
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:65
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:98
+msgid "Button"
+msgstr "ボタン"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:551
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:559
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:71
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:104
+msgid "Rounded"
+msgstr "角丸"
+
+#. translators: 1-4: linked tab style names.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:555
+#, php-format
+msgid "4 Vertical Tabs Styles (%1$s, %2$s, %3$s, %4$s, etc.)"
+msgstr "4 種類の縦型タブスタイル (%1$s、%2$s、%3$s、%4$s など)"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:556
+#: src/Lib/CSFramework/fields/typography/typography.php:162
+#: src/Lib/CSFramework/fields/typography/typography.php:177
+#: src/Lib/CSFramework/fields/typography/typography.php:190
+#: src/Lib/CSFramework/fields/typography/typography.php:207
+#: src/Lib/CSFramework/fields/typography/typography.php:227
+#: src/Lib/CSFramework/fields/typography/typography.php:245
+#: src/Lib/CSFramework/fields/typography/typography.php:264
+#: src/Lib/CSFramework/fields/typography/typography.php:287
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:48
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:87
+msgid "Default"
+msgstr "デフォルト"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:563
+#, php-format
+msgid "Add Tab %1$sIcon from Library%2$s or Upload Custom"
+msgstr "タブアイコンを%1$sライブラリから追加%2$sまたはカスタムアップロード"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:567
+msgid "Reorder Tabs Easily with Drag & Drop"
+msgstr "ドラッグ&ドロップでタブを簡単に並べ替え"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:568
+msgid "Rename Default WooCommerce Tabs (Description, Additional Info, Reviews)"
+msgstr "WooCommerce のデフォルトタブ (説明、追加情報、レビュー) の名前を変更"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:571
+#, php-format
+msgid "%1$sDisable or Edit Default WooCommerce Tabs%2$s"
+msgstr "%1$sWooCommerce のデフォルトタブを無効化または編集%2$s"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:575
+msgid "Replace or Hide Default Related Products with Custom, Specific, Best-Selling, or On-Sale Products."
+msgstr "デフォルトの関連商品を非表示にするか、カスタム、指定、ベストセラー、セール中の商品に置き換え。"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:576
+msgid "Works great with Elementor and Divi single product templates"
+msgstr "Elementor や Divi の単一商品テンプレートと問題なく連携"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:577
+msgid "200+ Customizable Options to Match Your Store Style"
+msgstr "ストアのスタイルに合わせられる 200 以上のカスタマイズオプション"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:578
+msgid "Dedicated customer support from our top-tier team and much more."
+msgstr "一流チームによる専任のカスタマーサポートなど多数。"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:604
+#, php-format
+msgid "Ooops! This field type (%s) can not be used here, yet."
+msgstr "このフィールドタイプ (%s) はここではまだ使用できません。"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:683
+msgid "This field class is not available!"
+msgstr "このフィールドクラスは利用できません!"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:686
+msgid "This type is not found!"
+msgstr "このタイプが見つかりません!"
+
+#: src/Lib/CSFramework/fields/background/background.php:66
+msgid "No background selected"
+msgstr "背景が選択されていません"
+
+#: src/Lib/CSFramework/fields/background/background.php:98
+msgid "From"
+msgstr "開始"
+
+#: src/Lib/CSFramework/fields/background/background.php:121
+msgid "To"
+msgstr "終了"
+
+#: src/Lib/CSFramework/fields/background/background.php:144
+msgid "Direction"
+msgstr "方向"
+
+#: src/Lib/CSFramework/fields/background/background.php:151
+msgid "&#8659; top to bottom"
+msgstr "&#8659; 上から下"
+
+#: src/Lib/CSFramework/fields/background/background.php:152
+msgid "&#8658; left to right"
+msgstr "&#8658; 左から右"
+
+#: src/Lib/CSFramework/fields/background/background.php:153
+msgid "&#8664; corner top to right"
+msgstr "&#8664; 上の角から右へ"
+
+#: src/Lib/CSFramework/fields/background/background.php:154
+msgid "&#8665; corner top to left"
+msgstr "&#8665; 上の角から左へ"
+
+#: src/Lib/CSFramework/fields/background/background.php:205
+msgid "Background Position"
+msgstr "背景の位置"
+
+#: src/Lib/CSFramework/fields/background/background.php:206
+msgid "Left Top"
+msgstr "左上"
+
+#: src/Lib/CSFramework/fields/background/background.php:207
+msgid "Left Center"
+msgstr "左中央"
+
+#: src/Lib/CSFramework/fields/background/background.php:208
+msgid "Left Bottom"
+msgstr "左下"
+
+#: src/Lib/CSFramework/fields/background/background.php:209
+msgid "Center Top"
+msgstr "中央上"
+
+#: src/Lib/CSFramework/fields/background/background.php:210
+msgid "Center Center"
+msgstr "中央"
+
+#: src/Lib/CSFramework/fields/background/background.php:211
+msgid "Center Bottom"
+msgstr "中央下"
+
+#: src/Lib/CSFramework/fields/background/background.php:212
+msgid "Right Top"
+msgstr "右上"
+
+#: src/Lib/CSFramework/fields/background/background.php:213
+msgid "Right Center"
+msgstr "右中央"
+
+#: src/Lib/CSFramework/fields/background/background.php:214
+msgid "Right Bottom"
+msgstr "右下"
+
+#: src/Lib/CSFramework/fields/background/background.php:233
+msgid "Background Repeat"
+msgstr "背景の繰り返し"
+
+#: src/Lib/CSFramework/fields/background/background.php:234
+msgid "Repeat"
+msgstr "繰り返し"
+
+#: src/Lib/CSFramework/fields/background/background.php:235
+msgid "No Repeat"
+msgstr "繰り返しなし"
+
+#: src/Lib/CSFramework/fields/background/background.php:236
+msgid "Repeat Horizontally"
+msgstr "横に繰り返し"
+
+#: src/Lib/CSFramework/fields/background/background.php:237
+msgid "Repeat Vertically"
+msgstr "縦に繰り返し"
+
+#: src/Lib/CSFramework/fields/background/background.php:255
+msgid "Background Attachment"
+msgstr "背景の固定"
+
+#: src/Lib/CSFramework/fields/background/background.php:256
+msgid "Scroll"
+msgstr "スクロール"
+
+#: src/Lib/CSFramework/fields/background/background.php:257
+msgid "Fixed"
+msgstr "固定"
+
+#: src/Lib/CSFramework/fields/background/background.php:275
+msgid "Background Size"
+msgstr "背景のサイズ"
+
+#: src/Lib/CSFramework/fields/background/background.php:276
+msgid "Cover"
+msgstr "カバー"
+
+#: src/Lib/CSFramework/fields/background/background.php:277
+msgid "Contain"
+msgstr "収める"
+
+#: src/Lib/CSFramework/fields/background/background.php:295
+msgid "Background Origin"
+msgstr "背景の基準"
+
+#: src/Lib/CSFramework/fields/background/background.php:296
+#: src/Lib/CSFramework/fields/background/background.php:319
+msgid "Padding Box"
+msgstr "パディングボックス"
+
+#: src/Lib/CSFramework/fields/background/background.php:297
+#: src/Lib/CSFramework/fields/background/background.php:318
+msgid "Border Box"
+msgstr "ボーダーボックス"
+
+#: src/Lib/CSFramework/fields/background/background.php:298
+#: src/Lib/CSFramework/fields/background/background.php:320
+msgid "Content Box"
+msgstr "コンテンツボックス"
+
+#: src/Lib/CSFramework/fields/background/background.php:317
+msgid "Background Clip"
+msgstr "背景のクリップ"
+
+#: src/Lib/CSFramework/fields/background/background.php:339
+msgid "Background Blend Mode"
+msgstr "背景のブレンドモード"
+
+#: src/Lib/CSFramework/fields/background/background.php:340
+#: src/Lib/CSFramework/fields/typography/typography.php:240
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:247
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:277
+msgid "Normal"
+msgstr "標準"
+
+#: src/Lib/CSFramework/fields/background/background.php:341
+msgid "Multiply"
+msgstr "乗算"
+
+#: src/Lib/CSFramework/fields/background/background.php:342
+msgid "Screen"
+msgstr "スクリーン"
+
+#: src/Lib/CSFramework/fields/background/background.php:343
+msgid "Overlay"
+msgstr "オーバーレイ"
+
+#: src/Lib/CSFramework/fields/background/background.php:344
+msgid "Darken"
+msgstr "比較 (暗)"
+
+#: src/Lib/CSFramework/fields/background/background.php:345
+msgid "Lighten"
+msgstr "比較 (明)"
+
+#: src/Lib/CSFramework/fields/background/background.php:346
+msgid "Color Dodge"
+msgstr "覆い焼きカラー"
+
+#: src/Lib/CSFramework/fields/background/background.php:347
+msgid "Saturation"
+msgstr "彩度"
+
+#: src/Lib/CSFramework/fields/background/background.php:348
+#: src/Lib/CSFramework/fields/border/border.php:162
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:133
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:149
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:519
+msgid "Color"
+msgstr "色"
+
+#: src/Lib/CSFramework/fields/background/background.php:349
+msgid "Luminosity"
+msgstr "輝度"
+
+#: src/Lib/CSFramework/fields/border/border.php:53
+#: src/Lib/CSFramework/fields/spacing/spacing.php:53
+msgid "top"
+msgstr "上"
+
+#: src/Lib/CSFramework/fields/border/border.php:54
+#: src/Lib/CSFramework/fields/spacing/spacing.php:54
+msgid "right"
+msgstr "右"
+
+#: src/Lib/CSFramework/fields/border/border.php:55
+#: src/Lib/CSFramework/fields/spacing/spacing.php:55
+msgid "bottom"
+msgstr "下"
+
+#: src/Lib/CSFramework/fields/border/border.php:56
+#: src/Lib/CSFramework/fields/spacing/spacing.php:56
+msgid "left"
+msgstr "左"
+
+#: src/Lib/CSFramework/fields/border/border.php:57
+#: src/Lib/CSFramework/fields/column/column.php:59
+#: src/Lib/CSFramework/fields/spacing/spacing.php:57
+msgid "all"
+msgstr "すべて"
+
+#: src/Lib/CSFramework/fields/border/border.php:83
+#: src/Lib/CSFramework/fields/typography/typography.php:278
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:77
+msgid "Solid"
+msgstr "ソリッド"
+
+#: src/Lib/CSFramework/fields/border/border.php:84
+#: src/Lib/CSFramework/fields/typography/typography.php:281
+msgid "Dashed"
+msgstr "破線"
+
+#: src/Lib/CSFramework/fields/border/border.php:85
+#: src/Lib/CSFramework/fields/typography/typography.php:280
+msgid "Dotted"
+msgstr "点線"
+
+#: src/Lib/CSFramework/fields/border/border.php:86
+#: src/Lib/CSFramework/fields/typography/typography.php:279
+msgid "Double"
+msgstr "二重線"
+
+#: src/Lib/CSFramework/fields/border/border.php:87
+msgid "Inset"
+msgstr "インセット"
+
+#: src/Lib/CSFramework/fields/border/border.php:88
+msgid "Outset"
+msgstr "アウトセット"
+
+#: src/Lib/CSFramework/fields/border/border.php:89
+msgid "Groove"
+msgstr "溝"
+
+#: src/Lib/CSFramework/fields/border/border.php:90
+msgid "ridge"
+msgstr "隆起"
+
+#: src/Lib/CSFramework/fields/border/border.php:91
+#: src/Lib/CSFramework/fields/typography/typography.php:258
+#: src/Lib/CSFramework/fields/typography/typography.php:277
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:225
+msgid "None"
+msgstr "なし"
+
+#: src/Lib/CSFramework/fields/border/border.php:107
+msgid "Width"
+msgstr "幅"
+
+#: src/Lib/CSFramework/fields/border/border.php:144
+#: src/Modules/ProductTabs/Admin/Configs/Settings.php:39
+#: src/Modules/ProductTabs/Admin/UI/TabNavigation.php:85
+msgid "Style"
+msgstr "スタイル"
+
+#: src/Lib/CSFramework/fields/border/border.php:172
+msgid "Radius"
+msgstr "角丸"
+
+#: src/Lib/CSFramework/fields/button_set/button_set.php:87
+#: src/Lib/CSFramework/fields/checkbox/checkbox.php:94
+#: src/Lib/CSFramework/fields/radio/radio.php:93
+#: src/Lib/CSFramework/fields/select/select.php:146
+msgid "No data provided for this option type."
+msgstr "このオプションタイプにはデータが提供されていません。"
+
+#: src/Lib/CSFramework/fields/column/column.php:54
+msgid "Large Desktop"
+msgstr "大型デスクトップ"
+
+#: src/Lib/CSFramework/fields/column/column.php:55
+msgid "Desktop"
+msgstr "デスクトップ"
+
+#: src/Lib/CSFramework/fields/column/column.php:56
+msgid "Small Desktop"
+msgstr "小型デスクトップ"
+
+#: src/Lib/CSFramework/fields/column/column.php:57
+msgid "Tablet"
+msgstr "タブレット"
+
+#: src/Lib/CSFramework/fields/column/column.php:58
+msgid "Mobile"
+msgstr "モバイル"
+
+#: src/Lib/CSFramework/fields/group/group.php:53
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:63
+#: src/Modules/WPTabs/Admin/TabsPostType.php:41
+msgid "Add New"
+msgstr "新規追加"
+
+#: src/Lib/CSFramework/fields/group/group.php:66
+msgid "Error: Nested field id can not be same with another nested field id."
+msgstr "エラー: ネストされたフィールド ID を他のネストされたフィールド ID と同じにすることはできません。"
+
+#: src/Lib/CSFramework/fields/group/group.php:78
+#: src/Lib/CSFramework/fields/group/group.php:118
+msgid "Are you sure to delete this item?"
+msgstr "このアイテムを削除してもよろしいですか？"
+
+#. translators: %s: maximum number of items.
+#: src/Lib/CSFramework/fields/group/group.php:151
+#, php-format
+msgid "You can not add more than %s"
+msgstr "%s より多く追加することはできません"
+
+#. translators: %s: minimum number of items.
+#: src/Lib/CSFramework/fields/group/group.php:152
+#, php-format
+msgid "You can not remove less than %s"
+msgstr "%s より少なくすることはできません"
+
+#: src/Lib/CSFramework/fields/heading/heading.php:48
+msgid "Check out our documentation and more information about what you can do with the Smart Tabs."
+msgstr "Smart Tabs でできることについては、ドキュメントや詳細情報をご確認ください。"
+
+#: src/Lib/CSFramework/fields/heading/heading.php:48
+msgid "Browse Docs"
+msgstr "ドキュメントを見る"
+
+#: src/Lib/CSFramework/fields/heading/heading.php:48
+msgid "Need Help or Missing a Feature?"
+msgstr "ヘルプが必要ですか?欲しい機能がありませんか?"
+
+#: src/Lib/CSFramework/fields/heading/heading.php:48
+msgid "Feel free to get help from our friendly support team or request a new feature if needed. We appreciate your suggestions to make the plugin better."
+msgstr "親切なサポートチームにお気軽にご相談いただくか、必要に応じて新機能をリクエストしてください。プラグインをより良くするためのご提案をお待ちしています。"
+
+#: src/Lib/CSFramework/fields/heading/heading.php:48
+msgid "Request a Feature"
+msgstr "機能をリクエスト"
+
+#: src/Lib/CSFramework/fields/map/map.php:60
+msgid "Search..."
+msgstr "検索..."
+
+#: src/Lib/CSFramework/fields/map/map.php:61
+msgid "Latitude"
+msgstr "緯度"
+
+#: src/Lib/CSFramework/fields/map/map.php:62
+msgid "Longitude"
+msgstr "経度"
+
+#: src/Lib/CSFramework/fields/map/map.php:93
+msgid "Address"
+msgstr "住所"
+
+#: src/Lib/CSFramework/fields/media/media.php:53
+msgid "Upload"
+msgstr "アップロード"
+
+#: src/Lib/CSFramework/fields/media/media.php:54
+msgid "Remove"
+msgstr "削除"
+
+#: src/Lib/CSFramework/fields/media/media.php:88
+msgid "No media selected"
+msgstr "メディアが選択されていません"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:50
+msgid "To display the Tabs, copy and paste this shortcode into your post, page, custom post, or block editor."
+msgstr "タブを表示するには、このショートコードをコピーして投稿、固定ページ、カスタム投稿、またはブロックエディターに貼り付けてください。"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:52
+#, php-format
+msgid "%1$sLearn how%2$s to include it in your template file."
+msgstr "テンプレートファイルに含める%1$s方法を見る%2$s。"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:55
+#: src/Modules/WPTabs/Admin/TabsPostType.php:185
+msgid "Shortcode Copied to Clipboard!"
+msgstr "ショートコードをクリップボードにコピーしました!"
+
+#. translators: 1: start span tag, 2: close tag.
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:61
+#, php-format
+msgid "Unlock Full Potential with %1$sPRO%2$s"
+msgstr "%1$sPRO%2$s で可能性を最大限に"
+
+#. translators: 1: start bold tag, 2: close tag.
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:68
+msgid "Boost Engagement & Sales with Pro WordPress + WooCommerce Tabs."
+msgstr "Pro の WordPress + WooCommerce タブでエンゲージメントと売上を向上。"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:76
+msgid "20+ Tab Layouts & Positions"
+msgstr "20 以上のタブレイアウトと位置"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:77
+msgid "Image Gallery Tabs (Lightbox)"
+msgstr "画像ギャラリータブ (ライトボックス)"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:78
+msgid "Video Gallery Tabs (Lightbox)"
+msgstr "動画ギャラリータブ (ライトボックス)"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:79
+msgid "Tabs from Post Type & Taxonomy"
+msgstr "投稿タイプとタクソノミーからタブを作成"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:80
+msgid "Vertical & Multi-Level Tabs"
+msgstr "縦型 & マルチレベルタブ"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:81
+msgid "Scrollable Tabs, and more"
+msgstr "スクロール可能なタブなど"
+
+#. translators: 1: Horizontal demo link, 2: Vertical demo link, 3: Accordion demo link
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:88
+#, php-format
+msgid "6+ Product Tab Layouts (%1$s, %2$s, %3$s)"
+msgstr "6 種類以上の商品タブレイアウト (%1$s、%2$s、%3$s)"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:94
+msgid "Override/Edit Product Tabs"
+msgstr "商品タブの上書き/編集"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:95
+msgid "Global Tabs & Show Tabs by Product, Category, Tag, Brand..."
+msgstr "グローバルタブ & 商品、カテゴリー、タグ、ブランド別のタブ表示..."
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:96
+msgid "Product Image Gallery, Video, FAQs, Download, Map, Contact Tabs, etc."
+msgstr "商品画像ギャラリー、動画、FAQ、ダウンロード、地図、お問い合わせタブなど"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:97
+msgid "Tab Icons (Library/Upload Custom)"
+msgstr "タブアイコン (ライブラリ/カスタムアップロード)"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:98
+msgid "Drag & Drop Tabs Reorder"
+msgstr "ドラッグ&ドロップでタブを並べ替え"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:99
+msgid "Rename Default Tabs, and more."
+msgstr "デフォルトタブの名前変更など。"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:105
+msgid "Upgrade to Pro Now"
+msgstr "今すぐ Pro にアップグレード"
+
+#. translators: 1: opening strong tag, 2: closing strong tag.
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:113
+#, php-format
+msgid "Smart Tabs integrates seamlessly with Gutenberg, Classic Editor, %1$sElementor,%2$s Divi, Bricks, Beaver, Oxygen, WPBakery Builder, etc."
+msgstr "Smart Tabs は Gutenberg、クラシックエディター、%1$sElementor、%2$s Divi、Bricks、Beaver、Oxygen、WPBakery Builder などとシームレスに連携します。"
+
+#: src/Lib/CSFramework/fields/spacing/spacing.php:58
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:164
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:297
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:251
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:554
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:137
+msgid "Top"
+msgstr "上"
+
+#: src/Lib/CSFramework/fields/spacing/spacing.php:59
+#: src/Lib/CSFramework/fields/typography/typography.php:222
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:102
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:558
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:105
+msgid "Right"
+msgstr "右"
+
+#: src/Lib/CSFramework/fields/spacing/spacing.php:60
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:255
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:145
+msgid "Bottom"
+msgstr "下"
+
+#: src/Lib/CSFramework/fields/spacing/spacing.php:61
+#: src/Lib/CSFramework/fields/typography/typography.php:220
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:92
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:550
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:100
+msgid "Left"
+msgstr "左"
+
+#: src/Lib/CSFramework/fields/switcher/switcher.php:46
+msgid "On"
+msgstr "オン"
+
+#: src/Lib/CSFramework/fields/switcher/switcher.php:47
+msgid "Off"
+msgstr "オフ"
+
+#: src/Lib/CSFramework/fields/textarea/textarea.php:71
+msgid "Add Shortcode"
+msgstr "ショートコードを追加"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:131
+msgid "Font Family"
+msgstr "フォントファミリー"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:133
+msgid "Select a font"
+msgstr "フォントを選択"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:141
+msgid "Backup Font Family"
+msgstr "予備のフォントファミリー"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:174
+msgid "Font Style"
+msgstr "フォントスタイル"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:189
+#: src/Lib/CSFramework/fields/typography/typography.php:190
+msgid "Load Extra Styles"
+msgstr "追加スタイルを読み込む"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:204
+msgid "Subset"
+msgstr "サブセット"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:215
+msgid "Text Align"
+msgstr "テキストの配置"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:219
+msgid "Inherit"
+msgstr "継承"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:221
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:97
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:110
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:141
+msgid "Center"
+msgstr "中央"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:223
+msgid "Justify"
+msgstr "両端揃え"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:224
+msgid "Initial"
+msgstr "初期値"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:236
+msgid "Font Variant"
+msgstr "フォントバリアント"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:241
+msgid "Small Caps"
+msgstr "スモールキャップ"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:242
+msgid "All Small Caps"
+msgstr "すべてスモールキャップ"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:254
+msgid "Text Transform"
+msgstr "テキスト変換"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:259
+msgid "Capitalize"
+msgstr "先頭を大文字"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:260
+msgid "Uppercase"
+msgstr "大文字"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:261
+msgid "Lowercase"
+msgstr "小文字"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:273
+msgid "Text Decoration"
+msgstr "テキスト装飾"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:282
+msgid "Wavy"
+msgstr "波線"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:283
+msgid "Overline"
+msgstr "上線"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:284
+msgid "Line-through"
+msgstr "取り消し線"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:300
+msgid "Font Size"
+msgstr "フォントサイズ"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:312
+msgid "Line Height"
+msgstr "行の高さ"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:324
+msgid "Letter Spacing"
+msgstr "文字間隔"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:336
+msgid "Word Spacing"
+msgstr "単語間隔"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:352
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:268
+msgid "Font Color"
+msgstr "フォントの色"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:364
+msgid "Font Hover Color"
+msgstr "フォントのホバー時の色"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:376
+msgid "Font Active Color"
+msgstr "フォントのアクティブ時の色"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:391
+msgid "Custom Style"
+msgstr "カスタムスタイル"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:399
+msgid "Margin Bottom"
+msgstr "下マージン"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:476
+msgid "Custom Web Fonts"
+msgstr "カスタム Web フォント"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:482
+msgid "Safe Web Fonts"
+msgstr "セーフ Web フォント"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:505
+msgid "Google Web Fonts (Pro)"
+msgstr "Google Web フォント (Pro)"
+
+#: src/Lib/CSFramework/functions/actions.php:34
+msgid "Error: Missing request arguments."
+msgstr "エラー: リクエストの引数がありません。"
+
+#: src/Lib/CSFramework/functions/actions.php:40
+msgid "You do not have required permissions to access."
+msgstr "アクセスに必要な権限がありません。"
+
+#: src/Lib/CSFramework/functions/validate.php:27
+#: src/Lib/CSFramework/functions/validate.php:96
+msgid "Please write a valid email address!"
+msgstr "有効なメールアドレスを入力してください!"
+
+#: src/Lib/CSFramework/functions/validate.php:44
+#: src/Lib/CSFramework/functions/validate.php:118
+msgid "Please write a numeric data!"
+msgstr "数値を入力してください!"
+
+#: src/Lib/CSFramework/functions/validate.php:61
+#: src/Lib/CSFramework/functions/validate.php:139
+msgid "Error! This field is required!"
+msgstr "エラー!この項目は必須です!"
+
+#: src/Lib/CSFramework/functions/validate.php:78
+#: src/Lib/CSFramework/functions/validate.php:160
+msgid "Please write a valid url!"
+msgstr "有効な URL を入力してください!"
+
+#. translators: %s: Number of tabs updated.
+#: src/Modules/ProductTabs/Admin/AdminSupport.php:175
+#, php-format
+msgid "%s tab updated."
+msgid_plural "%s tabs updated."
+msgstr[0] "%s 件のタブを更新しました。"
+
+#. translators: %s: Number of tabs not updated because someone else is editing.
+#: src/Modules/ProductTabs/Admin/AdminSupport.php:177
+#, php-format
+msgid "%s tab not updated, someone is editing it."
+msgid_plural "%s tabs not updated, someone is editing them."
+msgstr[0] "%s 件のタブは他のユーザーが編集中のため更新されませんでした。"
+
+#. translators: %s: Number of tabs permanently deleted.
+#: src/Modules/ProductTabs/Admin/AdminSupport.php:179
+#, php-format
+msgid "%s tab permanently deleted."
+msgid_plural "%s tabs permanently deleted."
+msgstr[0] "%s 件のタブを完全に削除しました。"
+
+#. translators: %s: Number of tabs moved to the Trash.
+#: src/Modules/ProductTabs/Admin/AdminSupport.php:181
+#, php-format
+msgid "%s tab moved to the Trash."
+msgid_plural "%s tabs moved to the Trash."
+msgstr[0] "%s 件のタブをゴミ箱に移動しました。"
+
+#. translators: %s: Number of tabs restored from the Trash.
+#: src/Modules/ProductTabs/Admin/AdminSupport.php:183
+#, php-format
+msgid "%s tab restored from the Trash."
+msgid_plural "%s tabs restored from the Trash."
+msgstr[0] "%s 件のタブをゴミ箱から復元しました。"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:39
+msgid "Section Settings"
+msgstr "セクション設定"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:44
+msgid "Product Tabs on Mobile Device"
+msgstr "モバイル端末での商品タブ"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:46
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:66
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:183
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:345
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:357
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:50
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:194
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:206
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:330
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:463
+msgid "Show"
+msgstr "表示"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:47
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:67
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:184
+#: src/Modules/ProductTabs/Admin/Configs/product-tabs-panel.php:40
+#: src/Modules/ProductTabs/Admin/Configs/product-tabs-panel.php:98
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:346
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:358
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:51
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:195
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:207
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:331
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:464
+msgid "Hide"
+msgstr "非表示"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:53
+msgid "Use Theme's Product Tab Style"
+msgstr "テーマの商品タブスタイルを使用"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:54
+msgid "Enable to prevent the plugin's default tab styling to maintain complete control over your product tabs' appearance. This option is ideal when using custom themes or when you prefer to style your tabs exclusively through your own CSS rules."
+msgstr "有効にすると、プラグインのデフォルトのタブスタイルを適用せず、商品タブの外観を完全に制御できます。カスタムテーマを使用している場合や、独自の CSS ルールのみでタブをスタイリングしたい場合に最適です。"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:56
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:161
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:172
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:146
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:156
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:199
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:353
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:631
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:642
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:194
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:221
+#: src/Modules/WPTabs/Admin/Configs/Settings/Advanced.php:50
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:53
+msgid "Enabled"
+msgstr "有効"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:57
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:162
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:173
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:147
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:157
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:200
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:354
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:632
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:643
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:195
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:222
+#: src/Modules/WPTabs/Admin/Configs/Settings/Advanced.php:51
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:54
+msgid "Disabled"
+msgstr "無効"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:63
+msgid "WooCommerce Default Related Products"
+msgstr "WooCommerce のデフォルト関連商品"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:65
+msgid "Hide WooCommerce’s default related products section on single product page. Recommended when using custom product tabs (e.g., Related, Specific, Best Selling, On Sale, or Latest products) to prevent duplication."
+msgstr "単一商品ページで WooCommerce のデフォルトの関連商品セクションを非表示にします。重複を防ぐため、カスタム商品タブ (関連、指定、ベストセラー、セール中、最新の商品など) を使用している場合におすすめです。"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:78
+msgid "Override WooCommerce Default Tabs"
+msgstr "WooCommerce のデフォルトタブを上書き"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:81
+#: src/Modules/ProductTabs/Admin/Configs/product-tabs-panel.php:19
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:106
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Typography.php:90
+#: src/Modules/ProductTabs/Admin/WooCommerce/DefaultTabsSeeder.php:54
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:110
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:125
+msgid "Description"
+msgstr "説明"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:94
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:123
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:144
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:68
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:71
+msgid "Tab Name"
+msgstr "タブ名"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:95
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:124
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:145
+msgid "Leave it empty to show default tabs name."
+msgstr "空欄にするとデフォルトのタブ名を表示します。"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:101
+msgid "Add Icon"
+msgstr "アイコンを追加"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:110
+#: src/Modules/ProductTabs/Admin/Configs/product-tabs-panel.php:20
+#: src/Modules/ProductTabs/Admin/WooCommerce/DefaultTabsSeeder.php:55
+msgid "Additional Information"
+msgstr "追加情報"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:131
+#: src/Modules/ProductTabs/Admin/Configs/product-tabs-panel.php:21
+#: src/Modules/ProductTabs/Admin/WooCommerce/DefaultTabsSeeder.php:56
+msgid "Reviews"
+msgstr "レビュー"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:158
+msgid "Search in Tab Content"
+msgstr "タブの内容を検索対象にする"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:159
+msgid "Allow customers to find products by matching keywords from product tab titles and their content in search results."
+msgstr "商品タブのタイトルや内容に一致するキーワードで、検索結果から商品を見つけられるようにします。"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:169
+msgid "Add Custom Tab from Product Edit Page"
+msgstr "商品編集ページからカスタムタブを追加"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:170
+msgid "Enable to create product-specific custom tabs from the product edit page."
+msgstr "有効にすると、商品編集ページから商品固有のカスタムタブを作成できます。"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:180
+msgid "WooCommerce Default Tab Heading"
+msgstr "WooCommerce のデフォルトタブ見出し"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:181
+msgid "Hide repeated tab headings (e.g., Description, Additional Information, & Reviews) displayed inside the tab content."
+msgstr "タブの内容内に表示される重複したタブ見出し (説明、追加情報、レビューなど) を非表示にします。"
+
+#: src/Modules/ProductTabs/Admin/Configs/product-tabs-panel.php:67
+msgid "(No Title)"
+msgstr "(タイトルなし)"
+
+#: src/Modules/ProductTabs/Admin/Configs/product-tabs-panel.php:93
+msgid "Override"
+msgstr "上書き"
+
+#: src/Modules/ProductTabs/Admin/Configs/product-tabs-panel.php:127
+msgid "Want to add custom tab content types, such as Image Gallery, Videos, FAQs, Downloads, Map, or Forms — and override/edit them per product?"
+msgstr "画像ギャラリー、動画、FAQ、ダウンロード、地図、フォームなどのカスタムタブコンテンツタイプを追加し、商品ごとに上書き/編集しませんか?"
+
+#: src/Modules/ProductTabs/Admin/Configs/product-tabs-panel.php:128
+msgid "Upgrade to Pro!"
+msgstr "Pro にアップグレード!"
+
+#: src/Modules/ProductTabs/Admin/Configs/Settings.php:51
+msgid "Product Tabs Style"
+msgstr "商品タブのスタイル"
+
+#: src/Modules/ProductTabs/Admin/Configs/Settings.php:72
+#: src/Modules/ProductTabs/Admin/Configs/Settings.php:84
+#: src/Modules/ProductTabs/Admin/UI/TabNavigation.php:87
+msgid "Advanced"
+msgstr "高度な設定"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:76
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:224
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:92
+msgid "Tab Content Type"
+msgstr "タブのコンテンツタイプ"
+
+#. translators: 1: opening "Pro!" link tag, 2: closing link tag.
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:79
+#, php-format
+msgid "Access More Powerful Tab Content Types in %1$sPro!%2$s"
+msgstr "さらに強力なタブコンテンツタイプは %1$sPro!%2$s で利用できます"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:92
+msgid "Products"
+msgstr "商品"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:118
+msgid "Filter Products"
+msgstr "商品を絞り込む"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:121
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:135
+msgid "Latest"
+msgstr "最新"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:122
+msgid "Related"
+msgstr "関連商品"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:123
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:189
+msgid "Specific Products (Pro)"
+msgstr "指定した商品 (Pro)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:124
+msgid "On Sale (Pro)"
+msgstr "セール中 (Pro)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:125
+msgid "Best Selling (Pro)"
+msgstr "ベストセラー (Pro)"
+
+#. translators: 1: opening link tag to the Advanced settings page, 2: closing link tag.
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:129
+#, php-format
+msgid "Hide WooCommerce default related products %1$shere%2$s."
+msgstr "WooCommerce のデフォルトの関連商品を非表示にするには%1$sこちら%2$sをクリックしてください。"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:141
+msgid "Order By"
+msgstr "並び順"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:143
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:148
+msgid "ID"
+msgstr "ID"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:144
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:149
+#: src/Modules/WPTabs/Admin/TabsPostType.php:171
+msgid "Date"
+msgstr "日付"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:145
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:150
+msgid "Random"
+msgstr "ランダム"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:146
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:151
+msgid "Title"
+msgstr "タイトル"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:147
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:152
+msgid "Modified"
+msgstr "更新日"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:148
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:153
+msgid "Menu Order"
+msgstr "メニューの順序"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:149
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:154
+msgid "Drag & Drop"
+msgstr "ドラッグ&ドロップ"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:157
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:162
+msgid "Order"
+msgstr "順序"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:159
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:164
+msgid "Ascending"
+msgstr "昇順"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:160
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:165
+msgid "Descending"
+msgstr "降順"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:168
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:173
+msgid "Limit"
+msgstr "上限"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:169
+msgid "Number of total posts to display. Default value is 8."
+msgstr "表示する投稿の総数。デフォルト値は 8 です。"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:182
+msgid "Show Tab in"
+msgstr "タブの表示先"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:184
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:304
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:340
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:67
+msgid "All Products"
+msgstr "すべての商品"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:185
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:313
+msgid "Brands"
+msgstr "ブランド"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:186
+msgid "Categories (Pro)"
+msgstr "カテゴリー (Pro)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:187
+msgid "Tags (Pro)"
+msgstr "タグ (Pro)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:188
+msgid "SKU (Pro)"
+msgstr "SKU (Pro)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:190
+msgid "Product Visibility (Pro)"
+msgstr "商品の表示状態 (Pro)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:191
+msgid "Product Shipping Classes (Pro)"
+msgstr "商品の配送クラス (Pro)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:192
+msgid "Product Colors (Pro)"
+msgstr "商品の色 (Pro)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:193
+msgid "Product Sizes (Pro)"
+msgstr "商品のサイズ (Pro)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:202
+msgid "Choose Brands"
+msgstr "ブランドを選択"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:208
+msgid "Choose Brand(s)"
+msgstr "ブランドを選択"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:218
+msgid "Exclude"
+msgstr "除外"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:225
+msgid "Specific"
+msgstr "指定"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:241
+msgid "Choose Product(s)"
+msgstr "商品を選択"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:247
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:252
+msgid "Override this tab in each product"
+msgstr "各商品でこのタブを上書き"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:253
+msgid "Enable this option to override the default behavior and customize this tab’s visibility for specific products."
+msgstr "このオプションを有効にすると、デフォルトの動作を上書きして、特定の商品でのこのタブの表示をカスタマイズできます。"
+
+#. translators: 1: start link and strong tag, 2: close link and strong tag, 3: start strong tag, 4: close strong tag. 5: start link and strong tag, 6: close link and strong tag.
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:264
+#, php-format
+msgid "Add unlimited custom tabs with any content to boost engagement and sales — %1$sUpgrade to Pro!%2$s"
+msgstr "任意の内容のカスタムタブを無制限に追加してエンゲージメントと売上を向上 — %1$sPro にアップグレード!%2$s"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:37
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:35
+msgid "Display Settings"
+msgstr "表示設定"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:44
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:83
+msgid "Tabs Style"
+msgstr "タブのスタイル"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:116
+msgid "Spacing Between Tabs"
+msgstr "タブ間の間隔"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:117
+msgid "Spacing between Tabs"
+msgstr "タブ間の間隔"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:131
+msgid "Tabs Name Color"
+msgstr "タブ名の色"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:134
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:150
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:520
+msgid "Active Color"
+msgstr "アクティブ時の色"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:135
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:151
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:521
+msgid "Hover Color"
+msgstr "ホバー時の色"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:147
+msgid "Tabs Name Background"
+msgstr "タブ名の背景"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:162
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:163
+msgid "Tabs Name Padding"
+msgstr "タブ名のパディング"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:177
+msgid "Tabs Bottom Line"
+msgstr "タブの下線"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:190
+msgid "Tabs Vertical Line"
+msgstr "タブの縦線"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:203
+msgid "Active Tab Line"
+msgstr "アクティブタブのライン"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:218
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:203
+msgid "Active Tab Indicator Arrow"
+msgstr "アクティブタブのインジケーター矢印"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:244
+msgid "Tabs Description"
+msgstr "タブの説明"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:249
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:250
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:216
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:217
+msgid "Space Between Tabs and Description"
+msgstr "タブと説明の間隔"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:266
+msgid "Description Color"
+msgstr "説明の色"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:269
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:88
+msgid "Background"
+msgstr "背景"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:280
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:168
+msgid "Description Border"
+msgstr "説明のボーダー"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:295
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:296
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:155
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:156
+msgid "Description Padding"
+msgstr "説明のパディング"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:309
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:296
+msgid "When Screen Width is Less Than"
+msgstr "画面幅がこれより小さい場合"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:323
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:311
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:314
+msgid "Tabs Mode on Small Screen"
+msgstr "小さい画面でのタブモード"
+
+#. translators: 1: start div tag, 2: close div tag, 3: start div tag, 4: start anchor tag, 5: close anchor tag, 6: start anchor tag, 7: close anchor tag
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:326
+#, php-format
+msgid "%1$sTabs Mode on Small Screen%2$sChoose how your tabs behave on small screens, such as mobile devices. You can select \"Full Width\" to maintain the current layout or \"Accordion\" to switch to a collapsible format, ensuring the best user experience on mobile.%3$sOpen Docs%4$sOpen Live Demo%5$s"
+msgstr "%1$s小さい画面でのタブモード%2$sモバイル端末などの小さい画面でのタブの動作を選択します。「全幅」を選択すると現在のレイアウトを維持し、「アコーディオン」を選択すると折りたたみ形式に切り替わり、モバイルで最適なユーザー体験を提供します。%3$sドキュメントを開く%4$sライブデモを開く%5$s"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:334
+msgid "Same as Desktop"
+msgstr "デスクトップと同じ"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:335
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:320
+msgid "Full Width"
+msgstr "全幅"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:343
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:328
+msgid "Expand and Collapse Icon"
+msgstr "展開/折りたたみアイコン"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:355
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:442
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:461
+msgid "Tabs Icon"
+msgstr "タブのアイコン"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:37
+msgid "General Settings"
+msgstr "一般設定"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:44
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:41
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:45
+msgid "Tabs Layout"
+msgstr "タブのレイアウト"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:53
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:65
+msgid "Vertical Right"
+msgstr "縦型 (右)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:58
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:70
+msgid "Vertical Left"
+msgstr "縦型 (左)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:71
+msgid "Below Summary"
+msgstr "概要の下"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:77
+msgid "Accordion Below"
+msgstr "アコーディオン (概要の下)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:88
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:88
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:92
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:126
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:129
+msgid "Tabs Alignment"
+msgstr "タブの配置"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:107
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:115
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:149
+msgid "Justified"
+msgstr "両端揃え"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:118
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:159
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:163
+msgid "Activator Event"
+msgstr "切り替えイベント"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:120
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:169
+msgid "On Click"
+msgstr "クリック時"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:121
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:170
+msgid "Mouseover"
+msgstr "マウスオーバー"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:130
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:133
+msgid "AutoPlay Delay Time"
+msgstr "自動再生の遅延時間"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:134
+msgid "Set autoplay delay or interval time. The amount of time to delay between automatically cycling to the next tab. e.g. 1000 milliseconds(ms) = 1 second."
+msgstr "自動再生の遅延時間または間隔を設定します。次のタブへ自動で切り替わるまでの待機時間です。例: 1000 ミリ秒 (ms) = 1 秒。"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:145
+msgid "Pause on Hover"
+msgstr "ホバー時に一時停止"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:155
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:220
+msgid "Preloader"
+msgstr "プリローダー"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:166
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:167
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:232
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:233
+msgid "Content Height"
+msgstr "コンテンツの高さ"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:167
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:75
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:204
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:241
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:271
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:316
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:350
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:544
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:47
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:94
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:131
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:165
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:233
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:82
+msgid "Open Docs"
+msgstr "ドキュメントを開く"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:167
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:75
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:204
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:242
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:272
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:317
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:351
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:545
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:48
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:95
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:132
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:166
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:233
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:83
+msgid "Live Demo"
+msgstr "ライブデモ"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:170
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:235
+msgid "Auto"
+msgstr "自動"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:171
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:236
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:49
+msgid "Custom"
+msgstr "カスタム"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:181
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:182
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:245
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:246
+msgid "Initial Open Tab"
+msgstr "初期表示タブ"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:191
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:194
+msgid "Tab Hash Anchor at URL"
+msgstr "URL のタブハッシュアンカー"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:195
+msgid "Choose how the tab’s hash appears in the URL for SEO-friendly slugs and shareable links."
+msgstr "SEO に適したスラッグや共有しやすいリンクのため、URL でのタブのハッシュの表示方法を選択します。"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:196
+msgid "Tab Slug – Uses the tab’s slug (e.g., #overview)."
+msgstr "タブのスラッグ – タブのスラッグを使用します (例: #overview)。"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:197
+msgid "Tab Slug with ID – Combines slug and ID (e.g., #overview-12)."
+msgstr "ID 付きタブスラッグ – スラッグと ID を組み合わせます (例: #overview-12)。"
+
+#. translators: 1: start link and strong tag, 2: close link and strong tag, 3: start strong tag, 4: close strong tag. 5: start link and strong tag, 6: close link and strong tag.
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:211
+#, php-format
+msgid "Highlight Product Info Perfectly with More Beautiful & Customizable Tabs Layouts to Boost Sales — %1$sUpgrade to Pro!%2$s"
+msgstr "より美しくカスタマイズ可能なタブレイアウトで商品情報を効果的に強調し、売上を向上 — %1$sPro にアップグレード!%2$s"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Typography.php:37
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:36
+msgid "Typography"
+msgstr "タイポグラフィ"
+
+#. translators: 1: start link and bold tag, 2: close tag 3: start bold tag 4: close bold tag.
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Typography.php:45
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:45
+#, php-format
+msgid "Access 1500+ Google Fonts & Advanced Typography Options — %1$sUpgrade to Pro!%2$s"
+msgstr "1500 以上の Google Fonts と高度なタイポグラフィオプションを利用 — %1$sPro にアップグレード!%2$s"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Typography.php:57
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:87
+msgid "Enable Google Fonts for Tab Name"
+msgstr "タブ名に Google Fonts を有効化"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Typography.php:63
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:223
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:93
+msgid "Tabs Name"
+msgstr "タブ名"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Typography.php:84
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:119
+msgid "Enable Google Fonts for Tab Description"
+msgstr "タブの説明に Google Fonts を有効化"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:61
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:72
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:73
+#: src/Modules/ProductTabs/Admin/UI/TabNavigation.php:83
+#: src/Modules/ProductTabs/Admin/WooCommerce/WooIntegration.php:57
+#: src/Modules/WPTabs/Admin/Configs/Settings/Advanced.php:49
+msgid "Product Tabs"
+msgstr "商品タブ"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:62
+#: src/Modules/WPTabs/Admin/TabsPostType.php:40
+msgid "Tabs"
+msgstr "タブ"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:64
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:59
+msgid "+ Add New Tab"
+msgstr "+ 新規タブを追加"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:65
+msgid "Edit Tab"
+msgstr "タブを編集"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:66
+msgid "New Tab"
+msgstr "新しいタブ"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:67
+msgid "View Tab"
+msgstr "タブを表示"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:68
+msgid "Search"
+msgstr "検索"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:69
+msgid "No tabs found."
+msgstr "タブが見つかりません。"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:70
+msgid "No tabs found in trash."
+msgstr "ゴミ箱にタブが見つかりません。"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:71
+#: src/Modules/WPTabs/Admin/TabsPostType.php:49
+msgid "Parent Item:"
+msgstr "親アイテム:"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:73
+msgid "NEW!"
+msgstr "NEW!"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:142
+msgid "Product tab updated."
+msgstr "商品タブを更新しました。"
+
+#. translators: %s: Revision date and time.
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:144
+#, php-format
+msgid "Product tab restored to revision from %s."
+msgstr "%s のリビジョンから商品タブを復元しました。"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:145
+msgid "Product tab published."
+msgstr "商品タブを公開しました。"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:146
+msgid "Product tab saved."
+msgstr "商品タブを保存しました。"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:147
+msgid "Product tab submitted."
+msgstr "商品タブを送信しました。"
+
+#. translators: %s: Scheduled date and time.
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:149
+#, php-format
+msgid "Product tab scheduled for: <strong>%1$s</strong>."
+msgstr "商品タブの公開予約日時: <strong>%1$s</strong>"
+
+#. translators: %s: Scheduled date and time.
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:149
+msgid "M j, Y @ G:i"
+msgstr "Y年n月j日 @ G:i"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:150
+msgid "Product tab draft updated."
+msgstr "商品タブの下書きを更新しました。"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:151
+msgid "tab moved to the Trash."
+msgstr "タブをゴミ箱に移動しました。"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:152
+msgid "tab restored from the Trash."
+msgstr "タブをゴミ箱から復元しました。"
+
+#: src/Modules/ProductTabs/Admin/SaveHooks.php:70
+msgid "Save Tab"
+msgstr "タブを保存"
+
+#: src/Modules/ProductTabs/Admin/SaveHooks.php:440
+msgid "You do not have permission to order tabs."
+msgstr "タブを並べ替える権限がありません。"
+
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:225
+msgid "Show Tab In"
+msgstr "タブの表示先"
+
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:226
+msgid "Enable/Disable"
+msgstr "有効/無効"
+
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:307
+msgid "Categories"
+msgstr "カテゴリー"
+
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:310
+msgid "Tags"
+msgstr "タグ"
+
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:316
+msgid "SKU"
+msgstr "SKU"
+
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:319
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:69
+msgid "Specific Products"
+msgstr "指定した商品"
+
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:352
+msgid "Brand"
+msgstr "ブランド"
+
+#. translators: %1$s and %2$s are HTML links
+#: src/Modules/ProductTabs/Admin/UI/Notices.php:84
+#, php-format
+msgid "You must install and activate the %1$sWooCommerce%2$s plugin to run the <strong>Product Tabs</strong> smoothly in Smart Tabs. Don’t need it? Just disable the %3$sProduct Tabs%4$s option to hide this notice."
+msgstr "Smart Tabs で<strong>商品タブ</strong>をスムーズに動作させるには、%1$sWooCommerce%2$s プラグインをインストールして有効化する必要があります。不要な場合は、%3$s商品タブ%4$s オプションを無効にするとこの通知は非表示になります。"
+
+#: src/Modules/ProductTabs/Frontend/Frontend.php:376
+msgid "Tab content unavailable."
+msgstr "タブの内容を利用できません。"
+
+#: src/Modules/ProductTabs/Frontend/Frontend.php:425
+msgid "Unsupported override tab type."
+msgstr "サポートされていない上書きタブタイプです。"
+
+#: src/Modules/ProductTabs/Frontend/Frontend.php:449
+msgid "No content available."
+msgstr "利用できるコンテンツがありません。"
+
+#: src/Modules/ProductTabs/Frontend/Frontend.php:523
+msgid "No products found."
+msgstr "商品が見つかりません。"
+
+#: src/Modules/WPTabs/Admin/Admin.php:72
+msgid "No tabs to duplicate has been supplied!"
+msgstr "複製するタブが指定されていません!"
+
+#: src/Modules/WPTabs/Admin/Admin.php:89
+msgid "No shortcode to duplicate has been supplied!"
+msgstr "複製するショートコードが指定されていません!"
+
+#. translators: %s: original tab group ID.
+#: src/Modules/WPTabs/Admin/Admin.php:158
+#, php-format
+msgid "Tabs creation failed, could not find original tabs: %s"
+msgstr "タブの作成に失敗しました。元のタブが見つかりません: %s"
+
+#: src/Modules/WPTabs/Admin/Admin.php:176
+msgid "Duplicate"
+msgstr "複製"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:42
+msgid "Tabs Name & Description"
+msgstr "タブ名と説明"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:48
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:64
+msgid "Tabs Section Title"
+msgstr "タブセクションのタイトル"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:58
+msgid "Tab Name HTML Tag"
+msgstr "タブ名の HTML タグ"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:74
+msgid "Tab Name BG Color Type"
+msgstr "タブ名の背景色タイプ"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:75
+msgid "Title Background Color Type"
+msgstr "タイトルの背景色タイプ"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:78
+msgid "Gradient"
+msgstr "グラデーション"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:85
+msgid "Tab Name BG Color"
+msgstr "タブ名の背景色"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:89
+msgid "Active BG"
+msgstr "アクティブ時の背景"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:90
+msgid "Hover BG"
+msgstr "ホバー時の背景"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:102
+msgid "Gradient Color"
+msgstr "グラデーションカラー"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:120
+msgid "Tab Name Padding"
+msgstr "タブ名のパディング"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:122
+msgid "Title Padding"
+msgstr "タイトルのパディング"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:135
+msgid "Border"
+msgstr "ボーダー"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:149
+msgid "Description Background Color"
+msgstr "説明の背景色"
+
+#. translators: 1: start bold tag 2: close bold tag 3: start link and bold tag, 4: close tag.
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:182
+#, php-format
+msgid "Unlock additional settings for Tab Name & Description — %1$sUpgrade to Pro!%2$s"
+msgstr "タブ名と説明の追加設定を利用 — %1$sPro にアップグレード!%2$s"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:192
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:151
+msgid "Tabs Subtitle"
+msgstr "タブのサブタイトル"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:204
+msgid "Active Tab Indicator Arrow (Pro)"
+msgstr "アクティブタブのインジケーター矢印 (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:236
+msgid "Active Tab Style"
+msgstr "アクティブタブのスタイル"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:239
+msgid "Active Tab Style (Pro)"
+msgstr "アクティブタブのスタイル (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:240
+msgid "Choose how the currently selected tab looks. You can add a line to the Top or Bottom of tab's title to make it stand out."
+msgstr "選択中のタブの見た目を選択します。タブタイトルの上または下にラインを追加して目立たせることができます。"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:266
+msgid "Flat Tab Style"
+msgstr "フラットタブスタイル"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:269
+msgid "Flat Tab Style (Pro)"
+msgstr "フラットタブスタイル (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:270
+msgid "Select the Underline option to enhance your tabs with flat underline positioned below the tab navigation for a clean and modern look."
+msgstr "下線オプションを選択すると、タブナビゲーションの下にフラットな下線が表示され、すっきりとしたモダンな外観になります。"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:281
+msgid "Underline"
+msgstr "下線"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:290
+msgid "Responsive Screen"
+msgstr "レスポンシブ画面"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:315
+msgid "Choose how your tabs behave on small screens, such as mobile devices. You can select \"Full Width\" to maintain the current layout or \"Accordion\" to switch to a collapsible format, ensuring the best user experience on mobile."
+msgstr "モバイル端末などの小さい画面でのタブの動作を選択します。「全幅」を選択すると現在のレイアウトを維持し、「アコーディオン」を選択すると折りたたみ形式に切り替わり、モバイルで最適なユーザー体験を提供します。"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:339
+msgid "Description Animation"
+msgstr "説明のアニメーション"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:345
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:348
+msgid "Animation"
+msgstr "アニメーション"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:349
+msgid "You can select animation to enhance your tab with over 50+ fascinating animations to add dynamic and eye-catching effects to your content."
+msgstr "50 種類以上の魅力的なアニメーションから選択して、コンテンツに動きのある目を引く効果を追加できます。"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:362
+msgid "Animation Style"
+msgstr "アニメーションスタイル"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:365
+msgid "fadeIn"
+msgstr "fadeIn"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:366
+msgid "fadeInDown"
+msgstr "fadeInDown"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:367
+msgid "fadeInLeft (Pro)"
+msgstr "fadeInLeft (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:368
+msgid "fadeInRight (Pro)"
+msgstr "fadeInRight (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:369
+msgid "fadeInUp (Pro)"
+msgstr "fadeInUp (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:370
+msgid "fadeInDownBig (Pro)"
+msgstr "fadeInDownBig (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:371
+msgid "fadeInLeftBig (Pro)"
+msgstr "fadeInLeftBig (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:372
+msgid "fadeInRightBig (Pro)"
+msgstr "fadeInRightBig (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:373
+msgid "fadeInUpBig (Pro)"
+msgstr "fadeInUpBig (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:374
+msgid "zoomIn (Pro)"
+msgstr "zoomIn (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:375
+msgid "zoomInDown (Pro)"
+msgstr "zoomInDown (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:376
+msgid "zoomInLeft (Pro)"
+msgstr "zoomInLeft (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:377
+msgid "zoomInRight (Pro)"
+msgstr "zoomInRight (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:378
+msgid "zoomInUp (Pro)"
+msgstr "zoomInUp (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:379
+msgid "zoomOut (Pro)"
+msgstr "zoomOut (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:380
+msgid "slideInDown (Pro)"
+msgstr "slideInDown (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:381
+msgid "slideInLeft (Pro)"
+msgstr "slideInLeft (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:382
+msgid "slideInRight (Pro)"
+msgstr "slideInRight (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:383
+msgid "slideInUp (Pro)"
+msgstr "slideInUp (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:384
+msgid "flip (Pro)"
+msgstr "flip (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:385
+msgid "flipInX (Pro)"
+msgstr "flipInX (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:386
+msgid "flipInY (Pro)"
+msgstr "flipInY (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:387
+msgid "bounce (Pro)"
+msgstr "bounce (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:388
+msgid "bounceIn (Pro)"
+msgstr "bounceIn (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:389
+msgid "bounceInLeft (Pro)"
+msgstr "bounceInLeft (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:390
+msgid "bounceInRight (Pro)"
+msgstr "bounceInRight (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:391
+msgid "bounceInUp (Pro)"
+msgstr "bounceInUp (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:392
+msgid "bounceInDown (Pro)"
+msgstr "bounceInDown (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:393
+msgid "rotateIn (Pro)"
+msgstr "rotateIn (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:394
+msgid "rotateInDownLeft (Pro)"
+msgstr "rotateInDownLeft (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:395
+msgid "rotateInDownRight (Pro)"
+msgstr "rotateInDownRight (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:396
+msgid "rotateInUpLeft (Pro)"
+msgstr "rotateInUpLeft (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:397
+msgid "rotateInUpRight (Pro)"
+msgstr "rotateInUpRight (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:398
+msgid "backInDown (Pro)"
+msgstr "backInDown (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:399
+msgid "backInLeft (Pro)"
+msgstr "backInLeft (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:400
+msgid "flash (Pro)"
+msgstr "flash (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:401
+msgid "pulse (Pro)"
+msgstr "pulse (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:402
+msgid "shake (Pro)"
+msgstr "shake (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:403
+msgid "swing (Pro)"
+msgstr "swing (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:404
+msgid "tada (Pro)"
+msgstr "tada (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:405
+msgid "wobble (Pro)"
+msgstr "wobble (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:406
+msgid "rubberBand (Pro)"
+msgstr "rubberBand (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:407
+msgid "heartBeat (Pro)"
+msgstr "heartBeat (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:408
+msgid "jello (Pro)"
+msgstr "jello (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:409
+msgid "headShake (Pro)"
+msgstr "headShake (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:410
+msgid "lightSpeedIn (Pro)"
+msgstr "lightSpeedIn (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:411
+msgid "jackInTheBox (Pro)"
+msgstr "jackInTheBox (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:412
+msgid "rollIn (Pro)"
+msgstr "rollIn (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:420
+msgid "Transition Delay"
+msgstr "トランジションの遅延"
+
+#. translators: 1: start strong tag 2: close strong tag 3: start link and bold tag, 4: close tag.
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:432
+#, php-format
+msgid "To unlock %1$s50+ elegant Tabs Animations%2$s settings, %3$sUpgrade to Pro!%4$s"
+msgstr "%1$s50 種類以上の洗練されたタブアニメーション%2$s設定を利用するには、%3$sPro にアップグレード!%4$s"
+
+#. translators: 1: start link and blod tag, 2: close tag.
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:451
+#, php-format
+msgid "To unlock the following essential Tabs Icon options, %1$sUpgrade to Pro!%2$s"
+msgstr "以下の重要なタブアイコンオプションを利用するには、%1$sPro にアップグレード!%2$s"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:472
+msgid "Icon Size"
+msgstr "アイコンサイズ"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:494
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:495
+msgid "Space Between Title and Icon"
+msgstr "タイトルとアイコンの間隔"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:517
+msgid "Icon Color"
+msgstr "アイコンの色"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:539
+msgid "Icon Position"
+msgstr "アイコンの位置"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:542
+msgid "Icon Position (Pro)"
+msgstr "アイコンの位置 (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:543
+msgid "This option allows you to specify the position of icons within your tab interface. You can place icons to the Top, Right, Bottom and Left of tab's title."
+msgstr "タブ内のアイコンの位置を指定します。タブタイトルの上、右、下、左にアイコンを配置できます。"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:568
+msgid "Image & Video Gallery"
+msgstr "画像・動画ギャラリー"
+
+#. translators: 1: start link and blod tag, 2: close tag.
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:577
+#, php-format
+msgid "Unlock Image & Video Gallery Tabs with lightbox features & more— %1$sUpgrade to Pro!%2$s"
+msgstr "ライトボックス機能付きの画像・動画ギャラリータブなどを利用 — %1$sPro にアップグレード!%2$s"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:588
+msgid "Layout Preset"
+msgstr "レイアウトプリセット"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:590
+msgid "Grid"
+msgstr "グリッド"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:591
+msgid "Masonry"
+msgstr "メイソンリー"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:600
+msgid "Columns"
+msgstr "カラム"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:615
+msgid "Space Between"
+msgstr "間隔"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:630
+msgid "Caption"
+msgstr "キャプション"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:641
+msgid "Image Gallery Lightbox"
+msgstr "画像ギャラリーのライトボックス"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:652
+msgid "Video Play Mode"
+msgstr "動画の再生モード"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:654
+msgid "Inline"
+msgstr "インライン"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:655
+msgid "Lightbox"
+msgstr "ライトボックス"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:34
+msgid "Tabs Settings"
+msgstr "タブ設定"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:46
+msgid "Choose a layout from five individual layout styles to customize how your tabs are displayed in the frontend."
+msgstr "5 種類のレイアウトスタイルから選択して、フロントエンドでのタブの表示をカスタマイズします。"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:53
+msgid "Horizontal Top"
+msgstr "横型 (上)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:59
+msgid "Horizontal Bottom"
+msgstr "横型 (下)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:76
+msgid "Tabs Carousel"
+msgstr "タブカルーセル"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:93
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:130
+msgid "Choose where you want your tabs to appear – at the top, right, bottom, or left of your content, allowing you to customize their position to best suit your layout and design."
+msgstr "コンテンツの上、右、下、左のどこにタブを表示するかを選択し、レイアウトやデザインに最適な位置にカスタマイズできます。"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:164
+msgid "Set an event to switch between tabs with AutoPlay (Pro), On Click, or Mouse Hover."
+msgstr "タブを切り替えるイベントを、自動再生 (Pro)、クリック時、マウスホバーから設定します。"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:177
+msgid "Space Between Tabs"
+msgstr "タブ間の間隔"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:178
+msgid "Margin between Tabs"
+msgstr "タブ間のマージン"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:193
+msgid "Anchor Link for Tabs"
+msgstr "タブのアンカーリンク"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:202
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:206
+msgid "Link Type"
+msgstr "リンクタイプ"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:207
+msgid "Tab ID - Adds the tab's unique ID to the URL. i.e. https://example.com/#tab-id"
+msgstr "タブ ID - タブの一意の ID を URL に追加します。例: https://example.com/#tab-id"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:208
+msgid "Tab Title - Adds a URL-friendly version of the tab title (slug) to the URL. i.e. https://example.com/#tab-title-xx"
+msgstr "タブタイトル - タブタイトルを URL 向けに変換したもの (スラッグ) を URL に追加します。例: https://example.com/#tab-title-xx"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:211
+msgid "Tab ID"
+msgstr "タブ ID"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:212
+msgid "Tab Title"
+msgstr "タブタイトル"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:46
+msgid "Tabs Source Type"
+msgstr "タブのソースタイプ"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:50
+msgid "Post"
+msgstr "投稿"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:58
+msgid "Tabs Content"
+msgstr "タブの内容"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:61
+msgid "Item :"
+msgstr "アイテム:"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:77
+msgid "Make it Deep-Linking"
+msgstr "ディープリンクにする"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:80
+msgid "Make it Deep-Linking (Pro)"
+msgstr "ディープリンクにする (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:81
+msgid "Check to enable the ability to associate a direct link or URL with a specific tab"
+msgstr "特定のタブに直接リンクや URL を関連付けられるようにするにはチェックしてください"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:120
+msgid "Post Type"
+msgstr "投稿タイプ"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:124
+msgid "Select Post Type"
+msgstr "投稿タイプを選択"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:133
+msgid "Filter Posts"
+msgstr "投稿を絞り込む"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:136
+msgid "Taxonomy (Pro)"
+msgstr "タクソノミー (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:137
+msgid "Specific Posts (Pro)"
+msgstr "指定した投稿 (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:146
+msgid "Order by"
+msgstr "並び順"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:175
+msgid "Number of total posts to display. Default value is 6."
+msgstr "表示する投稿の総数。デフォルト値は 6 です。"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:57
+msgid "Load Tabs Section Title Font"
+msgstr "タブセクションタイトルのフォントを読み込む"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:145
+msgid "Load Subtitle Font"
+msgstr "サブタイトルのフォントを読み込む"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:186
+msgid "How To Use"
+msgstr "使い方"
+
+#: src/Modules/WPTabs/Admin/Configs/Metabox.php:46
+msgid "Live Preview"
+msgstr "ライブプレビュー"
+
+#: src/Modules/WPTabs/Admin/Configs/Metabox.php:87
+msgid "Shortcode Section"
+msgstr "ショートコードセクション"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/Additional.php:37
+msgid "Additional CSS"
+msgstr "追加 CSS"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/Additional.php:43
+msgid "Custom CSS"
+msgstr "カスタム CSS"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/Advanced.php:36
+msgid "Advanced Controls"
+msgstr "高度な管理"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/Advanced.php:42
+msgid "Clean-up Data on Deletion"
+msgstr "削除時にデータを消去"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/Advanced.php:43
+msgid "Check this box if you would like Smart Tabs to completely remove all of its data when the plugin is deleted."
+msgstr "プラグインの削除時に Smart Tabs のすべてのデータを完全に削除する場合は、このボックスにチェックを入れてください。"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/Advanced.php:52
+msgid "Disable this option if your website does not have a WooCommerce store. In this case, the product tabs functionality will not be loaded, keeping your admin panel optimized and faster."
+msgstr "サイトに WooCommerce ストアがない場合は、このオプションを無効にしてください。この場合、商品タブ機能は読み込まれず、管理画面を最適で高速な状態に保てます。"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/UpgradeToPro.php:37
+msgid "UPGRADE TO PRO"
+msgstr "PRO にアップグレード"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:33
+msgid "Woo Tab Group"
+msgstr "Woo タブグループ"
+
+#. translators: %s is the link to the Woo Product Tabs generator page.
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:40
+#, php-format
+msgid "⚠️ Note: We've introduced a new and powerful %s feature that gives you full control to create and customize individual tabs per product — with advanced options, flexible layouts, and complete content freedom. Your existing Woo Tabs Group settings will continue to work as before. However, we recommend switching to the new Woo Product Tabs style to take advantage of all the new capabilities."
+msgstr "⚠️ 注意: 商品ごとに個別のタブを作成・カスタマイズできる、新しく強力な %s 機能を導入しました。高度なオプション、柔軟なレイアウト、自由なコンテンツ作成が可能です。 既存の Woo タブグループの設定は引き続きこれまでどおり動作します。ただし、新しい機能をすべて活用するため、新しい Woo 商品タブ方式への切り替えをおすすめします。"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:44
+msgid "Woo Product Tabs"
+msgstr "Woo 商品タブ"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:51
+msgid "WooCommerce Additional Tabs"
+msgstr "WooCommerce 追加タブ"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:65
+msgid "Display Tabs on"
+msgstr "タブの表示先"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:68
+msgid "Category"
+msgstr "カテゴリー"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:77
+msgid "Specific Product(s)"
+msgstr "指定した商品"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:92
+msgid "Choose Product"
+msgstr "商品を選択"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:99
+msgid "Category Term(s)"
+msgstr "カテゴリーのターム"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:104
+msgid "Choose term(s)"
+msgstr "タームを選択"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:114
+msgid "Select Tabs Group(s)"
+msgstr "タブグループを選択"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:122
+msgid "Select tabs group(s)"
+msgstr "タブグループを選択"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:132
+msgid "Tabs Priority"
+msgstr "タブの優先度"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:39
+#: src/Modules/WPTabs/Admin/TabsPostType.php:51
+msgid "Tab Groups"
+msgstr "タブグループ"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:42
+msgid "Add New Tab Group"
+msgstr "新規タブグループを追加"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:43
+msgid "Edit Tab Group"
+msgstr "タブグループを編集"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:44
+msgid "New Tab Group"
+msgstr "新規タブグループ"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:45
+msgid "View Tab Group"
+msgstr "タブグループを表示"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:46
+msgid "Search Tabs"
+msgstr "タブを検索"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:47
+msgid "No Tab Group found."
+msgstr "タブグループが見つかりません。"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:48
+msgid "No Tab Group found in trash."
+msgstr "ゴミ箱にタブグループが見つかりません。"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:137
+#: src/Modules/WPTabs/Admin/TabsPostType.php:140
+msgid "Tabs updated."
+msgstr "タブを更新しました。"
+
+#. translators: %s: post ID.
+#: src/Modules/WPTabs/Admin/TabsPostType.php:143
+#, php-format
+msgid "Tabs restored to revision from %s"
+msgstr "%s のリビジョンからタブを復元しました"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:146
+msgid "Tabs published."
+msgstr "タブを公開しました。"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:147
+msgid "Tabs saved."
+msgstr "タブを保存しました。"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:148
+msgid "Tabs submitted."
+msgstr "タブを送信しました。"
+
+#. translators: 1: start strong tag, 2: date time, 3: close strong tag.
+#: src/Modules/WPTabs/Admin/TabsPostType.php:151
+#, php-format
+msgid "Tabs scheduled for: %1$s %2$s %3$s."
+msgstr "タブの公開予約日時: %1$s %2$s %3$s"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:156
+msgid "Tabs draft updated."
+msgstr "タブの下書きを更新しました。"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:169
+msgid "Name"
+msgstr "名前"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:170
+msgid "Shortcode"
+msgstr "ショートコード"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:185
+msgid "copy the shortcode"
+msgstr "ショートコードをコピー"
+
+#: src/Modules/WPTabs/Frontend/partials/tab-post/post-meta.php:20
+msgid "By "
+msgstr "作成者: "
+
+#: src/Modules/WPTabs/Frontend/partials/tab-post/post-meta.php:22
+msgid "On "
+msgstr "日付: "
+
+#: src/Integration/GutenbergBlock/build/index.js:1
+#: src/Integration/GutenbergBlock/src/shortcode/dynamicShortcode.js:13
+msgid "-- Select a tabs group --"
+msgstr "-- タブグループを選択 --"
+
+#: src/Integration/GutenbergBlock/build/index.js:1
+#: src/Integration/GutenbergBlock/src/index.js:27
+msgid "Use Smart Tabs to insert a tabs group in your page"
+msgstr "Smart Tabs を使ってページにタブグループを挿入"
+
+#: src/Integration/GutenbergBlock/build/index.js:1
+#: src/Integration/GutenbergBlock/src/index.js:129
+msgid "No shortcode found."
+msgstr "ショートコードが見つかりません。"
+
+#: src/Integration/GutenbergBlock/build/index.js:1
+#: src/Integration/GutenbergBlock/src/index.js:132
+msgid "Create a shortcode now!"
+msgstr "今すぐショートコードを作成!"
+
+#: src/Integration/GutenbergBlock/build/index.js:1
+#: src/Integration/GutenbergBlock/src/index.js:159
+msgid "Select a tabs group"
+msgstr "タブグループを選択"
+
+#~ msgid "Tabs Alignemnt"
+#~ msgstr "タブの配置"
+
+#~ msgid " updated."
+#~ msgstr " 更新しました。"
+
+#~ msgid "Refund Policy"
+#~ msgstr "返金保証"

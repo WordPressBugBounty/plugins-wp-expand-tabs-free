@@ -133,7 +133,7 @@ class AdminMenus {
 			__( 'Upgrade to Pro', 'wp-expand-tabs-free' ),
 			'<a class="sp-wp-tabs-upgrade-btn-wrapper" href="https://wptabs.com/pricing/?ref=1" target="_blank">
         		<span class="sp-wp-tabs-upgrade-btn">
-            		<span class="sp-wp-tabs-go-pro-icon"></span> Upgrade to Pro
+            		<span class="sp-wp-tabs-go-pro-icon"></span> ' . esc_html__( 'Upgrade to Pro', 'wp-expand-tabs-free' ) . '
         		</span>
     		</a>',
 			'manage_options',
@@ -246,7 +246,7 @@ class AdminMenus {
 						if ( $this->is_plugin_installed( $plugin_slug, $plugin_file ) ) {
 							if ( $this->is_plugin_active( $plugin_slug, $plugin_file ) ) {
 								?>
-										<button type="button" class="button button-disabled" disabled="disabled">Active</button>
+										<button type="button" class="button button-disabled" disabled="disabled"><?php esc_html_e( 'Active', 'wp-expand-tabs-free' ); ?></button>
 									<?php
 							} else {
 								?>
@@ -271,7 +271,10 @@ class AdminMenus {
 						</div>
 						<div class="desc column-description">
 							<p><?php echo esc_html( isset( $plugin['short_description'] ) ? $plugin['short_description'] : '' ); ?></p>
-							<p class="authors"> <cite>By <a href="https://shapedplugin.com/">ShapedPlugin LLC</a></cite></p>
+							<p class="authors"> <cite><?php
+							/* translators: %s: plugin author link. */
+							printf( esc_html__( 'By %s', 'wp-expand-tabs-free' ), '<a href="https://shapedplugin.com/">ShapedPlugin LLC</a>' );
+							?></cite></p>
 						</div>
 					</div>
 					<?php
@@ -305,7 +308,10 @@ class AdminMenus {
 					if ( isset( $plugin['active_installs'] ) ) {
 						?>
 						<div class="column-downloaded">
-						<?php echo esc_html( number_format_i18n( $plugin['active_installs'] ) ) . esc_html__( '+ Active Installations', 'wp-expand-tabs-free' ); ?>
+						<?php
+						/* translators: %s: number of active installations. */
+						echo esc_html( sprintf( __( '%s+ Active Installations', 'wp-expand-tabs-free' ), number_format_i18n( $plugin['active_installs'] ) ) );
+						?>
 						</div>
 									<?php
 					}
@@ -314,7 +320,10 @@ class AdminMenus {
 						?>
 						<div class="column-compatibility">
 							<strong><?php esc_html_e( 'Last Updated:', 'wp-expand-tabs-free' ); ?></strong>
-							<span><?php echo esc_html( human_time_diff( $plugin['last_updated'] ) ) . ' ' . esc_html__( 'ago', 'wp-expand-tabs-free' ); ?></span>
+							<span><?php
+							/* translators: %s: human-readable time difference, e.g. "2 days". */
+							echo esc_html( sprintf( __( '%s ago', 'wp-expand-tabs-free' ), human_time_diff( $plugin['last_updated'] ) ) );
+							?></span>
 						</div>
 									<?php
 					}

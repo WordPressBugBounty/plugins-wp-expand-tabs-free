@@ -48,7 +48,7 @@ class Settings {
 				'show_reset_section' => true,
 				'show_search'        => false,
 				'show_footer'        => false,
-				'framework_title'    => 'Product Tabs Style',
+				'framework_title'    => __( 'Product Tabs Style', 'wp-expand-tabs-free' ),
 				'framework_class'    => 'sp-woo_product_tabs__options',
 				'theme'              => 'light',
 			)
@@ -81,7 +81,7 @@ class Settings {
 				'show_reset_section' => true,
 				'show_search'        => false,
 				'show_footer'        => false,
-				'framework_title'    => 'Advanced',
+				'framework_title'    => __( 'Advanced', 'wp-expand-tabs-free' ),
 				'framework_class'    => 'sp-woo_product_tabs__options',
 				'theme'              => 'light',
 			)

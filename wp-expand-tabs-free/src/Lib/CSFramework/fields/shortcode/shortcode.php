@@ -47,7 +47,12 @@ if ( ! class_exists( 'SP_WP_TABS_Field_shortcode' ) ) {
 			$type    = ( ! empty( $this->field['attributes']['type'] ) ) ? $this->field['attributes']['type'] : 'text';
 			$post_id = get_the_ID();
 			if ( ! empty( $this->field['shortcode'] ) && 'manage_view' === $this->field['shortcode'] ) {
-				echo ( ! empty( $post_id ) ) ? '<div class="sp-tab__scode-scode-wrap"><p>To display the Tabs, copy and paste this shortcode into your post, page, custom post, or block editor. <a href="https://wptabs.com/docs/how-to-insert-the-php-do-shortcode-template-include/" target="_blank">Learn how</a> to include it in your template file.</p><span class="sp-tab__shortcode-selectable">[wptabs id="' . esc_attr( $post_id ) . '"]</span></div><div class="sp_tab-after-copy-text"><i class="fa fa-check-circle"></i> Shortcode Copied to Clipboard! </div>' : '';
+				echo ( ! empty( $post_id ) ) ? '<div class="sp-tab__scode-scode-wrap"><p>' . esc_html__( 'To display the Tabs, copy and paste this shortcode into your post, page, custom post, or block editor.', 'wp-expand-tabs-free' ) . ' ' . sprintf(
+					/* translators: 1: opening link tag, 2: closing link tag. */
+					esc_html__( '%1$sLearn how%2$s to include it in your template file.', 'wp-expand-tabs-free' ),
+					'<a href="https://wptabs.com/docs/how-to-insert-the-php-do-shortcode-template-include/" target="_blank">',
+					'</a>'
+				) . '</p><span class="sp-tab__shortcode-selectable">[wptabs id="' . esc_attr( $post_id ) . '"]</span></div><div class="sp_tab-after-copy-text"><i class="fa fa-check-circle"></i> ' . esc_html__( 'Shortcode Copied to Clipboard!', 'wp-expand-tabs-free' ) . ' </div>' : '';
 			} elseif ( ! empty( $this->field['shortcode'] ) && 'pro_notice' === $this->field['shortcode'] ) {
 				if ( ! empty( $post_id ) ) {
 					echo '<div class="sp-tab-shortcode-area sp-tab-notice-wrapper">';
@@ -103,7 +108,12 @@ if ( ! class_exists( 'SP_WP_TABS_Field_shortcode' ) ) {
 					echo '</div>';
 				}
 			} else {
-				echo ( ! empty( $post_id ) ) ? '<div class="sp-tab__scode-scode-wrap"><p>Smart Tabs integrates seamlessly with Gutenberg, Classic Editor, <strong>Elementor,</strong> Divi, Bricks, Beaver, Oxygen, WPBakery Builder, etc.</p></div>' : '';
+				echo ( ! empty( $post_id ) ) ? '<div class="sp-tab__scode-scode-wrap"><p>' . sprintf(
+					/* translators: 1: opening strong tag, 2: closing strong tag. */
+					esc_html__( 'Smart Tabs integrates seamlessly with Gutenberg, Classic Editor, %1$sElementor,%2$s Divi, Bricks, Beaver, Oxygen, WPBakery Builder, etc.', 'wp-expand-tabs-free' ),
+					'<strong>',
+					'</strong>'
+				) . '</p></div>' : '';
 			}
 		}
 	}

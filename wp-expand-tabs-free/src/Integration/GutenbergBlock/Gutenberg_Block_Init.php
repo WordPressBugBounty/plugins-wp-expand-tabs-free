@@ -51,6 +51,7 @@ if ( ! class_exists( 'ShapedPlugin\SmartTabsFree\Integration\GutenbergBlock\Gute
 				$asset['version'],
 				true
 			);
+			wp_set_script_translations( 'wp-tabs-free-shortcode-block', 'wp-expand-tabs-free', Constants::path() . 'languages' );
 
 			wp_localize_script(
 				'wp-tabs-free-shortcode-block',
@@ -187,7 +188,7 @@ if ( ! class_exists( 'ShapedPlugin\SmartTabsFree\Integration\GutenbergBlock\Gute
 				return '<div ' . $class_name . '>' . do_shortcode( '[wptabs id="' . sanitize_text_field( $attributes['shortcode'] ) . '"]' ) . '</div>';
 			}
 			$edit_page_link = get_edit_post_link( sanitize_text_field( $attributes['shortcode'] ) );
-			return '<div id="' . uniqid() . '" ' . $class_name . ' ><a href="' . esc_url( $edit_page_link ) . '" target="_blank" class="sp_wp_tabs_block_edit_button">Edit View</a>' . do_shortcode( '[wptabs id="' . sanitize_text_field( $attributes['shortcode'] ) . '"]' ) . '</div>';
+			return '<div id="' . uniqid() . '" ' . $class_name . ' ><a href="' . esc_url( $edit_page_link ) . '" target="_blank" class="sp_wp_tabs_block_edit_button">' . esc_html__( 'Edit View', 'wp-expand-tabs-free' ) . '</a>' . do_shortcode( '[wptabs id="' . sanitize_text_field( $attributes['shortcode'] ) . '"]' ) . '</div>';
 		}
 	}
 }

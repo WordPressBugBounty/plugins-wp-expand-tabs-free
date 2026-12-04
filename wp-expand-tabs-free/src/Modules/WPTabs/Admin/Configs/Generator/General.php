@@ -199,7 +199,7 @@ class General {
 					array(
 						'id'         => 'sptpro_tab_link_type',
 						'type'       => 'button_set',
-						'title'      => __( 'Link Type ', 'wp-expand-tabs-free' ),
+						'title'      => __( 'Link Type', 'wp-expand-tabs-free' ),
 						'title_help' => sprintf(
 							'<div class="wptabspro-info-label">%s</div>
 							<div class="wptabspro-short-content">%s <br/>%s</div>',

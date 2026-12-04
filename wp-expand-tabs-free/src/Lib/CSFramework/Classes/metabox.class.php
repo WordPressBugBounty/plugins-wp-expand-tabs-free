@@ -366,7 +366,7 @@ if ( ! class_exists( 'SP_WP_TABS_Metabox' ) ) {
 				echo '<label>';
 				echo '<input type="checkbox" name="' . esc_attr( $this->unique ) . '[_restore]" />';
 				echo '<span class="button wptabspro-button-restore">' . esc_html__( 'Restore', 'wp-expand-tabs-free' ) . '</span>';
-				echo '<span class="button wptabspro-button-cancel">' . sprintf( '<small>( %s )</small> %s', esc_html__( 'update post for restore ', 'wp-expand-tabs-free' ), esc_html__( 'Cancel', 'wp-expand-tabs-free' ) ) . '</span>';
+				echo '<span class="button wptabspro-button-cancel">' . sprintf( '<small>( %s )</small> %s', esc_html__( 'update post for restore', 'wp-expand-tabs-free' ), esc_html__( 'Cancel', 'wp-expand-tabs-free' ) ) . '</span>';
 				echo '</label>';
 				echo '</div>';
 			}

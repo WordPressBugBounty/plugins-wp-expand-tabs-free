@@ -74,15 +74,24 @@ class Review {
 				<img src="<?php echo esc_url( Constants::url() . 'src/Core/Notices/Images/sp-smart-tabs.gif' ); ?>" alt="Smart Tabs">
 			</div>
 			<div class="sp-wptabs-notice-text">
-				<h3>Enjoying <strong>Smart Tabs</strong>?</h3>
-				<p>We hope you had a wonderful experience using <strong>Smart Tabs</strong>. Please take a moment to leave a review on <a href="https://wordpress.org/support/plugin/wp-expand-tabs-free/reviews/" target="_blank"><strong>WordPress.org</strong></a>.
-				Your positive review will help us improve. Thank you! 😊</p>
+				<h3><?php
+				/* translators: %s: plugin name in bold. */
+				printf( esc_html__( 'Enjoying %s?', 'wp-expand-tabs-free' ), '<strong>Smart Tabs</strong>' );
+				?></h3>
+				<p><?php
+				printf(
+					/* translators: 1: plugin name in bold, 2: WordPress.org review link. */
+					esc_html__( 'We hope you had a wonderful experience using %1$s. Please take a moment to leave a review on %2$s. Your positive review will help us improve. Thank you! 😊', 'wp-expand-tabs-free' ),
+					'<strong>Smart Tabs</strong>',
+					'<a href="https://wordpress.org/support/plugin/wp-expand-tabs-free/reviews/" target="_blank"><strong>WordPress.org</strong></a>'
+				);
+				?></p>
 
 				<p class="sp-wptabs-review-actions">
-					<a href="https://wordpress.org/support/plugin/wp-expand-tabs-free/reviews/" target="_blank" class="button button-primary notice-dismissed rate-wp-tabs">Ok, you deserve ★★★★★</a>
-					<a href="#" class="notice-dismissed remind-me-later"><span class="dashicons dashicons-clock"></span>Nope, maybe later
+					<a href="https://wordpress.org/support/plugin/wp-expand-tabs-free/reviews/" target="_blank" class="button button-primary notice-dismissed rate-wp-tabs"><?php esc_html_e( 'Ok, you deserve ★★★★★', 'wp-expand-tabs-free' ); ?></a>
+					<a href="#" class="notice-dismissed remind-me-later"><span class="dashicons dashicons-clock"></span><?php esc_html_e( 'Nope, maybe later', 'wp-expand-tabs-free' ); ?>
 					</a>
-					<a href="#" class="notice-dismissed never-show-again"><span class="dashicons dashicons-dismiss"></span>Never show again</a>
+					<a href="#" class="notice-dismissed never-show-again"><span class="dashicons dashicons-dismiss"></span><?php esc_html_e( 'Never show again', 'wp-expand-tabs-free' ); ?></a>
 				</p>
 			</div>
 		</div>

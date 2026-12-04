@@ -1,9 +1,9 @@
 === Custom Product Tabs for WooCommerce & WordPress Tabs Builder – Smart Tabs ===
 Contributors: shapedplugin, khalilu, rubel_miah, shamimmiashuhagh
 Tags: WooCommerce product tabs, WooCommerce custom product tabs, WooCommerce tabs plugin, product tabs, tabs
-Requires at least: 5.0
-Tested up to: 7.1
-Stable tag: 3.1.9
+Requires at least: 5.3
+Tested up to: 7.2
+Stable tag: 3.2.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -15,7 +15,7 @@ A customizable plugin to create and manage WooCommerce product tabs and WordPres
 
 **Smart Tabs (formerly WP Tabs)** is a tab plugin designed for both WooCommerce and WordPress. It provides responsive tab layouts and customization options to create WooCommerce product tabs and WordPress tabs with no coding required.
 
-🖥 [__Live Demo__](https://demo.wptabs.com/) | 📖 [__Documentation__](https://wptabs.com/docs/) | 🛟 [__Support__](https://shapedplugin.com/create-new-ticket/)
+🖥 [__Live Demo__](https://demo.wptabs.com/) | 📖 [__Documentation__](https://wptabs.com/docs/) | 🛟 [__Support__](https://wordpress.org/support/plugin/wp-expand-tabs-free/)
 
 = Key Benefits: =
 * Organize rich content and keep shoppers engaged
@@ -104,7 +104,7 @@ A customizable plugin to create and manage WooCommerce product tabs and WordPres
 
 == 🛟 Support and Documentation ==
 👉 Get all guidance at our [__Documentation__](https://wptabs.com/docs/)
-👉 Say Hi for support to the [__Plugin’s Support Team__](https://shapedplugin.com/create-new-ticket/?ref=1)
+👉 Say Hi for support to the [__Plugin’s Support Team__](https://wordpress.org/support/plugin/wp-expand-tabs-free/)
 👉 Explore more at [__Smart Tabs__](https://wptabs.com/)
 
 **Author – Backed By A Trusted Team**
@@ -166,11 +166,11 @@ Smart Tabs plugin is developed and maintained by [__ShapedPlugin LLC__](https://
 2. Deactivate all plugins to check for conflicts
 3. If the problem persists, submit a support ticket with details about your WordPress version, plugin version, and a description of the issue
 
-You can get support via our  [__Support__](https://shapedplugin.com/create-new-ticket/) or [__WordPress.org__](https://wordpress.org/support/plugin/wp-expand-tabs-free/) forums.
+You can get support on our [__WordPress.org support forum__](https://wordpress.org/support/plugin/wp-expand-tabs-free/).
 
 
 = Q. Where can I report bugs? =
-**A:** If you find a bug, please report it in our active [__support__](https://shapedplugin.com/create-new-ticket/). You will be replied to once the issue is resolved.
+**A:** If you find a bug, please report it in our active [__support forum__](https://wordpress.org/support/plugin/wp-expand-tabs-free/). You will be replied to once the issue is resolved.
 
 = Q. Is Smart Tabs Multilingual Ready? =
 **A:** Yes, Smart Tabs is translation-ready and compatible with WPML, Polylang, Loco Translate, qTranslate-x, GTranslate, Google Language Translator, WPGlobus, etc.
@@ -235,6 +235,19 @@ The WordPress codex contains <a href="https://codex.wordpress.org/Managing_Plugi
 
 
 == Changelog ==
+
+= 3.2.0 - Dec 04, 2026 =
+* New: German, Spanish, French, Italian, Japanese, and Dutch translations, so the plugin's admin screens and block appear in your site's language.
+* Improved: All admin screens, notices, and the Smart Tabs block can now be fully translated.
+* Improved: Support links now point to the WordPress.org support forum.
+* Fixed: Password-protected product tabs no longer show their content on product pages.
+* Fixed: Draft, private, and password-protected legacy tab groups no longer appear on product pages.
+* Fixed: Only users with the Smart Tabs management permission can create tab groups and product tabs.
+* Fixed: The logo on the Help page now loads correctly.
+* Fixed: Wrapped tab rows in horizontal layouts now have the same spacing as the tabs.
+* Fixed: The Recommended plugin cards on the Help page now line up on wide screens.
+* Updated: The language (.pot) file.
+* Tested: WordPress 7.2 compatibility.
 
 = 3.1.9 - Nov 09, 2026 =
 * Improved: The expired offer banner has been removed.

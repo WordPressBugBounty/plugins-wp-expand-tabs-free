@@ -404,6 +404,18 @@ if ( ! class_exists( 'ShapedPlugin\SmartTabsFree\Lib\CSFramework\Classes\SP_CSFr
 							'typing_text'         => esc_html__( 'Please enter %s or more characters', 'wp-expand-tabs-free' ),// phpcs:ignore
 							'searching_text'      => esc_html__( 'Searching...', 'wp-expand-tabs-free' ),
 							'no_results_text'     => esc_html__( 'No results match', 'wp-expand-tabs-free' ),
+
+							// settings, tools and product tabs screens (plain text, set with jQuery .text()/.val()/alert()).
+							'exported_success'    => __( 'Exported successfully!', 'wp-expand-tabs-free' ),
+							'no_tabs_selected'    => __( 'No tabs group selected.', 'wp-expand-tabs-free' ),
+							'imported_success'    => __( 'Imported successfully!', 'wp-expand-tabs-free' ),
+							'something_wrong'     => __( 'Something went wrong!', 'wp-expand-tabs-free' ),
+							'no_json_chosen'      => __( 'No exported json file chosen.', 'wp-expand-tabs-free' ),
+							'save_settings'       => __( 'Save Settings', 'wp-expand-tabs-free' ),
+							'changes_saved'       => __( 'Changes Saved', 'wp-expand-tabs-free' ),
+							'order_save_failed'   => __( 'Order saving failed.', 'wp-expand-tabs-free' ),
+							'tab_enabled'         => __( 'Tab enabled successfully', 'wp-expand-tabs-free' ),
+							'tab_disabled'        => __( 'Tab disabled successfully', 'wp-expand-tabs-free' ),
 						),
 					)
 				);
@@ -472,54 +484,102 @@ if ( ! class_exists( 'ShapedPlugin\SmartTabsFree\Lib\CSFramework\Classes\SP_CSFr
 		 */
 		public static function upgrade_to_pro_section() {
 			return '<div class="smart-tabs-upgrade-to-pro-section">
-				<h2>Unlock the Full Potential of Your Product Tabs with Pro</h2>
-				<p>
-					Upgrade to Pro and unlock powerful features that take your product pages to the next level – boosting engagement and sales,
-					all managed in one place.
-				</p>
+				<h2>' . esc_html__( 'Unlock the Full Potential of Your Product Tabs with Pro', 'wp-expand-tabs-free' ) . '</h2>
+				<p>' . esc_html__( 'Upgrade to Pro and unlock powerful features that take your product pages to the next level – boosting engagement and sales, all managed in one place.', 'wp-expand-tabs-free' ) . '</p>
 				<div class="features-wrapper">
 					<ul class="features-list">
-						<li><i class="icon-feature-list-checkmark"></i> 6+ Product Tab Layouts 
-							(<a href="https://demo.wptabs.com/product/nike-sportswear-jdi/" target="_blank">Horizontal</a>, 
-							<a href="https://demo.wptabs.com/vertical-left-product-tabs/product/meta-quest-3-vr-headset/" target="_blank">Vertical</a>,
-							<a href="https://demo.wptabs.com/accordion-product-tabs/product/hot-air-balloon-flight/" target="_blank">Accordion</a>, etc.)
-						</li>
-						<li><i class="icon-feature-list-checkmark"></i> Override/Edit Tab Content Per Product</li>
-						<li><i class="icon-feature-list-checkmark"></i> Create <a href="https://youtu.be/G2JKSq3j9IM?si=qMZLtTf5S5AVh6kt" target="_blank" rel="noopener noreferrer">Global Tabs</a> for All Products or Selected Categories</li>
-						<li><i class="icon-feature-list-checkmark"></i> Show Tabs for Specific Products, Categories, Tags, Brands, SKUs, etc.</li>
-						<li><i class="icon-feature-list-checkmark"></i> Add <a href="https://youtu.be/4lY8YLmYgjo?si=2p1Q_AaIcwMEaB23" target="_blank" rel="noopener noreferrer">Image Gallery</a> Tabs with Lightbox</li>
-						<li><i class="icon-feature-list-checkmark"></i> Add <a href="https://youtu.be/deauuZ6IObA?si=guX4CogUqnd4nHca" target="_blank" rel="noopener noreferrer">Video Gallery</a> Tabs with Lightbox (Self-Hosted, YouTube, etc.)</li>
-						<li><i class="icon-feature-list-checkmark"></i> Add <a href="https://youtu.be/JtpKFwuFiDg?si=mo4YsmF-zgv1fHSz" target="_blank" rel="noopener noreferrer">FAQ Tabs</a> to Answer Common Questions</li>
-						<li><i class="icon-feature-list-checkmark"></i> Add <a href="https://youtu.be/UoLOhAJW3ZI?si=lo_HIsRed0gj8kcQ" target="_blank" rel="noopener noreferrer">Download Tabs</a> for PDFs, Manuals, etc.</li>
-						<li><i class="icon-feature-list-checkmark"></i> Add Google <a href="https://youtu.be/DJxwcmfhabM?si=6mSC4OsGeZGZN7iD" target="_blank" rel="noopener noreferrer">Map Tabs</a> for Store Address & Pickup Points</li>
-						<li><i class="icon-feature-list-checkmark"></i> Add <a href="https://youtu.be/yFOZGaCabvo?si=qhRow33QCEQEhJTa" target="_blank" rel="noopener noreferrer">Contact Form</a> Tabs to Get Customer Queries</li>
+							<li><i class="icon-feature-list-checkmark"></i> ' . sprintf(
+								/* translators: 1, 2, 3: linked layout names. */
+								esc_html__( '6+ Product Tab Layouts (%1$s, %2$s, %3$s, etc.)', 'wp-expand-tabs-free' ),
+								'<a href="https://demo.wptabs.com/product/nike-sportswear-jdi/" target="_blank">' . esc_html__( 'Horizontal', 'wp-expand-tabs-free' ) . '</a>',
+								'<a href="https://demo.wptabs.com/vertical-left-product-tabs/product/meta-quest-3-vr-headset/" target="_blank">' . esc_html__( 'Vertical', 'wp-expand-tabs-free' ) . '</a>',
+								'<a href="https://demo.wptabs.com/accordion-product-tabs/product/hot-air-balloon-flight/" target="_blank">' . esc_html__( 'Accordion', 'wp-expand-tabs-free' ) . '</a>'
+							) . '</li>
+							<li><i class="icon-feature-list-checkmark"></i> ' . esc_html__( 'Override/Edit Tab Content Per Product', 'wp-expand-tabs-free' ) . '</li>
+							<li><i class="icon-feature-list-checkmark"></i> ' . sprintf(
+								/* translators: 1: opening link tag, 2: closing link tag. */
+								esc_html__( 'Create %1$sGlobal Tabs%2$s for All Products or Selected Categories', 'wp-expand-tabs-free' ),
+								'<a href="https://youtu.be/G2JKSq3j9IM?si=qMZLtTf5S5AVh6kt" target="_blank" rel="noopener noreferrer">',
+								'</a>'
+							) . '</li>
+							<li><i class="icon-feature-list-checkmark"></i> ' . esc_html__( 'Show Tabs for Specific Products, Categories, Tags, Brands, SKUs, etc.', 'wp-expand-tabs-free' ) . '</li>
+							<li><i class="icon-feature-list-checkmark"></i> ' . sprintf(
+								/* translators: 1: opening link tag, 2: closing link tag. */
+								esc_html__( 'Add %1$sImage Gallery%2$s Tabs with Lightbox', 'wp-expand-tabs-free' ),
+								'<a href="https://youtu.be/4lY8YLmYgjo?si=2p1Q_AaIcwMEaB23" target="_blank" rel="noopener noreferrer">',
+								'</a>'
+							) . '</li>
+							<li><i class="icon-feature-list-checkmark"></i> ' . sprintf(
+								/* translators: 1: opening link tag, 2: closing link tag. */
+								esc_html__( 'Add %1$sVideo Gallery%2$s Tabs with Lightbox (Self-Hosted, YouTube, etc.)', 'wp-expand-tabs-free' ),
+								'<a href="https://youtu.be/deauuZ6IObA?si=guX4CogUqnd4nHca" target="_blank" rel="noopener noreferrer">',
+								'</a>'
+							) . '</li>
+							<li><i class="icon-feature-list-checkmark"></i> ' . sprintf(
+								/* translators: 1: opening link tag, 2: closing link tag. */
+								esc_html__( 'Add %1$sFAQ Tabs%2$s to Answer Common Questions', 'wp-expand-tabs-free' ),
+								'<a href="https://youtu.be/JtpKFwuFiDg?si=mo4YsmF-zgv1fHSz" target="_blank" rel="noopener noreferrer">',
+								'</a>'
+							) . '</li>
+							<li><i class="icon-feature-list-checkmark"></i> ' . sprintf(
+								/* translators: 1: opening link tag, 2: closing link tag. */
+								esc_html__( 'Add %1$sDownload Tabs%2$s for PDFs, Manuals, etc.', 'wp-expand-tabs-free' ),
+								'<a href="https://youtu.be/UoLOhAJW3ZI?si=lo_HIsRed0gj8kcQ" target="_blank" rel="noopener noreferrer">',
+								'</a>'
+							) . '</li>
+							<li><i class="icon-feature-list-checkmark"></i> ' . sprintf(
+								/* translators: 1: opening link tag, 2: closing link tag. */
+								esc_html__( 'Add Google %1$sMap Tabs%2$s for Store Address & Pickup Points', 'wp-expand-tabs-free' ),
+								'<a href="https://youtu.be/DJxwcmfhabM?si=6mSC4OsGeZGZN7iD" target="_blank" rel="noopener noreferrer">',
+								'</a>'
+							) . '</li>
+							<li><i class="icon-feature-list-checkmark"></i> ' . sprintf(
+								/* translators: 1: opening link tag, 2: closing link tag. */
+								esc_html__( 'Add %1$sContact Form%2$s Tabs to Get Customer Queries', 'wp-expand-tabs-free' ),
+								'<a href="https://youtu.be/yFOZGaCabvo?si=qhRow33QCEQEhJTa" target="_blank" rel="noopener noreferrer">',
+								'</a>'
+							) . '</li>
 					</ul>
 					<ul class="features-list">
-						<li><i class="icon-feature-list-checkmark"></i> 5 Horizontal Tabs Styles 
-							(<a href="https://demo.wptabs.com/product/nike-sportswear-jdi/" target="_blank" rel="noopener noreferrer">Bottom Line</a>, 
-							<a href="https://demo.wptabs.com/horizontal-topline-tabs-style/product/apple-watch-ultra-2/" target="_blank" rel="noopener noreferrer">Top Line</a>,
-							<a href="https://demo.wptabs.com/horizontal-classic-tabs-style/product/adjustable-dumbbell-set/" target="_blank" rel="noopener noreferrer">Classic</a>,
-							<a href="https://demo.wptabs.com/horizontal-button-tabs-style/product/meta-quest-3-vr-headset/" target="_blank" rel="noopener noreferrer">Button</a>,
-							<a href="https://demo.wptabs.com/horizontal-rounded-tabs-style/product/the-alchemist/" target="_blank" rel="noopener noreferrer">Rounded</a>, etc.)
-						</li>
-						<li><i class="icon-feature-list-checkmark"></i> 4 Vertical Tabs Styles 
-							(<a href="https://demo.wptabs.com/vertical-left-product-tabs/product/meta-quest-3-vr-headset/" target="_blank" rel="noopener noreferrer">Default</a>, 
-							<a href="https://demo.wptabs.com/vertical-left-classic-tabs-style/product/apple-watch-ultra-2/" target="_blank" rel="noopener noreferrer">Classic</a>,
-							<a href="https://demo.wptabs.com/vertical-left-button-tabs-style/product/adjustable-dumbbell-set/" target="_blank" rel="noopener noreferrer">Button</a>,
-							<a href="https://demo.wptabs.com/vertical-left-rounded-tabs-style/product/ai-powered-design-workshop/" target="_blank" rel="noopener noreferrer">Rounded</a>, etc.)
-						</li>
-						<li><i class="icon-feature-list-checkmark"></i> Add Tab <a href="https://youtu.be/hpZmF04RvWs?si=6zyjDD-0vWLDGfRf" target="_blank" rel="noopener noreferrer">Icon from Library</a> or Upload Custom</li>
-						<li><i class="icon-feature-list-checkmark"></i> Reorder Tabs Easily with Drag & Drop</li>
-						<li><i class="icon-feature-list-checkmark"></i> Rename Default WooCommerce Tabs (Description, Additional Info, Reviews)</li>
-						<li><i class="icon-feature-list-checkmark"></i> <a href="https://youtu.be/q3WVNXSV3Lo?si=8d3MN4zQtzhhOhbq" target="_blank" rel="noopener noreferrer">Disable or Edit Default WooCommerce Tabs</a></li>
-						<li><i class="icon-feature-list-checkmark"></i> Replace or Hide Default Related Products with Custom, Specific, Best-Selling, or On-Sale Products.</li>
-						<li><i class="icon-feature-list-checkmark"></i> Works great with Elementor and Divi single product templates</li>
-						<li><i class="icon-feature-list-checkmark"></i> 200+ Customizable Options to Match Your Store Style</li>
-						<li><i class="icon-feature-list-checkmark"></i> Dedicated customer support from our top-tier team and much more.</li>
+							<li><i class="icon-feature-list-checkmark"></i> ' . sprintf(
+								/* translators: 1-5: linked tab style names. */
+								esc_html__( '5 Horizontal Tabs Styles (%1$s, %2$s, %3$s, %4$s, %5$s, etc.)', 'wp-expand-tabs-free' ),
+								'<a href="https://demo.wptabs.com/product/nike-sportswear-jdi/" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Bottom Line', 'wp-expand-tabs-free' ) . '</a>',
+								'<a href="https://demo.wptabs.com/horizontal-topline-tabs-style/product/apple-watch-ultra-2/" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Top Line', 'wp-expand-tabs-free' ) . '</a>',
+								'<a href="https://demo.wptabs.com/horizontal-classic-tabs-style/product/adjustable-dumbbell-set/" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Classic', 'wp-expand-tabs-free' ) . '</a>',
+								'<a href="https://demo.wptabs.com/horizontal-button-tabs-style/product/meta-quest-3-vr-headset/" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Button', 'wp-expand-tabs-free' ) . '</a>',
+								'<a href="https://demo.wptabs.com/horizontal-rounded-tabs-style/product/the-alchemist/" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Rounded', 'wp-expand-tabs-free' ) . '</a>'
+							) . '</li>
+							<li><i class="icon-feature-list-checkmark"></i> ' . sprintf(
+								/* translators: 1-4: linked tab style names. */
+								esc_html__( '4 Vertical Tabs Styles (%1$s, %2$s, %3$s, %4$s, etc.)', 'wp-expand-tabs-free' ),
+								'<a href="https://demo.wptabs.com/vertical-left-product-tabs/product/meta-quest-3-vr-headset/" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Default', 'wp-expand-tabs-free' ) . '</a>',
+								'<a href="https://demo.wptabs.com/vertical-left-classic-tabs-style/product/apple-watch-ultra-2/" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Classic', 'wp-expand-tabs-free' ) . '</a>',
+								'<a href="https://demo.wptabs.com/vertical-left-button-tabs-style/product/adjustable-dumbbell-set/" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Button', 'wp-expand-tabs-free' ) . '</a>',
+								'<a href="https://demo.wptabs.com/vertical-left-rounded-tabs-style/product/ai-powered-design-workshop/" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Rounded', 'wp-expand-tabs-free' ) . '</a>'
+							) . '</li>
+							<li><i class="icon-feature-list-checkmark"></i> ' . sprintf(
+								/* translators: 1: opening link tag, 2: closing link tag. */
+								esc_html__( 'Add Tab %1$sIcon from Library%2$s or Upload Custom', 'wp-expand-tabs-free' ),
+								'<a href="https://youtu.be/hpZmF04RvWs?si=6zyjDD-0vWLDGfRf" target="_blank" rel="noopener noreferrer">',
+								'</a>'
+							) . '</li>
+							<li><i class="icon-feature-list-checkmark"></i> ' . esc_html__( 'Reorder Tabs Easily with Drag & Drop', 'wp-expand-tabs-free' ) . '</li>
+							<li><i class="icon-feature-list-checkmark"></i> ' . esc_html__( 'Rename Default WooCommerce Tabs (Description, Additional Info, Reviews)', 'wp-expand-tabs-free' ) . '</li>
+							<li><i class="icon-feature-list-checkmark"></i> ' . sprintf(
+								/* translators: 1: opening link tag, 2: closing link tag. */
+								esc_html__( '%1$sDisable or Edit Default WooCommerce Tabs%2$s', 'wp-expand-tabs-free' ),
+								'<a href="https://youtu.be/q3WVNXSV3Lo?si=8d3MN4zQtzhhOhbq" target="_blank" rel="noopener noreferrer">',
+								'</a>'
+							) . '</li>
+							<li><i class="icon-feature-list-checkmark"></i> ' . esc_html__( 'Replace or Hide Default Related Products with Custom, Specific, Best-Selling, or On-Sale Products.', 'wp-expand-tabs-free' ) . '</li>
+							<li><i class="icon-feature-list-checkmark"></i> ' . esc_html__( 'Works great with Elementor and Divi single product templates', 'wp-expand-tabs-free' ) . '</li>
+							<li><i class="icon-feature-list-checkmark"></i> ' . esc_html__( '200+ Customizable Options to Match Your Store Style', 'wp-expand-tabs-free' ) . '</li>
+							<li><i class="icon-feature-list-checkmark"></i> ' . esc_html__( 'Dedicated customer support from our top-tier team and much more.', 'wp-expand-tabs-free' ) . '</li>
 					</ul>
 				</div>
 
-				<a href="https://wptabs.com/pricing/" target="_blank" rel="noopener noreferrer" class="upgrade-btn">Upgrade to Pro</a>
+				<a href="https://wptabs.com/pricing/" target="_blank" rel="noopener noreferrer" class="upgrade-btn">' . esc_html__( 'Upgrade to Pro', 'wp-expand-tabs-free' ) . '</a>
 			</div>';
 		}
 

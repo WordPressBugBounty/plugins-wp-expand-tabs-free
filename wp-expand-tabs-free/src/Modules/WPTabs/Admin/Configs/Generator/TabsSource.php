@@ -36,7 +36,7 @@ class TabsSource {
 						'type'    => 'heading',
 						'image'   => Constants::wp_tabs_url() . 'Admin/Assets/img/smart-group-tabs-logo.svg',
 						'after'   => '<i class="fa fa-life-ring"></i> Support',
-						'link'    => 'https://shapedplugin.com/support/?user=lite',
+						'link'    => 'https://wordpress.org/support/plugin/wp-expand-tabs-free/',
 						'class'   => 'sp-tab__admin-header',
 						'version' => Constants::VERSION,
 					),

@@ -186,7 +186,7 @@ body.wp-admin #adminmenu .wp-submenu li:has(a[href*="page=tab_advanced"]) {
     width: 100%;
     gap: 4px;
     border-radius: 4px;
-    background: #11B916;
+    background: #1d8958;
     color: #ffffff;
     padding: 6px 10px;
     font-weight: 500;
@@ -194,9 +194,9 @@ body.wp-admin #adminmenu .wp-submenu li:has(a[href*="page=tab_advanced"]) {
 	transition: all 0.3s ease;
 }
 
-.sp-wp-tabs-upgrade-btn,
+.sp-wp-tabs-upgrade-btn:hover,
 #adminmenu #menu-posts-sp_wp_tabs li a .sp-wp-tabs-upgrade-btn:hover {
-	background: #00aa08;
+	background: #1a7b4f;
 }
 
 .sp-wp-tabs-go-pro-icon,

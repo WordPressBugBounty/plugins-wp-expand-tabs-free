@@ -1,0 +1,3439 @@
+# Copyright (C) 2026 ShapedPlugin LLC
+# This file is distributed under the GPL-2.0+.
+msgid ""
+msgstr ""
+"Project-Id-Version: Smart Tabs – Custom Product Tabs for WooCommerce & Tabs Builder 3.1.9\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wp-expand-tabs-free\n"
+"POT-Creation-Date: 2026-11-17T04:23:15+00:00\n"
+"PO-Revision-Date: 2026-11-17T00:00:00+00:00\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: support@shapedplugin.com\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: wp-expand-tabs-free\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Plugin Name of the plugin
+#: plugin-main.php
+msgid "Smart Tabs – Custom Product Tabs for WooCommerce & Tabs Builder"
+msgstr "Smart Tabs – Aangepaste producttabbladen voor WooCommerce & tabbladenbouwer"
+
+#. Plugin URI of the plugin
+#: plugin-main.php
+msgid "https://wptabs.com/?ref=1"
+msgstr "https://wptabs.com/?ref=1"
+
+#. Description of the plugin
+#: plugin-main.php
+msgid "Smart Tabs (formerly WP Tabs) is a powerful, highly customizable plugin to build and manage WooCommerce Product Tabs and WordPress Tabs — perfect for store owners, agencies, and developers alike."
+msgstr "Smart Tabs (voorheen WP Tabs) is een krachtige, zeer aanpasbare plugin om WooCommerce-producttabbladen en WordPress-tabbladen te bouwen en te beheren — perfect voor winkeleigenaren, bureaus en ontwikkelaars."
+
+#. Author of the plugin
+#: plugin-main.php
+msgid "ShapedPlugin LLC"
+msgstr "ShapedPlugin LLC"
+
+#. Author URI of the plugin
+#: plugin-main.php
+msgid "https://shapedplugin.com/"
+msgstr "https://shapedplugin.com/"
+
+#: src/Core/AdminMenus/AdminMenus.php:108
+#: src/Core/AdminMenus/AdminMenus.php:115 src/Core/AdminMenus/help-page.php:654
+#: src/Core/AdminMenus/help-page.php:655
+#: src/Integration/ElementorAddons/Widgets/ShortcodeWidget.php:55
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:37
+#: src/Modules/WPTabs/Admin/Configs/Metabox.php:67
+#: src/Modules/WPTabs/Admin/TabsPostType.php:50
+#: src/Integration/GutenbergBlock/build/index.js:1
+#: src/Integration/GutenbergBlock/src/index.js:26
+#: src/Integration/GutenbergBlock/src/index.js:126
+#: src/Integration/GutenbergBlock/src/index.js:157
+msgid "Smart Tabs"
+msgstr "Smart Tabs"
+
+#: src/Core/AdminMenus/AdminMenus.php:109 src/Core/AdminMenus/help-page.php:56
+msgid "Recommended"
+msgstr "Aanbevolen"
+
+#: src/Core/AdminMenus/AdminMenus.php:116
+msgid "Lite vs Pro"
+msgstr "Lite vs Pro"
+
+#: src/Core/AdminMenus/AdminMenus.php:122
+msgid "Smart Tabs Help"
+msgstr "Smart Tabs Help"
+
+#: src/Core/AdminMenus/AdminMenus.php:123
+#: src/Lib/CSFramework/fields/heading/heading.php:48
+msgid "Get Help"
+msgstr "Hulp krijgen"
+
+#: src/Core/AdminMenus/AdminMenus.php:133
+#: src/Core/AdminMenus/AdminMenus.php:136
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:582
+msgid "Upgrade to Pro"
+msgstr "Upgraden naar Pro"
+
+#: src/Core/AdminMenus/AdminMenus.php:249
+msgid "Active"
+msgstr "Actief"
+
+#: src/Core/AdminMenus/AdminMenus.php:254
+msgid "Activate"
+msgstr "Activeren"
+
+#: src/Core/AdminMenus/AdminMenus.php:261
+msgid "Install Now"
+msgstr "Nu installeren"
+
+#: src/Core/AdminMenus/AdminMenus.php:267
+msgid "More Details"
+msgstr "Meer details"
+
+#. translators: %s: plugin author link.
+#: src/Core/AdminMenus/AdminMenus.php:276
+#, php-format
+msgid "By %s"
+msgstr "Door %s"
+
+#: src/Core/AdminMenus/AdminMenus.php:302
+msgid "Version:"
+msgstr "Versie:"
+
+#. translators: %s: number of active installations.
+#: src/Core/AdminMenus/AdminMenus.php:313
+#, php-format
+msgid "%s+ Active Installations"
+msgstr "%s+ actieve installaties"
+
+#: src/Core/AdminMenus/AdminMenus.php:322
+msgid "Last Updated:"
+msgstr "Laatst bijgewerkt:"
+
+#. translators: %s: human-readable time difference, e.g. "2 days".
+#: src/Core/AdminMenus/AdminMenus.php:325
+#, php-format
+msgid "%s ago"
+msgstr "%s geleden"
+
+#: src/Core/AdminMenus/AdminMenus.php:438
+#: src/Modules/WPTabs/Admin/Configs/Settings.php:40
+#: src/Modules/WPTabs/Admin/Configs/Settings.php:52
+msgid "Settings"
+msgstr "Instellingen"
+
+#: src/Core/AdminMenus/AdminMenus.php:440
+msgid "Go Pro!"
+msgstr "Ga voor Pro!"
+
+#. translators: 1: start strong tag, 2: close strong tag, 3: start a tag, 4: close a tag.
+#: src/Core/AdminMenus/AdminMenus.php:460
+#, php-format
+msgid "Enjoying %1$sSmart Tabs?%2$s Please rate us %3$sWordPress.org%4$s. Your positive feedback will help us grow more. Thank you! 😊"
+msgstr "Tevreden met %1$sSmart Tabs?%2$s Beoordeel ons op %3$sWordPress.org%4$s. Je positieve feedback helpt ons verder te groeien. Bedankt! 😊"
+
+#. translators: 1: plugin name in bold, 2: opening upgrade link and bold tags, 3: closing bold and link tags.
+#: src/Core/AdminMenus/help-page.php:31
+#, php-format
+msgid "You’re currently using %1$s. To access additional features, consider %2$supgrading to Pro!%3$s"
+msgstr "Je gebruikt momenteel %1$s. Voor extra functies kun je overwegen om %2$ste upgraden naar Pro!%3$s"
+
+#: src/Core/AdminMenus/help-page.php:32
+msgid "Smart Tabs Lite"
+msgstr "Smart Tabs Lite"
+
+#: src/Core/AdminMenus/help-page.php:55
+msgid "Get Started"
+msgstr "Aan de slag"
+
+#: src/Core/AdminMenus/help-page.php:57
+msgid "Lite Vs Pro"
+msgstr "Lite vs Pro"
+
+#: src/Core/AdminMenus/help-page.php:58
+msgid "About Us"
+msgstr "Over ons"
+
+#: src/Core/AdminMenus/help-page.php:71
+msgid "Welcome to Smart Tabs!"
+msgstr "Welkom bij Smart Tabs!"
+
+#: src/Core/AdminMenus/help-page.php:72
+msgid "Thank you for installing Smart Tabs! This video will help you get started with the plugin. Enjoy!"
+msgstr "Bedankt voor het installeren van Smart Tabs! Deze video helpt je op weg met de plugin. Veel plezier!"
+
+#: src/Core/AdminMenus/help-page.php:78
+msgid "Add Product Tabs"
+msgstr "Producttabbladen toevoegen"
+
+#: src/Core/AdminMenus/help-page.php:79
+msgid "Or"
+msgstr "Of"
+
+#: src/Core/AdminMenus/help-page.php:83
+msgid "Create Tab Group"
+msgstr "Tabbladgroep maken"
+
+#: src/Core/AdminMenus/help-page.php:84 src/Core/AdminMenus/help-page.php:575
+msgid "Explore Smart Tabs"
+msgstr "Smart Tabs verkennen"
+
+#: src/Core/AdminMenus/help-page.php:90
+#: src/Lib/CSFramework/fields/heading/heading.php:48
+msgid "Documentation"
+msgstr "Documentatie"
+
+#: src/Core/AdminMenus/help-page.php:92
+msgid "Explore Smart Tabs plugin capabilities in our enriched documentation."
+msgstr "Ontdek de mogelijkheden van de Smart Tabs-plugin in onze uitgebreide documentatie."
+
+#: src/Core/AdminMenus/help-page.php:93
+msgid "Browse Now"
+msgstr "Nu bekijken"
+
+#: src/Core/AdminMenus/help-page.php:97
+msgid "Technical Support"
+msgstr "Technische ondersteuning"
+
+#: src/Core/AdminMenus/help-page.php:99
+msgid "For personalized assistance, reach out to our skilled support team for prompt help."
+msgstr "Neem voor persoonlijke hulp contact op met ons deskundige supportteam voor snelle ondersteuning."
+
+#: src/Core/AdminMenus/help-page.php:100
+msgid "Ask Now"
+msgstr "Nu vragen"
+
+#: src/Core/AdminMenus/help-page.php:104
+msgid "Join The Community"
+msgstr "Word lid van de community"
+
+#: src/Core/AdminMenus/help-page.php:106
+msgid "Join the official ShapedPlugin community to share your experiences, thoughts, and ideas."
+msgstr "Word lid van de officiële ShapedPlugin-community om je ervaringen, gedachten en ideeën te delen."
+
+#: src/Core/AdminMenus/help-page.php:107
+msgid "Join Now"
+msgstr "Nu lid worden"
+
+#: src/Core/AdminMenus/help-page.php:118
+msgid "Lite vs Pro Comparison"
+msgstr "Vergelijking Lite vs Pro"
+
+#: src/Core/AdminMenus/help-page.php:119 src/Core/AdminMenus/help-page.php:468
+msgid "Upgrade to Pro Now!"
+msgstr "Upgrade nu naar Pro!"
+
+#: src/Core/AdminMenus/help-page.php:125
+msgid "FEATURES"
+msgstr "FUNCTIES"
+
+#: src/Core/AdminMenus/help-page.php:126
+msgid "Lite"
+msgstr "Lite"
+
+#: src/Core/AdminMenus/help-page.php:127
+msgid "PRO"
+msgstr "PRO"
+
+#: src/Core/AdminMenus/help-page.php:130
+msgid "WooCommerce Product Tabs"
+msgstr "WooCommerce-producttabbladen"
+
+#: src/Core/AdminMenus/help-page.php:135
+msgid "Product Tab Layouts & Templates"
+msgstr "Lay-outs en sjablonen voor producttabbladen"
+
+#: src/Core/AdminMenus/help-page.php:141
+msgid "Vertical Tabs"
+msgstr "Verticale tabbladen"
+
+#: src/Core/AdminMenus/help-page.php:147
+msgid "Accordion Layout 🔥"
+msgstr "Accordeon-lay-out 🔥"
+
+#. translators: 1: opening strong tag, 2: closing strong tag, 3: 'more' link
+#: src/Core/AdminMenus/help-page.php:156
+#, php-format
+msgid "%1$sCustom Product Tab Types%2$s (Size Chart, Shipping, Image Gallery, Videos, FAQs, Forms, Downloads, Map/Location, and much more)"
+msgstr "%1$sAangepaste typen producttabbladen%2$s (maattabel, verzending, afbeeldingengalerij, video's, FAQ's, formulieren, downloads, kaart/locatie en nog veel meer)"
+
+#: src/Core/AdminMenus/help-page.php:166
+msgid "Display a Tab for All Products"
+msgstr "Een tabblad tonen voor alle producten"
+
+#. translators: 1: opening strong tag, 2: closing strong tag
+#: src/Core/AdminMenus/help-page.php:175
+#, php-format
+msgid "Display a Tab for %1$sSpecific Products, Categories%2$s, or %3$sBrands%4$s 🔥"
+msgstr "Een tabblad tonen voor %1$sspecifieke producten, categorieën%2$s of %3$smerken%4$s 🔥"
+
+#: src/Core/AdminMenus/help-page.php:188
+msgid "Exclude a Product Tab from Specific Products"
+msgstr "Een producttabblad uitsluiten voor specifieke producten"
+
+#. translators: 1: opening strong tag, 2: closing strong tag
+#: src/Core/AdminMenus/help-page.php:197
+#, php-format
+msgid "%1$sOverride/Edit%2$s Tab Content Per Product 🔥"
+msgstr "Tabbladinhoud %1$soverschrijven/bewerken%2$s per product 🔥"
+
+#: src/Core/AdminMenus/help-page.php:208
+msgid "Custom Icons for Tab Names"
+msgstr "Aangepaste pictogrammen voor tabbladnamen"
+
+#. translators: 1: opening strong tag, 2: closing strong tag
+#: src/Core/AdminMenus/help-page.php:217
+#, php-format
+msgid "Tab Position: %1$sBelow Product Summary 🔥%2$s"
+msgstr "Tabbladpositie: %1$sonder productsamenvatting 🔥%2$s"
+
+#: src/Core/AdminMenus/help-page.php:228
+msgid "Tab Navigation Trigger (Click or Mouseover)"
+msgstr "Tabbladnavigatie-trigger (klikken of mouseover)"
+
+#: src/Core/AdminMenus/help-page.php:233
+msgid "Custom Spacing Between Tabs"
+msgstr "Aangepaste ruimte tussen tabbladen"
+
+#: src/Core/AdminMenus/help-page.php:238
+msgid "Custom Tab Open by Default (Initial Tab Open) 🔥"
+msgstr "Aangepast standaard geopend tabblad (initieel open tabblad) 🔥"
+
+#: src/Core/AdminMenus/help-page.php:243 src/Core/AdminMenus/help-page.php:403
+msgid "Custom Height for Tab Content Area"
+msgstr "Aangepaste hoogte voor inhoudsgebied van tabblad"
+
+#: src/Core/AdminMenus/help-page.php:248
+msgid "Multiple Tab Line Positions, Styles & Backgrounds"
+msgstr "Meerdere posities, stijlen en achtergronden voor tabbladlijnen"
+
+#: src/Core/AdminMenus/help-page.php:253
+msgid "Custom Space Between Tabs & Description"
+msgstr "Aangepaste ruimte tussen tabbladen en beschrijving"
+
+#: src/Core/AdminMenus/help-page.php:260
+msgid "Horizontal Tabs Styles"
+msgstr "Stijlen voor horizontale tabbladen"
+
+#: src/Core/AdminMenus/help-page.php:267
+msgid "Vertical Tabs Styles"
+msgstr "Stijlen voor verticale tabbladen"
+
+#: src/Core/AdminMenus/help-page.php:275
+msgid "Add Image Gallery Tabs with Lightbox"
+msgstr "Tabbladen met afbeeldingengalerij en lightbox toevoegen"
+
+#: src/Core/AdminMenus/help-page.php:281
+msgid "Add Video Gallery Tabs with Lightbox (Self-Hosted, YouTube, etc.)"
+msgstr "Tabbladen met videogalerij en lightbox toevoegen (zelf gehost, YouTube, enz.)"
+
+#: src/Core/AdminMenus/help-page.php:286
+msgid "Full Styling Controls – Highly Customizable"
+msgstr "Volledige stijlopties – zeer aanpasbaar"
+
+#: src/Core/AdminMenus/help-page.php:291
+msgid "Advanced Typography (1500+ Google Fonts)"
+msgstr "Geavanceerde typografie (1500+ Google Fonts)"
+
+#: src/Core/AdminMenus/help-page.php:296
+msgid "Auto Switch Tabs to Accordion on Mobile 🔥"
+msgstr "Tabbladen op mobiel automatisch omzetten naar accordeon 🔥"
+
+#: src/Core/AdminMenus/help-page.php:301
+msgid "Custom Email Address for Contact Form Submissions"
+msgstr "Aangepast e-mailadres voor inzendingen via contactformulier"
+
+#: src/Core/AdminMenus/help-page.php:306
+msgid "Disable Default Tab Styles"
+msgstr "Standaard tabbladstijlen uitschakelen"
+
+#: src/Core/AdminMenus/help-page.php:311
+msgid "Rename Default WooCommerce Tabs (Description, Additional Info, Reviews)."
+msgstr "Standaard WooCommerce-tabbladen hernoemen (Beschrijving, Extra informatie, Beoordelingen)."
+
+#: src/Core/AdminMenus/help-page.php:316
+msgid "Replace Default Related Products with Custom, Specific, Best-Selling, or On-Sale Products."
+msgstr "Standaard gerelateerde producten vervangen door aangepaste, specifieke, bestverkochte of afgeprijsde producten."
+
+#: src/Core/AdminMenus/help-page.php:322
+msgid "WordPress Tabs"
+msgstr "WordPress-tabbladen"
+
+#: src/Core/AdminMenus/help-page.php:327
+msgid "Beautiful, Responsive Tab Layouts"
+msgstr "Mooie, responsieve tabbladlay-outs"
+
+#: src/Core/AdminMenus/help-page.php:332
+msgid "Tabs Carousel (Scrollable, Variable Width & Infinite Loop)"
+msgstr "Tabbladcarrousel (scrollbaar, variabele breedte en oneindige lus)"
+
+#: src/Core/AdminMenus/help-page.php:337
+msgid "Flexible Content Types (Text, Image & Video Gallery)"
+msgstr "Flexibele inhoudstypen (tekst, afbeeldingen- en videogalerij)"
+
+#: src/Core/AdminMenus/help-page.php:338
+msgid "Text Only"
+msgstr "Alleen tekst"
+
+#: src/Core/AdminMenus/help-page.php:342
+msgid "Supports All Content (HTML, Shortcodes, Images, Videos, Audio, etc.)"
+msgstr "Ondersteunt alle inhoud (HTML, shortcodes, afbeeldingen, video's, audio, enz.)"
+
+#: src/Core/AdminMenus/help-page.php:347
+msgid "Create Tabs from Any Post Type, Page, or Taxonomy"
+msgstr "Tabbladen maken van elk berichttype, elke pagina of taxonomie"
+
+#: src/Core/AdminMenus/help-page.php:352
+msgid "Unlimited Multi-level/Nested Tabs"
+msgstr "Onbeperkt geneste tabbladen op meerdere niveaus"
+
+#: src/Core/AdminMenus/help-page.php:357
+msgid "Font Awesome Tab Icons Library or Image Icons"
+msgstr "Font Awesome-pictogrambibliotheek of afbeeldingspictogrammen voor tabbladen"
+
+#: src/Core/AdminMenus/help-page.php:362
+msgid "Tab Icon Styling (Size, Color, Position)"
+msgstr "Stijl van tabbladpictogrammen (grootte, kleur, positie)"
+
+#: src/Core/AdminMenus/help-page.php:367
+msgid "Add Subtitles to Tabs"
+msgstr "Ondertitels toevoegen aan tabbladen"
+
+#: src/Core/AdminMenus/help-page.php:372
+msgid "Deep Linking / Custom Linking"
+msgstr "Deeplinks / aangepaste links"
+
+#: src/Core/AdminMenus/help-page.php:377
+msgid "Rich Text Editor"
+msgstr "Rich-text-editor"
+
+#: src/Core/AdminMenus/help-page.php:382
+msgid "Make Specific Tabs Inactive"
+msgstr "Specifieke tabbladen inactief maken"
+
+#: src/Core/AdminMenus/help-page.php:388
+msgid "Tab Triggers (Click, Mouseover, AutoPlay)"
+msgstr "Tabbladtriggers (klikken, mouseover, automatisch afspelen)"
+
+#. translators: %s: number of types.
+#: src/Core/AdminMenus/help-page.php:389 src/Core/AdminMenus/help-page.php:390
+#, php-format
+msgid "%s type"
+msgid_plural "%s types"
+msgstr[0] "%s type"
+msgstr[1] "%s typen"
+
+#: src/Core/AdminMenus/help-page.php:393
+msgid "Custom Tab Open by Default 🔥"
+msgstr "Aangepast standaard geopend tabblad 🔥"
+
+#: src/Core/AdminMenus/help-page.php:398
+msgid "Spacing Between Tabs & Description, and Padding"
+msgstr "Ruimte tussen tabbladen en beschrijving, en padding"
+
+#: src/Core/AdminMenus/help-page.php:408
+msgid "Custom HTML Tag Support for Tab Titles"
+msgstr "Ondersteuning voor aangepaste HTML-tags voor tabbladtitels"
+
+#: src/Core/AdminMenus/help-page.php:413
+msgid "Active Tab Arrow to Content"
+msgstr "Pijl van actief tabblad naar inhoud"
+
+#: src/Core/AdminMenus/help-page.php:418
+msgid "Active Tab Indicator Styles"
+msgstr "Stijlen voor indicator van actief tabblad"
+
+#: src/Core/AdminMenus/help-page.php:423
+msgid "Hide Tabs Hash (#) from Browser URL"
+msgstr "Tabbladhash (#) verbergen in de browser-URL"
+
+#: src/Core/AdminMenus/help-page.php:428
+msgid "Tab Animations"
+msgstr "Tabbladanimaties"
+
+#: src/Core/AdminMenus/help-page.php:433
+msgid "Full Styling + Advanced Typography (1500+ Google Fonts)"
+msgstr "Volledige styling + geavanceerde typografie (1500+ Google Fonts)"
+
+#: src/Core/AdminMenus/help-page.php:438
+msgid "Import/Export Tab Groups"
+msgstr "Tabbladgroepen importeren/exporteren"
+
+#: src/Core/AdminMenus/help-page.php:443
+msgid "All Premium Features & Enhancements"
+msgstr "Alle premiumfuncties en verbeteringen"
+
+#: src/Core/AdminMenus/help-page.php:448
+msgid "Priority Human Support"
+msgstr "Persoonlijke support met voorrang"
+
+#: src/Core/AdminMenus/help-page.php:455
+msgid "Upgrade to PRO & Enjoy Advanced Features!"
+msgstr "Upgrade naar PRO en geniet van geavanceerde functies!"
+
+#. translators: %1$s Opening <b> tag, %2$s Closing <b> tag
+#: src/Core/AdminMenus/help-page.php:460
+#, php-format
+msgid "Already, %1$s15000+%2$s people are using Smart Tabs on their websites to create beautiful showcase, why won't you!"
+msgstr "Al %1$s15000+%2$s mensen gebruiken Smart Tabs op hun websites om prachtige showcases te maken, waarom jij niet?"
+
+#. translators: 1: opening "Refund Policy" link tag, 2: closing link tag.
+#: src/Core/AdminMenus/help-page.php:471
+#, php-format
+msgid "14-Day No-Questions-Asked %1$sRefund Policy%2$s"
+msgstr "%1$sRestitutiebeleid%2$s: 14 dagen geld terug, zonder vragen"
+
+#: src/Core/AdminMenus/help-page.php:474
+msgid "See All Features"
+msgstr "Alle functies bekijken"
+
+#: src/Core/AdminMenus/help-page.php:475
+msgid "Pro Live Demo"
+msgstr "Pro live demo"
+
+#: src/Core/AdminMenus/help-page.php:482
+msgid "NO NEED TO TAKE OUR WORD FOR IT"
+msgstr "JE HOEFT ONS NIET OP ONS WOORD TE GELOVEN"
+
+#: src/Core/AdminMenus/help-page.php:485
+msgid "Our Users Love Smart Tabs Pro!"
+msgstr "Onze gebruikers zijn dol op Smart Tabs Pro!"
+
+#: src/Core/AdminMenus/help-page.php:491
+msgid "I’ve tried 3 other Gallery / Carousel plugins and this one is by far the easiest, lightweight and does exactly what I want! I had a minor glitch and support was very quick to fix it. Very happy and highly rec..."
+msgstr "Ik heb 3 andere galerij-/carrouselplugins geprobeerd en deze is verreweg de eenvoudigste, lichtste en doet precies wat ik wil! Ik had een klein probleempje en de support loste het heel snel op. Zeer tevreden en sterk aanbev..."
+
+#: src/Core/AdminMenus/help-page.php:498
+msgid "Joyce van den Berg"
+msgstr "Joyce van den Berg"
+
+#: src/Core/AdminMenus/help-page.php:500 src/Core/AdminMenus/help-page.php:516
+#: src/Core/AdminMenus/help-page.php:532
+msgid "★★★★★"
+msgstr "★★★★★"
+
+#: src/Core/AdminMenus/help-page.php:507
+msgid "The plugin works great and is a great addition to my site. The support has been tremendously! Fast and easy! They even helped with JS errors from other plugins. THANKS!..."
+msgstr "De plugin werkt geweldig en is een mooie aanvulling op mijn site. De support is fantastisch! Snel en eenvoudig! Ze hielpen zelfs met JS-fouten van andere plugins. BEDANKT!..."
+
+#: src/Core/AdminMenus/help-page.php:514
+msgid "Sksposcho"
+msgstr "Sksposcho"
+
+#: src/Core/AdminMenus/help-page.php:523
+msgid "The new WP-Tabs is a tab menu for people who love more features. First of all you have to be playful when creating the tabs. If – then the Pro Version includes the things that make creating them reall..."
+msgstr "De nieuwe WP-Tabs is een tabbladmenu voor mensen die van meer functies houden. Allereerst moet je speels zijn bij het maken van de tabbladen. Als – dan bevat de Pro-versie de dingen die het maken ervan echt..."
+
+#: src/Core/AdminMenus/help-page.php:530
+msgid "Wegerl"
+msgstr "Wegerl"
+
+#: src/Core/AdminMenus/help-page.php:545
+msgid "Enhance your Website with our Free Robust Plugins"
+msgstr "Verbeter je website met onze krachtige gratis plugins"
+
+#: src/Core/AdminMenus/help-page.php:561
+msgid "A Highly Customizable WordPress Tabs plugin from the Smart Tabs Team, ShapedPlugin, LLC"
+msgstr "Een zeer aanpasbare WordPress-tabbladenplugin van het Smart Tabs-team, ShapedPlugin, LLC"
+
+#. translators: %1$s Opening <p> tag, %2$s Opening <b> tag, %3$s Closing <b> tag, %4$s Closing <p> tag
+#: src/Core/AdminMenus/help-page.php:565
+#, php-format
+msgid "%1$sAt %2$sShapedPlugin LLC%3$s, we have been looking for the best way to display WordPress content in a clean, organized tabbed navigation. Unfortunately, we couldn't find any suitable plugin that met our needs. Hence, we set a simple goal: to develop a responsive and drag & drop tabs builder plugin for WordPress with many customization options.%4$s"
+msgstr "%1$sBij %2$sShapedPlugin LLC%3$s zochten we naar de beste manier om WordPress-inhoud weer te geven in een overzichtelijke, georganiseerde tabbladnavigatie. Helaas konden we geen geschikte plugin vinden die aan onze eisen voldeed. Daarom stelden we een eenvoudig doel: een responsieve tabbladenbouwer met slepen en neerzetten voor WordPress ontwikkelen, met veel aanpassingsopties.%4$s"
+
+#: src/Core/AdminMenus/help-page.php:573
+msgid "The Smart Tabs plugin provides a convenient way to create visually appealing Tabs sections and WooCommerce custom tabs. Check it out now and experience the difference!"
+msgstr "De Smart Tabs-plugin biedt een handige manier om aantrekkelijke tabbladsecties en aangepaste WooCommerce-tabbladen te maken. Probeer het nu en ervaar het verschil!"
+
+#: src/Core/AdminMenus/help-page.php:576
+msgid "More About Us"
+msgstr "Meer over ons"
+
+#: src/Core/AdminMenus/help-page.php:581
+msgid "Team ShapedPlugin LLC at WordCamp Sylhet"
+msgstr "Team ShapedPlugin LLC op WordCamp Sylhet"
+
+#: src/Core/AdminMenus/help-page.php:596
+msgid "Upgrade your Website with our High-quality Plugins!"
+msgstr "Upgrade je website met onze hoogwaardige plugins!"
+
+#: src/Core/AdminMenus/help-page.php:601
+msgid "WP Carousel"
+msgstr "WP Carousel"
+
+#: src/Core/AdminMenus/help-page.php:602
+msgid "The most powerful and user-friendly multi-purpose carousel, slider, & gallery plugin for WordPress."
+msgstr "De krachtigste en gebruiksvriendelijkste multifunctionele carrousel-, slider- en galerijplugin voor WordPress."
+
+#: src/Core/AdminMenus/help-page.php:607
+msgid "Real Testimonials"
+msgstr "Real Testimonials"
+
+#: src/Core/AdminMenus/help-page.php:608
+msgid "Simply collect, manage, and display Testimonials on your website and boost conversions."
+msgstr "Verzamel, beheer en toon eenvoudig testimonials op je website en verhoog je conversies."
+
+#: src/Core/AdminMenus/help-page.php:613
+msgid "Smart Post"
+msgstr "Smart Post"
+
+#: src/Core/AdminMenus/help-page.php:614
+msgid "Filter and display posts (any post types), pages, taxonomy, custom taxonomy, and custom field, in beautiful layouts."
+msgstr "Filter en toon berichten (elk berichttype), pagina's, taxonomieën, aangepaste taxonomieën en aangepaste velden in prachtige lay-outs."
+
+#: src/Core/AdminMenus/help-page.php:619
+msgid "Product Slider for WooCommerce"
+msgstr "Product Slider for WooCommerce"
+
+#: src/Core/AdminMenus/help-page.php:620
+msgid "Boost sales by interactive product Slider, Grid, and Table in your WooCommerce website or store."
+msgstr "Verhoog je verkoop met een interactieve productslider, raster en tabel op je WooCommerce-website of -winkel."
+
+#: src/Core/AdminMenus/help-page.php:625
+msgid "WooGallery"
+msgstr "WooGallery"
+
+#: src/Core/AdminMenus/help-page.php:626
+msgid "Product gallery slider and additional variation images gallery for WooCommerce and boost your sales."
+msgstr "Productgalerijslider en extra galerij met variatieafbeeldingen voor WooCommerce om je verkoop te verhogen."
+
+#: src/Core/AdminMenus/help-page.php:631
+msgid "Smart Team"
+msgstr "Smart Team"
+
+#: src/Core/AdminMenus/help-page.php:632
+msgid "Display your team members smartly who are at the heart of your company or organization!"
+msgstr "Toon slim de teamleden die het hart van je bedrijf of organisatie vormen!"
+
+#: src/Core/AdminMenus/help-page.php:636 src/Core/AdminMenus/help-page.php:637
+msgid "Logo Carousel"
+msgstr "Logo Carousel"
+
+#: src/Core/AdminMenus/help-page.php:638
+msgid "Showcase a group of logo images with Title, Description, Tooltips, Links, and Popup as a grid or in a carousel."
+msgstr "Toon een groep logo-afbeeldingen met titel, beschrijving, tooltips, links en pop-up in een raster of carrousel."
+
+#: src/Core/AdminMenus/help-page.php:642 src/Core/AdminMenus/help-page.php:643
+msgid "Easy Accordion"
+msgstr "Easy Accordion"
+
+#: src/Core/AdminMenus/help-page.php:644
+msgid "Minimize customer support by offering comprehensive FAQs and increasing conversions."
+msgstr "Beperk klantondersteuning door uitgebreide veelgestelde vragen aan te bieden en verhoog conversies."
+
+#: src/Core/AdminMenus/help-page.php:648 src/Core/AdminMenus/help-page.php:649
+msgid "WooCategory"
+msgstr "WooCategory"
+
+#: src/Core/AdminMenus/help-page.php:650
+msgid "Display by filtering the list of categories aesthetically and boosting sales."
+msgstr "Toon een gefilterde lijst met categorieën op een aantrekkelijke manier en verhoog de verkoop."
+
+#: src/Core/AdminMenus/help-page.php:656
+msgid "Display tabbed content smartly & quickly on your WordPress site without coding skills."
+msgstr "Toon content in tabbladen slim en snel op je WordPress-site, zonder programmeerkennis."
+
+#: src/Core/AdminMenus/help-page.php:660 src/Core/AdminMenus/help-page.php:661
+msgid "Location Weather"
+msgstr "Location Weather"
+
+#: src/Core/AdminMenus/help-page.php:662
+msgid "Best WordPress Weather Forecast plugin to Show Current Temperature & Weather, Daily & Hourly, Detailed Forecast up to 16 Days, and Weather Map."
+msgstr "De beste WordPress-weerplugin om de huidige temperatuur en het weer te tonen, per dag en per uur, een gedetailleerde verwachting tot 16 dagen en een weerkaart."
+
+#: src/Core/AdminMenus/help-page.php:666 src/Core/AdminMenus/help-page.php:667
+msgid "Smart Brands for WooCommerce"
+msgstr "Smart Brands for WooCommerce"
+
+#: src/Core/AdminMenus/help-page.php:668
+msgid "Smart Brands for WooCommerce Pro helps you display product brands in an attractive way on your online store."
+msgstr "Smart Brands for WooCommerce Pro helpt je productmerken op een aantrekkelijke manier te tonen in je webwinkel."
+
+#: src/Core/AdminMenus/help-page.php:683
+msgid "Made With"
+msgstr "Gemaakt met"
+
+#. translators: %1$s Opening <a> tag, %2$s Closing <a> tag
+#: src/Core/AdminMenus/help-page.php:686
+#, php-format
+msgid "By the %1$sShapedPlugin LLC%2$s Team"
+msgstr "Door het %1$sShapedPlugin LLC%2$s-team"
+
+#: src/Core/AdminMenus/help-page.php:692
+msgid "Get connected with"
+msgstr "Blijf in contact met"
+
+#. translators: %s: plugin name in bold.
+#: src/Core/Notices/Review.php:79
+#, php-format
+msgid "Enjoying %s?"
+msgstr "Tevreden met %s?"
+
+#. translators: 1: plugin name in bold, 2: WordPress.org review link.
+#: src/Core/Notices/Review.php:84
+#, php-format
+msgid "We hope you had a wonderful experience using %1$s. Please take a moment to leave a review on %2$s. Your positive review will help us improve. Thank you! 😊"
+msgstr "We hopen dat je een geweldige ervaring hebt gehad met %1$s. Neem even de tijd om een beoordeling achter te laten op %2$s. Je positieve beoordeling helpt ons om te verbeteren. Bedankt! 😊"
+
+#: src/Core/Notices/Review.php:91
+msgid "Ok, you deserve ★★★★★"
+msgstr "Oké, jullie verdienen ★★★★★"
+
+#: src/Core/Notices/Review.php:92
+msgid "Nope, maybe later"
+msgstr "Nee, misschien later"
+
+#: src/Core/Notices/Review.php:94
+msgid "Never show again"
+msgstr "Nooit meer tonen"
+
+#: src/Core/Tools/ImportExport.php:115
+msgid "You do not have permission to export."
+msgstr "Je hebt geen toestemming om te exporteren."
+
+#: src/Core/Tools/ImportExport.php:284
+#: src/Lib/CSFramework/functions/actions.php:30
+msgid "Error: Nonce verification has failed. Please try again."
+msgstr "Fout: nonce-verificatie mislukt. Probeer het opnieuw."
+
+#: src/Core/Tools/ImportExport.php:289
+msgid "You do not have permission to import."
+msgstr "Je hebt geen toestemming om te importeren."
+
+#: src/Core/Tools/ImportExport.php:298
+msgid "Nothing to import."
+msgstr "Niets om te importeren."
+
+#: src/Core/Tools/ImportExport.php:313
+msgid "Invalid JSON data."
+msgstr "Ongeldige JSON-gegevens."
+
+#: src/Core/Tools/ImportExport.php:323
+msgid "Invalid shortcode data structure."
+msgstr "Ongeldige gegevensstructuur van shortcode."
+
+#: src/Core/Tools/ToolsConfigs.php:37 src/Core/Tools/ToolsConfigs.php:49
+msgid "Tools"
+msgstr "Gereedschap"
+
+#: src/Core/Tools/ToolsConfigs.php:57
+msgid "Export"
+msgstr "Exporteren"
+
+#: src/Core/Tools/ToolsConfigs.php:64
+msgid "Choose What To Export"
+msgstr "Kies wat je wilt exporteren"
+
+#: src/Core/Tools/ToolsConfigs.php:67
+msgid "All Product Tabs"
+msgstr "Alle producttabbladen"
+
+#: src/Core/Tools/ToolsConfigs.php:68
+msgid "All Tab Groups"
+msgstr "Alle tabbladgroepen"
+
+#: src/Core/Tools/ToolsConfigs.php:69
+msgid "Selected Tab Group(s)"
+msgstr "Geselecteerde tabbladgroep(en)"
+
+#: src/Core/Tools/ToolsConfigs.php:82
+msgid "Choose group(s)"
+msgstr "Kies groep(en)"
+
+#: src/Core/Tools/ToolsConfigs.php:104
+msgid "Import"
+msgstr "Importeren"
+
+#: src/Core/Tools/ToolsConfigs.php:110
+msgid "Allow Iframe/Script Tags"
+msgstr "Iframe-/scripttags toestaan"
+
+#: src/Core/Tools/ToolsConfigs.php:111
+msgid "Enabling this option, you are allowing to import the tabs which contains iframe, script or embed tags"
+msgstr "Als je deze optie inschakelt, sta je toe dat tabbladen met iframe-, script- of embed-tags worden geïmporteerd"
+
+#: src/Core/Tools/ToolsConfigs.php:117
+msgid "Import JSON File To Upload"
+msgstr "JSON-bestand selecteren om te importeren"
+
+#: src/Integration/ElementorAddons/Widgets/ShortcodeWidget.php:132
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:87
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:96
+msgid "Content"
+msgstr "Inhoud"
+
+#: src/Integration/ElementorAddons/Widgets/ShortcodeWidget.php:140
+msgid "Smart Tabs Shortcode(s)"
+msgstr "Smart Tabs-shortcode(s)"
+
+#: src/Integration/ElementorAddons/Widgets/ShortcodeWidget.php:164
+msgid "Select a shortcode"
+msgstr "Selecteer een shortcode"
+
+#: src/Integration/ElementorAddons/Widgets/ShortcodeWidget.php:176
+msgid "This tabs group is not published."
+msgstr "Deze tabbladgroep is niet gepubliceerd."
+
+#: src/Integration/GutenbergBlock/Gutenberg_Block_Init.php:191
+msgid "Edit View"
+msgstr "Weergave bewerken"
+
+#: src/Integration/TabsWidget.php:28
+msgid "Create and display tabs"
+msgstr "Tabbladen maken en weergeven"
+
+#: src/Integration/TabsWidget.php:79
+msgid "Title:"
+msgstr "Titel:"
+
+#: src/Integration/TabsWidget.php:83
+msgid "Tab Groups:"
+msgstr "Tabbladgroepen:"
+
+#: src/Lib/CSFramework/Classes/metabox.class.php:352
+#: src/Lib/CSFramework/Classes/options.class.php:864
+msgid "No option provided by developer."
+msgstr "Geen optie opgegeven door de ontwikkelaar."
+
+#: src/Lib/CSFramework/Classes/metabox.class.php:361
+msgid "Show Preview"
+msgstr "Voorbeeld tonen"
+
+#: src/Lib/CSFramework/Classes/metabox.class.php:368
+msgid "Restore"
+msgstr "Herstellen"
+
+#: src/Lib/CSFramework/Classes/metabox.class.php:369
+msgid "update post for restore"
+msgstr "werk het bericht bij om te herstellen"
+
+#: src/Lib/CSFramework/Classes/metabox.class.php:369
+msgid "Cancel"
+msgstr "Annuleren"
+
+#: src/Lib/CSFramework/Classes/options.class.php:330
+msgid "Error while saving."
+msgstr "Fout bij het opslaan."
+
+#: src/Lib/CSFramework/Classes/options.class.php:470
+msgid "Default options restored."
+msgstr "Standaardopties hersteld."
+
+#: src/Lib/CSFramework/Classes/options.class.php:483
+msgid "Default options restored for only this section."
+msgstr "Standaardopties hersteld voor alleen deze sectie."
+
+#: src/Lib/CSFramework/Classes/options.class.php:548
+msgid "Settings saved."
+msgstr "Instellingen opgeslagen."
+
+#: src/Lib/CSFramework/Classes/options.class.php:759
+msgid "show all options"
+msgstr "alle opties tonen"
+
+#: src/Lib/CSFramework/Classes/options.class.php:761
+msgid "Search option(s)"
+msgstr "Optie(s) zoeken"
+
+#: src/Lib/CSFramework/Classes/options.class.php:764
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:414
+msgid "Save Settings"
+msgstr "Instellingen opslaan"
+
+#: src/Lib/CSFramework/Classes/options.class.php:764
+msgid "Saving..."
+msgstr "Opslaan..."
+
+#: src/Lib/CSFramework/Classes/options.class.php:765
+msgid "Reset Tab"
+msgstr "Tabblad resetten"
+
+#: src/Lib/CSFramework/Classes/options.class.php:765
+msgid "Are you sure to reset all the settings of this tab?"
+msgstr "Weet je zeker dat je alle instellingen van dit tabblad wilt resetten?"
+
+#: src/Lib/CSFramework/Classes/options.class.php:766
+msgid "Reset All"
+msgstr "Alles resetten"
+
+#: src/Lib/CSFramework/Classes/options.class.php:766
+msgid "Are you sure to reset all options?"
+msgstr "Weet je zeker dat je alle opties wilt resetten?"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:399
+msgid "Are you sure?"
+msgstr "Weet je het zeker?"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:400
+msgid "Restoring options."
+msgstr "Opties worden hersteld."
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:401
+msgid "Importing options."
+msgstr "Opties worden geïmporteerd."
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:404
+#, php-format
+msgid "Please enter %s or more characters"
+msgstr "Voer %s of meer tekens in"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:405
+msgid "Searching..."
+msgstr "Zoeken..."
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:406
+msgid "No results match"
+msgstr "Geen overeenkomende resultaten"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:409
+msgid "Exported successfully!"
+msgstr "Succesvol geëxporteerd!"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:410
+msgid "No tabs group selected."
+msgstr "Geen tabbladgroep geselecteerd."
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:411
+msgid "Imported successfully!"
+msgstr "Succesvol geïmporteerd!"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:412
+msgid "Something went wrong!"
+msgstr "Er is iets misgegaan!"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:413
+msgid "No exported json file chosen."
+msgstr "Geen geëxporteerd JSON-bestand gekozen."
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:415
+msgid "Changes Saved"
+msgstr "Wijzigingen opgeslagen"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:416
+msgid "Order saving failed."
+msgstr "Opslaan van volgorde mislukt."
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:417
+msgid "Tab enabled successfully"
+msgstr "Tabblad ingeschakeld"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:418
+msgid "Tab disabled successfully"
+msgstr "Tabblad uitgeschakeld"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:487
+msgid "Unlock the Full Potential of Your Product Tabs with Pro"
+msgstr "Benut het volledige potentieel van je producttabbladen met Pro"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:488
+msgid "Upgrade to Pro and unlock powerful features that take your product pages to the next level – boosting engagement and sales, all managed in one place."
+msgstr "Upgrade naar Pro en ontgrendel krachtige functies die je productpagina's naar een hoger niveau tillen – meer betrokkenheid en verkoop, alles op één plek beheerd."
+
+#. translators: 1, 2, 3: linked layout names.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:493
+#, php-format
+msgid "6+ Product Tab Layouts (%1$s, %2$s, %3$s, etc.)"
+msgstr "6+ lay-outs voor producttabbladen (%1$s, %2$s, %3$s, enz.)"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:494
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:89
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:48
+msgid "Horizontal"
+msgstr "Horizontaal"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:495
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:90
+msgid "Vertical"
+msgstr "Verticaal"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:496
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:91
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:336
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:65
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:321
+msgid "Accordion"
+msgstr "Accordeon"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:498
+msgid "Override/Edit Tab Content Per Product"
+msgstr "Tabbladinhoud per product overschrijven/bewerken"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:501
+#, php-format
+msgid "Create %1$sGlobal Tabs%2$s for All Products or Selected Categories"
+msgstr "Maak %1$sglobale tabbladen%2$s voor alle producten of geselecteerde categorieën"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:505
+msgid "Show Tabs for Specific Products, Categories, Tags, Brands, SKUs, etc."
+msgstr "Tabbladen tonen voor specifieke producten, categorieën, tags, merken, SKU's, enz."
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:508
+#, php-format
+msgid "Add %1$sImage Gallery%2$s Tabs with Lightbox"
+msgstr "Tabbladen met %1$safbeeldingengalerij%2$s en lightbox toevoegen"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:514
+#, php-format
+msgid "Add %1$sVideo Gallery%2$s Tabs with Lightbox (Self-Hosted, YouTube, etc.)"
+msgstr "Tabbladen met %1$svideogalerij%2$s en lightbox toevoegen (zelf gehost, YouTube, enz.)"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:520
+#, php-format
+msgid "Add %1$sFAQ Tabs%2$s to Answer Common Questions"
+msgstr "%1$sFAQ-tabbladen%2$s toevoegen om veelgestelde vragen te beantwoorden"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:526
+#, php-format
+msgid "Add %1$sDownload Tabs%2$s for PDFs, Manuals, etc."
+msgstr "%1$sDownloadtabbladen%2$s toevoegen voor pdf's, handleidingen, enz."
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:532
+#, php-format
+msgid "Add Google %1$sMap Tabs%2$s for Store Address & Pickup Points"
+msgstr "Google %1$skaarttabbladen%2$s toevoegen voor winkeladres en afhaalpunten"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:538
+#, php-format
+msgid "Add %1$sContact Form%2$s Tabs to Get Customer Queries"
+msgstr "Tabbladen met %1$scontactformulier%2$s toevoegen voor vragen van klanten"
+
+#. translators: 1-5: linked tab style names.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:546
+#, php-format
+msgid "5 Horizontal Tabs Styles (%1$s, %2$s, %3$s, %4$s, %5$s, etc.)"
+msgstr "5 stijlen voor horizontale tabbladen (%1$s, %2$s, %3$s, %4$s, %5$s, enz.)"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:547
+msgid "Bottom Line"
+msgstr "Lijn onder"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:548
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:53
+msgid "Top Line"
+msgstr "Lijn boven"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:549
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:557
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:59
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:92
+msgid "Classic"
+msgstr "Klassiek"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:550
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:558
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:65
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:98
+msgid "Button"
+msgstr "Knop"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:551
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:559
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:71
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:104
+msgid "Rounded"
+msgstr "Afgerond"
+
+#. translators: 1-4: linked tab style names.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:555
+#, php-format
+msgid "4 Vertical Tabs Styles (%1$s, %2$s, %3$s, %4$s, etc.)"
+msgstr "4 stijlen voor verticale tabbladen (%1$s, %2$s, %3$s, %4$s, enz.)"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:556
+#: src/Lib/CSFramework/fields/typography/typography.php:162
+#: src/Lib/CSFramework/fields/typography/typography.php:177
+#: src/Lib/CSFramework/fields/typography/typography.php:190
+#: src/Lib/CSFramework/fields/typography/typography.php:207
+#: src/Lib/CSFramework/fields/typography/typography.php:227
+#: src/Lib/CSFramework/fields/typography/typography.php:245
+#: src/Lib/CSFramework/fields/typography/typography.php:264
+#: src/Lib/CSFramework/fields/typography/typography.php:287
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:48
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:87
+msgid "Default"
+msgstr "Standaard"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:563
+#, php-format
+msgid "Add Tab %1$sIcon from Library%2$s or Upload Custom"
+msgstr "Voeg een %1$stabbladpictogram uit de bibliotheek%2$s toe of upload een eigen pictogram"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:567
+msgid "Reorder Tabs Easily with Drag & Drop"
+msgstr "Tabbladen eenvoudig herschikken met slepen en neerzetten"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:568
+msgid "Rename Default WooCommerce Tabs (Description, Additional Info, Reviews)"
+msgstr "Standaard WooCommerce-tabbladen hernoemen (Beschrijving, Extra informatie, Beoordelingen)"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:571
+#, php-format
+msgid "%1$sDisable or Edit Default WooCommerce Tabs%2$s"
+msgstr "%1$sStandaard WooCommerce-tabbladen uitschakelen of bewerken%2$s"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:575
+msgid "Replace or Hide Default Related Products with Custom, Specific, Best-Selling, or On-Sale Products."
+msgstr "Standaard gerelateerde producten vervangen of verbergen met aangepaste, specifieke, bestverkochte of afgeprijsde producten."
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:576
+msgid "Works great with Elementor and Divi single product templates"
+msgstr "Werkt uitstekend met enkele-productsjablonen van Elementor en Divi"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:577
+msgid "200+ Customizable Options to Match Your Store Style"
+msgstr "200+ aanpasbare opties die passen bij de stijl van je winkel"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:578
+msgid "Dedicated customer support from our top-tier team and much more."
+msgstr "Toegewijde klantenondersteuning van ons topteam en nog veel meer."
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:604
+#, php-format
+msgid "Ooops! This field type (%s) can not be used here, yet."
+msgstr "Oeps! Dit veldtype (%s) kan hier nog niet worden gebruikt."
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:683
+msgid "This field class is not available!"
+msgstr "Deze veldklasse is niet beschikbaar!"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:686
+msgid "This type is not found!"
+msgstr "Dit type is niet gevonden!"
+
+#: src/Lib/CSFramework/fields/background/background.php:66
+msgid "No background selected"
+msgstr "Geen achtergrond geselecteerd"
+
+#: src/Lib/CSFramework/fields/background/background.php:98
+msgid "From"
+msgstr "Van"
+
+#: src/Lib/CSFramework/fields/background/background.php:121
+msgid "To"
+msgstr "Naar"
+
+#: src/Lib/CSFramework/fields/background/background.php:144
+msgid "Direction"
+msgstr "Richting"
+
+#: src/Lib/CSFramework/fields/background/background.php:151
+msgid "&#8659; top to bottom"
+msgstr "&#8659; boven naar onder"
+
+#: src/Lib/CSFramework/fields/background/background.php:152
+msgid "&#8658; left to right"
+msgstr "&#8658; links naar rechts"
+
+#: src/Lib/CSFramework/fields/background/background.php:153
+msgid "&#8664; corner top to right"
+msgstr "&#8664; hoek boven naar rechts"
+
+#: src/Lib/CSFramework/fields/background/background.php:154
+msgid "&#8665; corner top to left"
+msgstr "&#8665; hoek boven naar links"
+
+#: src/Lib/CSFramework/fields/background/background.php:205
+msgid "Background Position"
+msgstr "Achtergrondpositie"
+
+#: src/Lib/CSFramework/fields/background/background.php:206
+msgid "Left Top"
+msgstr "Links boven"
+
+#: src/Lib/CSFramework/fields/background/background.php:207
+msgid "Left Center"
+msgstr "Links midden"
+
+#: src/Lib/CSFramework/fields/background/background.php:208
+msgid "Left Bottom"
+msgstr "Links onder"
+
+#: src/Lib/CSFramework/fields/background/background.php:209
+msgid "Center Top"
+msgstr "Midden boven"
+
+#: src/Lib/CSFramework/fields/background/background.php:210
+msgid "Center Center"
+msgstr "Midden midden"
+
+#: src/Lib/CSFramework/fields/background/background.php:211
+msgid "Center Bottom"
+msgstr "Midden onder"
+
+#: src/Lib/CSFramework/fields/background/background.php:212
+msgid "Right Top"
+msgstr "Rechts boven"
+
+#: src/Lib/CSFramework/fields/background/background.php:213
+msgid "Right Center"
+msgstr "Rechts midden"
+
+#: src/Lib/CSFramework/fields/background/background.php:214
+msgid "Right Bottom"
+msgstr "Rechts onder"
+
+#: src/Lib/CSFramework/fields/background/background.php:233
+msgid "Background Repeat"
+msgstr "Achtergrond herhalen"
+
+#: src/Lib/CSFramework/fields/background/background.php:234
+msgid "Repeat"
+msgstr "Herhalen"
+
+#: src/Lib/CSFramework/fields/background/background.php:235
+msgid "No Repeat"
+msgstr "Niet herhalen"
+
+#: src/Lib/CSFramework/fields/background/background.php:236
+msgid "Repeat Horizontally"
+msgstr "Horizontaal herhalen"
+
+#: src/Lib/CSFramework/fields/background/background.php:237
+msgid "Repeat Vertically"
+msgstr "Verticaal herhalen"
+
+#: src/Lib/CSFramework/fields/background/background.php:255
+msgid "Background Attachment"
+msgstr "Achtergrondbevestiging"
+
+#: src/Lib/CSFramework/fields/background/background.php:256
+msgid "Scroll"
+msgstr "Scrollen"
+
+#: src/Lib/CSFramework/fields/background/background.php:257
+msgid "Fixed"
+msgstr "Vast"
+
+#: src/Lib/CSFramework/fields/background/background.php:275
+msgid "Background Size"
+msgstr "Achtergrondgrootte"
+
+#: src/Lib/CSFramework/fields/background/background.php:276
+msgid "Cover"
+msgstr "Bedekken"
+
+#: src/Lib/CSFramework/fields/background/background.php:277
+msgid "Contain"
+msgstr "Bevatten"
+
+#: src/Lib/CSFramework/fields/background/background.php:295
+msgid "Background Origin"
+msgstr "Achtergrondoorsprong"
+
+#: src/Lib/CSFramework/fields/background/background.php:296
+#: src/Lib/CSFramework/fields/background/background.php:319
+msgid "Padding Box"
+msgstr "Padding-box"
+
+#: src/Lib/CSFramework/fields/background/background.php:297
+#: src/Lib/CSFramework/fields/background/background.php:318
+msgid "Border Box"
+msgstr "Border-box"
+
+#: src/Lib/CSFramework/fields/background/background.php:298
+#: src/Lib/CSFramework/fields/background/background.php:320
+msgid "Content Box"
+msgstr "Content-box"
+
+#: src/Lib/CSFramework/fields/background/background.php:317
+msgid "Background Clip"
+msgstr "Achtergrond bijsnijden"
+
+#: src/Lib/CSFramework/fields/background/background.php:339
+msgid "Background Blend Mode"
+msgstr "Achtergrond overvloeimodus"
+
+#: src/Lib/CSFramework/fields/background/background.php:340
+#: src/Lib/CSFramework/fields/typography/typography.php:240
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:247
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:277
+msgid "Normal"
+msgstr "Normaal"
+
+#: src/Lib/CSFramework/fields/background/background.php:341
+msgid "Multiply"
+msgstr "Vermenigvuldigen"
+
+#: src/Lib/CSFramework/fields/background/background.php:342
+msgid "Screen"
+msgstr "Scherm"
+
+#: src/Lib/CSFramework/fields/background/background.php:343
+msgid "Overlay"
+msgstr "Overlay"
+
+#: src/Lib/CSFramework/fields/background/background.php:344
+msgid "Darken"
+msgstr "Donkerder maken"
+
+#: src/Lib/CSFramework/fields/background/background.php:345
+msgid "Lighten"
+msgstr "Lichter maken"
+
+#: src/Lib/CSFramework/fields/background/background.php:346
+msgid "Color Dodge"
+msgstr "Kleur tegenhouden"
+
+#: src/Lib/CSFramework/fields/background/background.php:347
+msgid "Saturation"
+msgstr "Verzadiging"
+
+#: src/Lib/CSFramework/fields/background/background.php:348
+#: src/Lib/CSFramework/fields/border/border.php:162
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:133
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:149
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:519
+msgid "Color"
+msgstr "Kleur"
+
+#: src/Lib/CSFramework/fields/background/background.php:349
+msgid "Luminosity"
+msgstr "Lichtsterkte"
+
+#: src/Lib/CSFramework/fields/border/border.php:53
+#: src/Lib/CSFramework/fields/spacing/spacing.php:53
+msgid "top"
+msgstr "boven"
+
+#: src/Lib/CSFramework/fields/border/border.php:54
+#: src/Lib/CSFramework/fields/spacing/spacing.php:54
+msgid "right"
+msgstr "rechts"
+
+#: src/Lib/CSFramework/fields/border/border.php:55
+#: src/Lib/CSFramework/fields/spacing/spacing.php:55
+msgid "bottom"
+msgstr "onder"
+
+#: src/Lib/CSFramework/fields/border/border.php:56
+#: src/Lib/CSFramework/fields/spacing/spacing.php:56
+msgid "left"
+msgstr "links"
+
+#: src/Lib/CSFramework/fields/border/border.php:57
+#: src/Lib/CSFramework/fields/column/column.php:59
+#: src/Lib/CSFramework/fields/spacing/spacing.php:57
+msgid "all"
+msgstr "alle"
+
+#: src/Lib/CSFramework/fields/border/border.php:83
+#: src/Lib/CSFramework/fields/typography/typography.php:278
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:77
+msgid "Solid"
+msgstr "Doorgetrokken"
+
+#: src/Lib/CSFramework/fields/border/border.php:84
+#: src/Lib/CSFramework/fields/typography/typography.php:281
+msgid "Dashed"
+msgstr "Gestreept"
+
+#: src/Lib/CSFramework/fields/border/border.php:85
+#: src/Lib/CSFramework/fields/typography/typography.php:280
+msgid "Dotted"
+msgstr "Gestippeld"
+
+#: src/Lib/CSFramework/fields/border/border.php:86
+#: src/Lib/CSFramework/fields/typography/typography.php:279
+msgid "Double"
+msgstr "Dubbel"
+
+#: src/Lib/CSFramework/fields/border/border.php:87
+msgid "Inset"
+msgstr "Inset"
+
+#: src/Lib/CSFramework/fields/border/border.php:88
+msgid "Outset"
+msgstr "Outset"
+
+#: src/Lib/CSFramework/fields/border/border.php:89
+msgid "Groove"
+msgstr "Groef"
+
+#: src/Lib/CSFramework/fields/border/border.php:90
+msgid "ridge"
+msgstr "ribbel"
+
+#: src/Lib/CSFramework/fields/border/border.php:91
+#: src/Lib/CSFramework/fields/typography/typography.php:258
+#: src/Lib/CSFramework/fields/typography/typography.php:277
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:225
+msgid "None"
+msgstr "Geen"
+
+#: src/Lib/CSFramework/fields/border/border.php:107
+msgid "Width"
+msgstr "Breedte"
+
+#: src/Lib/CSFramework/fields/border/border.php:144
+#: src/Modules/ProductTabs/Admin/Configs/Settings.php:39
+#: src/Modules/ProductTabs/Admin/UI/TabNavigation.php:85
+msgid "Style"
+msgstr "Stijl"
+
+#: src/Lib/CSFramework/fields/border/border.php:172
+msgid "Radius"
+msgstr "Radius"
+
+#: src/Lib/CSFramework/fields/button_set/button_set.php:87
+#: src/Lib/CSFramework/fields/checkbox/checkbox.php:94
+#: src/Lib/CSFramework/fields/radio/radio.php:93
+#: src/Lib/CSFramework/fields/select/select.php:146
+msgid "No data provided for this option type."
+msgstr "Geen gegevens opgegeven voor dit optietype."
+
+#: src/Lib/CSFramework/fields/column/column.php:54
+msgid "Large Desktop"
+msgstr "Grote desktop"
+
+#: src/Lib/CSFramework/fields/column/column.php:55
+msgid "Desktop"
+msgstr "Desktop"
+
+#: src/Lib/CSFramework/fields/column/column.php:56
+msgid "Small Desktop"
+msgstr "Kleine desktop"
+
+#: src/Lib/CSFramework/fields/column/column.php:57
+msgid "Tablet"
+msgstr "Tablet"
+
+#: src/Lib/CSFramework/fields/column/column.php:58
+msgid "Mobile"
+msgstr "Mobiel"
+
+#: src/Lib/CSFramework/fields/group/group.php:53
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:63
+#: src/Modules/WPTabs/Admin/TabsPostType.php:41
+msgid "Add New"
+msgstr "Nieuwe toevoegen"
+
+#: src/Lib/CSFramework/fields/group/group.php:66
+msgid "Error: Nested field id can not be same with another nested field id."
+msgstr "Fout: de ID van een genest veld mag niet gelijk zijn aan de ID van een ander genest veld."
+
+#: src/Lib/CSFramework/fields/group/group.php:78
+#: src/Lib/CSFramework/fields/group/group.php:118
+msgid "Are you sure to delete this item?"
+msgstr "Weet je zeker dat je dit item wilt verwijderen?"
+
+#. translators: %s: maximum number of items.
+#: src/Lib/CSFramework/fields/group/group.php:151
+#, php-format
+msgid "You can not add more than %s"
+msgstr "Je kunt er niet meer dan %s toevoegen"
+
+#. translators: %s: minimum number of items.
+#: src/Lib/CSFramework/fields/group/group.php:152
+#, php-format
+msgid "You can not remove less than %s"
+msgstr "Je kunt er niet minder dan %s overhouden"
+
+#: src/Lib/CSFramework/fields/heading/heading.php:48
+msgid "Check out our documentation and more information about what you can do with the Smart Tabs."
+msgstr "Bekijk onze documentatie en meer informatie over wat je allemaal kunt doen met Smart Tabs."
+
+#: src/Lib/CSFramework/fields/heading/heading.php:48
+msgid "Browse Docs"
+msgstr "Documentatie bekijken"
+
+#: src/Lib/CSFramework/fields/heading/heading.php:48
+msgid "Need Help or Missing a Feature?"
+msgstr "Hulp nodig of mis je een functie?"
+
+#: src/Lib/CSFramework/fields/heading/heading.php:48
+msgid "Feel free to get help from our friendly support team or request a new feature if needed. We appreciate your suggestions to make the plugin better."
+msgstr "Vraag gerust hulp aan ons vriendelijke ondersteuningsteam of vraag indien nodig een nieuwe functie aan. We waarderen je suggesties om de plugin te verbeteren."
+
+#: src/Lib/CSFramework/fields/heading/heading.php:48
+msgid "Request a Feature"
+msgstr "Functie aanvragen"
+
+#: src/Lib/CSFramework/fields/map/map.php:60
+msgid "Search..."
+msgstr "Zoeken..."
+
+#: src/Lib/CSFramework/fields/map/map.php:61
+msgid "Latitude"
+msgstr "Breedtegraad"
+
+#: src/Lib/CSFramework/fields/map/map.php:62
+msgid "Longitude"
+msgstr "Lengtegraad"
+
+#: src/Lib/CSFramework/fields/map/map.php:93
+msgid "Address"
+msgstr "Adres"
+
+#: src/Lib/CSFramework/fields/media/media.php:53
+msgid "Upload"
+msgstr "Uploaden"
+
+#: src/Lib/CSFramework/fields/media/media.php:54
+msgid "Remove"
+msgstr "Verwijderen"
+
+#: src/Lib/CSFramework/fields/media/media.php:88
+msgid "No media selected"
+msgstr "Geen media geselecteerd"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:50
+msgid "To display the Tabs, copy and paste this shortcode into your post, page, custom post, or block editor."
+msgstr "Kopieer deze shortcode en plak hem in je bericht, pagina, aangepast bericht of blokeditor om de tabbladen weer te geven."
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:52
+#, php-format
+msgid "%1$sLearn how%2$s to include it in your template file."
+msgstr "%1$sLees hoe%2$s je hem in je sjabloonbestand opneemt."
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:55
+#: src/Modules/WPTabs/Admin/TabsPostType.php:185
+msgid "Shortcode Copied to Clipboard!"
+msgstr "Shortcode gekopieerd naar klembord!"
+
+#. translators: 1: start span tag, 2: close tag.
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:61
+#, php-format
+msgid "Unlock Full Potential with %1$sPRO%2$s"
+msgstr "Benut het volledige potentieel met %1$sPRO%2$s"
+
+#. translators: 1: start bold tag, 2: close tag.
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:68
+msgid "Boost Engagement & Sales with Pro WordPress + WooCommerce Tabs."
+msgstr "Meer betrokkenheid en verkoop met Pro WordPress- + WooCommerce-tabbladen."
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:76
+msgid "20+ Tab Layouts & Positions"
+msgstr "20+ tabbladlay-outs en posities"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:77
+msgid "Image Gallery Tabs (Lightbox)"
+msgstr "Tabbladen met afbeeldingengalerij (lightbox)"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:78
+msgid "Video Gallery Tabs (Lightbox)"
+msgstr "Tabbladen met videogalerij (lightbox)"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:79
+msgid "Tabs from Post Type & Taxonomy"
+msgstr "Tabbladen uit berichttype en taxonomie"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:80
+msgid "Vertical & Multi-Level Tabs"
+msgstr "Verticale tabbladen en tabbladen op meerdere niveaus"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:81
+msgid "Scrollable Tabs, and more"
+msgstr "Scrollbare tabbladen en meer"
+
+#. translators: 1: Horizontal demo link, 2: Vertical demo link, 3: Accordion demo link
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:88
+#, php-format
+msgid "6+ Product Tab Layouts (%1$s, %2$s, %3$s)"
+msgstr "6+ lay-outs voor producttabbladen (%1$s, %2$s, %3$s)"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:94
+msgid "Override/Edit Product Tabs"
+msgstr "Producttabbladen overschrijven/bewerken"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:95
+msgid "Global Tabs & Show Tabs by Product, Category, Tag, Brand..."
+msgstr "Globale tabbladen en tabbladen per product, categorie, tag, merk..."
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:96
+msgid "Product Image Gallery, Video, FAQs, Download, Map, Contact Tabs, etc."
+msgstr "Productafbeeldingengalerij, video, FAQ's, download, kaart, contacttabbladen, enz."
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:97
+msgid "Tab Icons (Library/Upload Custom)"
+msgstr "Tabbladpictogrammen (bibliotheek/eigen upload)"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:98
+msgid "Drag & Drop Tabs Reorder"
+msgstr "Tabbladen herschikken met slepen en neerzetten"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:99
+msgid "Rename Default Tabs, and more."
+msgstr "Standaardtabbladen hernoemen en meer."
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:105
+msgid "Upgrade to Pro Now"
+msgstr "Upgrade nu naar Pro"
+
+#. translators: 1: opening strong tag, 2: closing strong tag.
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:113
+#, php-format
+msgid "Smart Tabs integrates seamlessly with Gutenberg, Classic Editor, %1$sElementor,%2$s Divi, Bricks, Beaver, Oxygen, WPBakery Builder, etc."
+msgstr "Smart Tabs integreert naadloos met Gutenberg, de klassieke editor, %1$sElementor,%2$s Divi, Bricks, Beaver, Oxygen, WPBakery Builder, enz."
+
+#: src/Lib/CSFramework/fields/spacing/spacing.php:58
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:164
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:297
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:251
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:554
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:137
+msgid "Top"
+msgstr "Boven"
+
+#: src/Lib/CSFramework/fields/spacing/spacing.php:59
+#: src/Lib/CSFramework/fields/typography/typography.php:222
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:102
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:558
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:105
+msgid "Right"
+msgstr "Rechts"
+
+#: src/Lib/CSFramework/fields/spacing/spacing.php:60
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:255
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:145
+msgid "Bottom"
+msgstr "Onder"
+
+#: src/Lib/CSFramework/fields/spacing/spacing.php:61
+#: src/Lib/CSFramework/fields/typography/typography.php:220
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:92
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:550
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:100
+msgid "Left"
+msgstr "Links"
+
+#: src/Lib/CSFramework/fields/switcher/switcher.php:46
+msgid "On"
+msgstr "Aan"
+
+#: src/Lib/CSFramework/fields/switcher/switcher.php:47
+msgid "Off"
+msgstr "Uit"
+
+#: src/Lib/CSFramework/fields/textarea/textarea.php:71
+msgid "Add Shortcode"
+msgstr "Shortcode toevoegen"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:131
+msgid "Font Family"
+msgstr "Lettertypefamilie"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:133
+msgid "Select a font"
+msgstr "Selecteer een lettertype"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:141
+msgid "Backup Font Family"
+msgstr "Back-up lettertypefamilie"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:174
+msgid "Font Style"
+msgstr "Letterstijl"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:189
+#: src/Lib/CSFramework/fields/typography/typography.php:190
+msgid "Load Extra Styles"
+msgstr "Extra stijlen laden"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:204
+msgid "Subset"
+msgstr "Subset"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:215
+msgid "Text Align"
+msgstr "Tekstuitlijning"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:219
+msgid "Inherit"
+msgstr "Overnemen"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:221
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:97
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:110
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:141
+msgid "Center"
+msgstr "Midden"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:223
+msgid "Justify"
+msgstr "Uitvullen"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:224
+msgid "Initial"
+msgstr "Initieel"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:236
+msgid "Font Variant"
+msgstr "Lettertypevariant"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:241
+msgid "Small Caps"
+msgstr "Kleinkapitalen"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:242
+msgid "All Small Caps"
+msgstr "Alles in kleinkapitalen"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:254
+msgid "Text Transform"
+msgstr "Teksttransformatie"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:259
+msgid "Capitalize"
+msgstr "Eerste letter hoofdletter"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:260
+msgid "Uppercase"
+msgstr "Hoofdletters"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:261
+msgid "Lowercase"
+msgstr "Kleine letters"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:273
+msgid "Text Decoration"
+msgstr "Tekstdecoratie"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:282
+msgid "Wavy"
+msgstr "Golvend"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:283
+msgid "Overline"
+msgstr "Lijn erboven"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:284
+msgid "Line-through"
+msgstr "Doorgestreept"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:300
+msgid "Font Size"
+msgstr "Lettergrootte"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:312
+msgid "Line Height"
+msgstr "Regelhoogte"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:324
+msgid "Letter Spacing"
+msgstr "Letterafstand"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:336
+msgid "Word Spacing"
+msgstr "Woordafstand"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:352
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:268
+msgid "Font Color"
+msgstr "Letterkleur"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:364
+msgid "Font Hover Color"
+msgstr "Letterkleur bij hover"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:376
+msgid "Font Active Color"
+msgstr "Letterkleur actief"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:391
+msgid "Custom Style"
+msgstr "Aangepaste stijl"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:399
+msgid "Margin Bottom"
+msgstr "Marge onder"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:476
+msgid "Custom Web Fonts"
+msgstr "Aangepaste weblettertypen"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:482
+msgid "Safe Web Fonts"
+msgstr "Veilige weblettertypen"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:505
+msgid "Google Web Fonts (Pro)"
+msgstr "Google Web Fonts (Pro)"
+
+#: src/Lib/CSFramework/functions/actions.php:34
+msgid "Error: Missing request arguments."
+msgstr "Fout: ontbrekende verzoekargumenten."
+
+#: src/Lib/CSFramework/functions/actions.php:40
+msgid "You do not have required permissions to access."
+msgstr "Je hebt niet de vereiste rechten voor toegang."
+
+#: src/Lib/CSFramework/functions/validate.php:27
+#: src/Lib/CSFramework/functions/validate.php:96
+msgid "Please write a valid email address!"
+msgstr "Voer een geldig e-mailadres in!"
+
+#: src/Lib/CSFramework/functions/validate.php:44
+#: src/Lib/CSFramework/functions/validate.php:118
+msgid "Please write a numeric data!"
+msgstr "Voer een numerieke waarde in!"
+
+#: src/Lib/CSFramework/functions/validate.php:61
+#: src/Lib/CSFramework/functions/validate.php:139
+msgid "Error! This field is required!"
+msgstr "Fout! Dit veld is verplicht!"
+
+#: src/Lib/CSFramework/functions/validate.php:78
+#: src/Lib/CSFramework/functions/validate.php:160
+msgid "Please write a valid url!"
+msgstr "Voer een geldige URL in!"
+
+#. translators: %s: Number of tabs updated.
+#: src/Modules/ProductTabs/Admin/AdminSupport.php:175
+#, php-format
+msgid "%s tab updated."
+msgid_plural "%s tabs updated."
+msgstr[0] "%s tabblad bijgewerkt."
+msgstr[1] "%s tabbladen bijgewerkt."
+
+#. translators: %s: Number of tabs not updated because someone else is editing.
+#: src/Modules/ProductTabs/Admin/AdminSupport.php:177
+#, php-format
+msgid "%s tab not updated, someone is editing it."
+msgid_plural "%s tabs not updated, someone is editing them."
+msgstr[0] "%s tabblad niet bijgewerkt, iemand anders bewerkt het."
+msgstr[1] "%s tabbladen niet bijgewerkt, iemand anders bewerkt ze."
+
+#. translators: %s: Number of tabs permanently deleted.
+#: src/Modules/ProductTabs/Admin/AdminSupport.php:179
+#, php-format
+msgid "%s tab permanently deleted."
+msgid_plural "%s tabs permanently deleted."
+msgstr[0] "%s tabblad permanent verwijderd."
+msgstr[1] "%s tabbladen permanent verwijderd."
+
+#. translators: %s: Number of tabs moved to the Trash.
+#: src/Modules/ProductTabs/Admin/AdminSupport.php:181
+#, php-format
+msgid "%s tab moved to the Trash."
+msgid_plural "%s tabs moved to the Trash."
+msgstr[0] "%s tabblad naar de prullenbak verplaatst."
+msgstr[1] "%s tabbladen naar de prullenbak verplaatst."
+
+#. translators: %s: Number of tabs restored from the Trash.
+#: src/Modules/ProductTabs/Admin/AdminSupport.php:183
+#, php-format
+msgid "%s tab restored from the Trash."
+msgid_plural "%s tabs restored from the Trash."
+msgstr[0] "%s tabblad uit de prullenbak teruggezet."
+msgstr[1] "%s tabbladen uit de prullenbak teruggezet."
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:39
+msgid "Section Settings"
+msgstr "Sectie-instellingen"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:44
+msgid "Product Tabs on Mobile Device"
+msgstr "Producttabbladen op mobiel apparaat"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:46
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:66
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:183
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:345
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:357
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:50
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:194
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:206
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:330
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:463
+msgid "Show"
+msgstr "Aan"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:47
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:67
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:184
+#: src/Modules/ProductTabs/Admin/Configs/product-tabs-panel.php:40
+#: src/Modules/ProductTabs/Admin/Configs/product-tabs-panel.php:98
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:346
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:358
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:51
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:195
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:207
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:331
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:464
+msgid "Hide"
+msgstr "Uit"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:53
+msgid "Use Theme's Product Tab Style"
+msgstr "Producttabbladstijl van thema gebruiken"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:54
+msgid "Enable to prevent the plugin's default tab styling to maintain complete control over your product tabs' appearance. This option is ideal when using custom themes or when you prefer to style your tabs exclusively through your own CSS rules."
+msgstr "Schakel in om de standaard tabbladstijl van de plugin te voorkomen, zodat je volledige controle hebt over het uiterlijk van je producttabbladen. Deze optie is ideaal bij gebruik van aangepaste thema's of als je je tabbladen liever uitsluitend met je eigen CSS-regels opmaakt."
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:56
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:161
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:172
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:146
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:156
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:199
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:353
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:631
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:642
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:194
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:221
+#: src/Modules/WPTabs/Admin/Configs/Settings/Advanced.php:50
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:53
+msgid "Enabled"
+msgstr "Aan"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:57
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:162
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:173
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:147
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:157
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:200
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:354
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:632
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:643
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:195
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:222
+#: src/Modules/WPTabs/Admin/Configs/Settings/Advanced.php:51
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:54
+msgid "Disabled"
+msgstr "Uit"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:63
+msgid "WooCommerce Default Related Products"
+msgstr "Standaard gerelateerde producten van WooCommerce"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:65
+msgid "Hide WooCommerce’s default related products section on single product page. Recommended when using custom product tabs (e.g., Related, Specific, Best Selling, On Sale, or Latest products) to prevent duplication."
+msgstr "Verberg de standaardsectie met gerelateerde producten van WooCommerce op de enkele productpagina. Aanbevolen bij gebruik van aangepaste producttabbladen (bijv. gerelateerde, specifieke, bestverkochte, afgeprijsde of nieuwste producten) om duplicatie te voorkomen."
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:78
+msgid "Override WooCommerce Default Tabs"
+msgstr "Standaard WooCommerce-tabbladen overschrijven"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:81
+#: src/Modules/ProductTabs/Admin/Configs/product-tabs-panel.php:19
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:106
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Typography.php:90
+#: src/Modules/ProductTabs/Admin/WooCommerce/DefaultTabsSeeder.php:54
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:110
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:125
+msgid "Description"
+msgstr "Beschrijving"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:94
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:123
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:144
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:68
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:71
+msgid "Tab Name"
+msgstr "Tabbladnaam"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:95
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:124
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:145
+msgid "Leave it empty to show default tabs name."
+msgstr "Laat leeg om de standaard tabbladnaam te tonen."
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:101
+msgid "Add Icon"
+msgstr "Pictogram toevoegen"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:110
+#: src/Modules/ProductTabs/Admin/Configs/product-tabs-panel.php:20
+#: src/Modules/ProductTabs/Admin/WooCommerce/DefaultTabsSeeder.php:55
+msgid "Additional Information"
+msgstr "Extra informatie"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:131
+#: src/Modules/ProductTabs/Admin/Configs/product-tabs-panel.php:21
+#: src/Modules/ProductTabs/Admin/WooCommerce/DefaultTabsSeeder.php:56
+msgid "Reviews"
+msgstr "Beoordelingen"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:158
+msgid "Search in Tab Content"
+msgstr "Zoeken in tabbladinhoud"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:159
+msgid "Allow customers to find products by matching keywords from product tab titles and their content in search results."
+msgstr "Laat klanten producten vinden door trefwoorden te matchen met titels en inhoud van producttabbladen in zoekresultaten."
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:169
+msgid "Add Custom Tab from Product Edit Page"
+msgstr "Aangepast tabblad toevoegen vanaf productbewerkingspagina"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:170
+msgid "Enable to create product-specific custom tabs from the product edit page."
+msgstr "Schakel in om productspecifieke aangepaste tabbladen te maken vanaf de productbewerkingspagina."
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:180
+msgid "WooCommerce Default Tab Heading"
+msgstr "Standaard tabbladkop van WooCommerce"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:181
+msgid "Hide repeated tab headings (e.g., Description, Additional Information, & Reviews) displayed inside the tab content."
+msgstr "Verberg herhaalde tabbladkoppen (bijv. Beschrijving, Extra informatie en Beoordelingen) die in de tabbladinhoud worden weergegeven."
+
+#: src/Modules/ProductTabs/Admin/Configs/product-tabs-panel.php:67
+msgid "(No Title)"
+msgstr "(Geen titel)"
+
+#: src/Modules/ProductTabs/Admin/Configs/product-tabs-panel.php:93
+msgid "Override"
+msgstr "Overschrijven"
+
+#: src/Modules/ProductTabs/Admin/Configs/product-tabs-panel.php:127
+msgid "Want to add custom tab content types, such as Image Gallery, Videos, FAQs, Downloads, Map, or Forms — and override/edit them per product?"
+msgstr "Wil je aangepaste typen tabbladinhoud toevoegen, zoals afbeeldingengalerij, video's, FAQ's, downloads, kaart of formulieren — en ze per product overschrijven/bewerken?"
+
+#: src/Modules/ProductTabs/Admin/Configs/product-tabs-panel.php:128
+msgid "Upgrade to Pro!"
+msgstr "Upgrade naar Pro!"
+
+#: src/Modules/ProductTabs/Admin/Configs/Settings.php:51
+msgid "Product Tabs Style"
+msgstr "Stijl producttabbladen"
+
+#: src/Modules/ProductTabs/Admin/Configs/Settings.php:72
+#: src/Modules/ProductTabs/Admin/Configs/Settings.php:84
+#: src/Modules/ProductTabs/Admin/UI/TabNavigation.php:87
+msgid "Advanced"
+msgstr "Geavanceerd"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:76
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:224
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:92
+msgid "Tab Content Type"
+msgstr "Type tabbladinhoud"
+
+#. translators: 1: opening "Pro!" link tag, 2: closing link tag.
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:79
+#, php-format
+msgid "Access More Powerful Tab Content Types in %1$sPro!%2$s"
+msgstr "Toegang tot krachtigere typen tabbladinhoud in %1$sPro!%2$s"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:92
+msgid "Products"
+msgstr "Producten"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:118
+msgid "Filter Products"
+msgstr "Producten filteren"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:121
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:135
+msgid "Latest"
+msgstr "Nieuwste"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:122
+msgid "Related"
+msgstr "Gerelateerd"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:123
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:189
+msgid "Specific Products (Pro)"
+msgstr "Specifieke producten (Pro)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:124
+msgid "On Sale (Pro)"
+msgstr "In de aanbieding (Pro)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:125
+msgid "Best Selling (Pro)"
+msgstr "Bestverkocht (Pro)"
+
+#. translators: 1: opening link tag to the Advanced settings page, 2: closing link tag.
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:129
+#, php-format
+msgid "Hide WooCommerce default related products %1$shere%2$s."
+msgstr "Verberg %1$shier%2$s de standaard gerelateerde producten van WooCommerce."
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:141
+msgid "Order By"
+msgstr "Sorteren op"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:143
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:148
+msgid "ID"
+msgstr "ID"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:144
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:149
+#: src/Modules/WPTabs/Admin/TabsPostType.php:171
+msgid "Date"
+msgstr "Datum"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:145
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:150
+msgid "Random"
+msgstr "Willekeurig"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:146
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:151
+msgid "Title"
+msgstr "Titel"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:147
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:152
+msgid "Modified"
+msgstr "Gewijzigd"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:148
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:153
+msgid "Menu Order"
+msgstr "Menuvolgorde"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:149
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:154
+msgid "Drag & Drop"
+msgstr "Slepen en neerzetten"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:157
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:162
+msgid "Order"
+msgstr "Volgorde"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:159
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:164
+msgid "Ascending"
+msgstr "Oplopend"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:160
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:165
+msgid "Descending"
+msgstr "Aflopend"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:168
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:173
+msgid "Limit"
+msgstr "Limiet"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:169
+msgid "Number of total posts to display. Default value is 8."
+msgstr "Totaal aantal berichten om weer te geven. Standaardwaarde is 8."
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:182
+msgid "Show Tab in"
+msgstr "Tabblad tonen in"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:184
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:304
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:340
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:67
+msgid "All Products"
+msgstr "Alle producten"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:185
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:313
+msgid "Brands"
+msgstr "Merken"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:186
+msgid "Categories (Pro)"
+msgstr "Categorieën (Pro)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:187
+msgid "Tags (Pro)"
+msgstr "Tags (Pro)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:188
+msgid "SKU (Pro)"
+msgstr "SKU (Pro)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:190
+msgid "Product Visibility (Pro)"
+msgstr "Productzichtbaarheid (Pro)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:191
+msgid "Product Shipping Classes (Pro)"
+msgstr "Verzendklassen van product (Pro)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:192
+msgid "Product Colors (Pro)"
+msgstr "Productkleuren (Pro)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:193
+msgid "Product Sizes (Pro)"
+msgstr "Productmaten (Pro)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:202
+msgid "Choose Brands"
+msgstr "Merken kiezen"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:208
+msgid "Choose Brand(s)"
+msgstr "Merk(en) kiezen"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:218
+msgid "Exclude"
+msgstr "Uitsluiten"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:225
+msgid "Specific"
+msgstr "Specifiek"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:241
+msgid "Choose Product(s)"
+msgstr "Product(en) kiezen"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:247
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:252
+msgid "Override this tab in each product"
+msgstr "Dit tabblad per product overschrijven"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:253
+msgid "Enable this option to override the default behavior and customize this tab’s visibility for specific products."
+msgstr "Schakel deze optie in om het standaardgedrag te overschrijven en de zichtbaarheid van dit tabblad voor specifieke producten aan te passen."
+
+#. translators: 1: start link and strong tag, 2: close link and strong tag, 3: start strong tag, 4: close strong tag. 5: start link and strong tag, 6: close link and strong tag.
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:264
+#, php-format
+msgid "Add unlimited custom tabs with any content to boost engagement and sales — %1$sUpgrade to Pro!%2$s"
+msgstr "Voeg onbeperkt aangepaste tabbladen met elke inhoud toe voor meer betrokkenheid en verkoop — %1$sUpgrade naar Pro!%2$s"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:37
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:35
+msgid "Display Settings"
+msgstr "Weergave-instellingen"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:44
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:83
+msgid "Tabs Style"
+msgstr "Tabbladstijl"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:116
+msgid "Spacing Between Tabs"
+msgstr "Ruimte tussen tabbladen"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:117
+msgid "Spacing between Tabs"
+msgstr "Ruimte tussen tabbladen"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:131
+msgid "Tabs Name Color"
+msgstr "Kleur tabbladnaam"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:134
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:150
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:520
+msgid "Active Color"
+msgstr "Actieve kleur"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:135
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:151
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:521
+msgid "Hover Color"
+msgstr "Hoverkleur"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:147
+msgid "Tabs Name Background"
+msgstr "Achtergrond tabbladnaam"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:162
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:163
+msgid "Tabs Name Padding"
+msgstr "Padding tabbladnaam"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:177
+msgid "Tabs Bottom Line"
+msgstr "Onderlijn tabbladen"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:190
+msgid "Tabs Vertical Line"
+msgstr "Verticale lijn tabbladen"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:203
+msgid "Active Tab Line"
+msgstr "Lijn actief tabblad"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:218
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:203
+msgid "Active Tab Indicator Arrow"
+msgstr "Indicatorpijl actief tabblad"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:244
+msgid "Tabs Description"
+msgstr "Tabbladbeschrijving"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:249
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:250
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:216
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:217
+msgid "Space Between Tabs and Description"
+msgstr "Ruimte tussen tabbladen en beschrijving"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:266
+msgid "Description Color"
+msgstr "Kleur beschrijving"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:269
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:88
+msgid "Background"
+msgstr "Achtergrond"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:280
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:168
+msgid "Description Border"
+msgstr "Rand beschrijving"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:295
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:296
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:155
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:156
+msgid "Description Padding"
+msgstr "Padding beschrijving"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:309
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:296
+msgid "When Screen Width is Less Than"
+msgstr "Als schermbreedte kleiner is dan"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:323
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:311
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:314
+msgid "Tabs Mode on Small Screen"
+msgstr "Tabbladmodus op klein scherm"
+
+#. translators: 1: start div tag, 2: close div tag, 3: start div tag, 4: start anchor tag, 5: close anchor tag, 6: start anchor tag, 7: close anchor tag
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:326
+#, php-format
+msgid "%1$sTabs Mode on Small Screen%2$sChoose how your tabs behave on small screens, such as mobile devices. You can select \"Full Width\" to maintain the current layout or \"Accordion\" to switch to a collapsible format, ensuring the best user experience on mobile.%3$sOpen Docs%4$sOpen Live Demo%5$s"
+msgstr "%1$sTabbladmodus op klein scherm%2$sKies hoe je tabbladen zich gedragen op kleine schermen, zoals mobiele apparaten. Selecteer \"Volledige breedte\" om de huidige lay-out te behouden of \"Accordeon\" om over te schakelen naar een inklapbare weergave, voor de beste gebruikerservaring op mobiel.%3$sDocumentatie openen%4$sLive demo openen%5$s"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:334
+msgid "Same as Desktop"
+msgstr "Zelfde als desktop"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:335
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:320
+msgid "Full Width"
+msgstr "Volledige breedte"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:343
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:328
+msgid "Expand and Collapse Icon"
+msgstr "Uitklap- en inklappictogram"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:355
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:442
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:461
+msgid "Tabs Icon"
+msgstr "Tabbladpictogram"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:37
+msgid "General Settings"
+msgstr "Algemene instellingen"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:44
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:41
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:45
+msgid "Tabs Layout"
+msgstr "Tabbladlay-out"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:53
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:65
+msgid "Vertical Right"
+msgstr "Verticaal rechts"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:58
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:70
+msgid "Vertical Left"
+msgstr "Verticaal links"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:71
+msgid "Below Summary"
+msgstr "Onder samenvatting"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:77
+msgid "Accordion Below"
+msgstr "Accordeon onder"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:88
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:88
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:92
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:126
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:129
+msgid "Tabs Alignment"
+msgstr "Uitlijning tabbladen"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:107
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:115
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:149
+msgid "Justified"
+msgstr "Uitgevuld"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:118
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:159
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:163
+msgid "Activator Event"
+msgstr "Activeringsgebeurtenis"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:120
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:169
+msgid "On Click"
+msgstr "Bij klikken"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:121
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:170
+msgid "Mouseover"
+msgstr "Mouseover"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:130
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:133
+msgid "AutoPlay Delay Time"
+msgstr "Vertraging automatisch afspelen"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:134
+msgid "Set autoplay delay or interval time. The amount of time to delay between automatically cycling to the next tab. e.g. 1000 milliseconds(ms) = 1 second."
+msgstr "Stel de vertraging of het interval voor automatisch afspelen in. De tijd voordat automatisch naar het volgende tabblad wordt gewisseld, bijv. 1000 milliseconden (ms) = 1 seconde."
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:145
+msgid "Pause on Hover"
+msgstr "Pauzeren bij hover"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:155
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:220
+msgid "Preloader"
+msgstr "Preloader"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:166
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:167
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:232
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:233
+msgid "Content Height"
+msgstr "Hoogte inhoud"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:167
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:75
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:204
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:241
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:271
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:316
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:350
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:544
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:47
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:94
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:131
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:165
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:233
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:82
+msgid "Open Docs"
+msgstr "Documentatie openen"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:167
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:75
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:204
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:242
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:272
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:317
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:351
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:545
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:48
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:95
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:132
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:166
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:233
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:83
+msgid "Live Demo"
+msgstr "Live demo"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:170
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:235
+msgid "Auto"
+msgstr "Automatisch"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:171
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:236
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:49
+msgid "Custom"
+msgstr "Aangepast"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:181
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:182
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:245
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:246
+msgid "Initial Open Tab"
+msgstr "Initieel geopend tabblad"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:191
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:194
+msgid "Tab Hash Anchor at URL"
+msgstr "Tabbladhash-anker in URL"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:195
+msgid "Choose how the tab’s hash appears in the URL for SEO-friendly slugs and shareable links."
+msgstr "Kies hoe de hash van het tabblad in de URL verschijnt, voor SEO-vriendelijke slugs en deelbare links."
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:196
+msgid "Tab Slug – Uses the tab’s slug (e.g., #overview)."
+msgstr "Tabbladslug – gebruikt de slug van het tabblad (bijv. #overview)."
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:197
+msgid "Tab Slug with ID – Combines slug and ID (e.g., #overview-12)."
+msgstr "Tabbladslug met ID – combineert slug en ID (bijv. #overview-12)."
+
+#. translators: 1: start link and strong tag, 2: close link and strong tag, 3: start strong tag, 4: close strong tag. 5: start link and strong tag, 6: close link and strong tag.
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:211
+#, php-format
+msgid "Highlight Product Info Perfectly with More Beautiful & Customizable Tabs Layouts to Boost Sales — %1$sUpgrade to Pro!%2$s"
+msgstr "Laat productinformatie perfect uitkomen met meer mooie en aanpasbare tabbladlay-outs voor meer verkoop — %1$sUpgrade naar Pro!%2$s"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Typography.php:37
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:36
+msgid "Typography"
+msgstr "Typografie"
+
+#. translators: 1: start link and bold tag, 2: close tag 3: start bold tag 4: close bold tag.
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Typography.php:45
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:45
+#, php-format
+msgid "Access 1500+ Google Fonts & Advanced Typography Options — %1$sUpgrade to Pro!%2$s"
+msgstr "Toegang tot 1500+ Google Fonts en geavanceerde typografie-opties — %1$sUpgrade naar Pro!%2$s"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Typography.php:57
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:87
+msgid "Enable Google Fonts for Tab Name"
+msgstr "Google Fonts inschakelen voor tabbladnaam"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Typography.php:63
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:223
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:93
+msgid "Tabs Name"
+msgstr "Tabbladnaam"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Typography.php:84
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:119
+msgid "Enable Google Fonts for Tab Description"
+msgstr "Google Fonts inschakelen voor tabbladbeschrijving"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:61
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:72
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:73
+#: src/Modules/ProductTabs/Admin/UI/TabNavigation.php:83
+#: src/Modules/ProductTabs/Admin/WooCommerce/WooIntegration.php:57
+#: src/Modules/WPTabs/Admin/Configs/Settings/Advanced.php:49
+msgid "Product Tabs"
+msgstr "Producttabbladen"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:62
+#: src/Modules/WPTabs/Admin/TabsPostType.php:40
+msgid "Tabs"
+msgstr "Tabbladen"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:64
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:59
+msgid "+ Add New Tab"
+msgstr "+ Nieuw tabblad toevoegen"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:65
+msgid "Edit Tab"
+msgstr "Tabblad bewerken"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:66
+msgid "New Tab"
+msgstr "Nieuw tabblad"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:67
+msgid "View Tab"
+msgstr "Tabblad bekijken"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:68
+msgid "Search"
+msgstr "Zoeken"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:69
+msgid "No tabs found."
+msgstr "Geen tabbladen gevonden."
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:70
+msgid "No tabs found in trash."
+msgstr "Geen tabbladen gevonden in prullenbak."
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:71
+#: src/Modules/WPTabs/Admin/TabsPostType.php:49
+msgid "Parent Item:"
+msgstr "Hoofditem:"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:73
+msgid "NEW!"
+msgstr "NIEUW!"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:142
+msgid "Product tab updated."
+msgstr "Producttabblad bijgewerkt."
+
+#. translators: %s: Revision date and time.
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:144
+#, php-format
+msgid "Product tab restored to revision from %s."
+msgstr "Producttabblad hersteld naar revisie van %s."
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:145
+msgid "Product tab published."
+msgstr "Producttabblad gepubliceerd."
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:146
+msgid "Product tab saved."
+msgstr "Producttabblad opgeslagen."
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:147
+msgid "Product tab submitted."
+msgstr "Producttabblad ingediend."
+
+#. translators: %s: Scheduled date and time.
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:149
+#, php-format
+msgid "Product tab scheduled for: <strong>%1$s</strong>."
+msgstr "Producttabblad gepland voor: <strong>%1$s</strong>."
+
+#. translators: %s: Scheduled date and time.
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:149
+msgid "M j, Y @ G:i"
+msgstr "j M Y @ G:i"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:150
+msgid "Product tab draft updated."
+msgstr "Concept van producttabblad bijgewerkt."
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:151
+msgid "tab moved to the Trash."
+msgstr "tabblad naar de prullenbak verplaatst."
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:152
+msgid "tab restored from the Trash."
+msgstr "tabblad uit de prullenbak teruggezet."
+
+#: src/Modules/ProductTabs/Admin/SaveHooks.php:70
+msgid "Save Tab"
+msgstr "Tabblad opslaan"
+
+#: src/Modules/ProductTabs/Admin/SaveHooks.php:440
+msgid "You do not have permission to order tabs."
+msgstr "Je hebt geen toestemming om tabbladen te ordenen."
+
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:225
+msgid "Show Tab In"
+msgstr "Tabblad tonen in"
+
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:226
+msgid "Enable/Disable"
+msgstr "Aan/uit"
+
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:307
+msgid "Categories"
+msgstr "Categorieën"
+
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:310
+msgid "Tags"
+msgstr "Tags"
+
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:316
+msgid "SKU"
+msgstr "SKU"
+
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:319
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:69
+msgid "Specific Products"
+msgstr "Specifieke producten"
+
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:352
+msgid "Brand"
+msgstr "Merk"
+
+#. translators: %1$s and %2$s are HTML links
+#: src/Modules/ProductTabs/Admin/UI/Notices.php:84
+#, php-format
+msgid "You must install and activate the %1$sWooCommerce%2$s plugin to run the <strong>Product Tabs</strong> smoothly in Smart Tabs. Don’t need it? Just disable the %3$sProduct Tabs%4$s option to hide this notice."
+msgstr "Je moet de %1$sWooCommerce%2$s-plugin installeren en activeren om de <strong>Producttabbladen</strong> soepel te laten werken in Smart Tabs. Niet nodig? Schakel dan de optie %3$sProducttabbladen%4$s uit om deze melding te verbergen."
+
+#: src/Modules/ProductTabs/Frontend/Frontend.php:376
+msgid "Tab content unavailable."
+msgstr "Tabbladinhoud niet beschikbaar."
+
+#: src/Modules/ProductTabs/Frontend/Frontend.php:425
+msgid "Unsupported override tab type."
+msgstr "Niet-ondersteund type overschreven tabblad."
+
+#: src/Modules/ProductTabs/Frontend/Frontend.php:449
+msgid "No content available."
+msgstr "Geen inhoud beschikbaar."
+
+#: src/Modules/ProductTabs/Frontend/Frontend.php:523
+msgid "No products found."
+msgstr "Geen producten gevonden."
+
+#: src/Modules/WPTabs/Admin/Admin.php:72
+msgid "No tabs to duplicate has been supplied!"
+msgstr "Er zijn geen tabbladen opgegeven om te dupliceren!"
+
+#: src/Modules/WPTabs/Admin/Admin.php:89
+msgid "No shortcode to duplicate has been supplied!"
+msgstr "Er is geen shortcode opgegeven om te dupliceren!"
+
+#. translators: %s: original tab group ID.
+#: src/Modules/WPTabs/Admin/Admin.php:158
+#, php-format
+msgid "Tabs creation failed, could not find original tabs: %s"
+msgstr "Aanmaken van tabbladen mislukt, kon de originele tabbladen niet vinden: %s"
+
+#: src/Modules/WPTabs/Admin/Admin.php:176
+msgid "Duplicate"
+msgstr "Dupliceren"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:42
+msgid "Tabs Name & Description"
+msgstr "Tabbladnaam en beschrijving"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:48
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:64
+msgid "Tabs Section Title"
+msgstr "Titel tabbladsectie"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:58
+msgid "Tab Name HTML Tag"
+msgstr "HTML-tag tabbladnaam"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:74
+msgid "Tab Name BG Color Type"
+msgstr "Type achtergrondkleur tabbladnaam"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:75
+msgid "Title Background Color Type"
+msgstr "Type achtergrondkleur titel"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:78
+msgid "Gradient"
+msgstr "Gradiënt"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:85
+msgid "Tab Name BG Color"
+msgstr "Achtergrondkleur tabbladnaam"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:89
+msgid "Active BG"
+msgstr "Actieve achtergrond"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:90
+msgid "Hover BG"
+msgstr "Achtergrond bij hover"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:102
+msgid "Gradient Color"
+msgstr "Gradiëntkleur"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:120
+msgid "Tab Name Padding"
+msgstr "Padding tabbladnaam"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:122
+msgid "Title Padding"
+msgstr "Padding titel"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:135
+msgid "Border"
+msgstr "Rand"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:149
+msgid "Description Background Color"
+msgstr "Achtergrondkleur beschrijving"
+
+#. translators: 1: start bold tag 2: close bold tag 3: start link and bold tag, 4: close tag.
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:182
+#, php-format
+msgid "Unlock additional settings for Tab Name & Description — %1$sUpgrade to Pro!%2$s"
+msgstr "Ontgrendel extra instellingen voor tabbladnaam en beschrijving — %1$sUpgrade naar Pro!%2$s"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:192
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:151
+msgid "Tabs Subtitle"
+msgstr "Ondertitel tabblad"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:204
+msgid "Active Tab Indicator Arrow (Pro)"
+msgstr "Indicatorpijl actief tabblad (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:236
+msgid "Active Tab Style"
+msgstr "Stijl actief tabblad"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:239
+msgid "Active Tab Style (Pro)"
+msgstr "Stijl actief tabblad (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:240
+msgid "Choose how the currently selected tab looks. You can add a line to the Top or Bottom of tab's title to make it stand out."
+msgstr "Kies hoe het geselecteerde tabblad eruitziet. Je kunt een lijn boven of onder de titel van het tabblad toevoegen om het te laten opvallen."
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:266
+msgid "Flat Tab Style"
+msgstr "Vlakke tabbladstijl"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:269
+msgid "Flat Tab Style (Pro)"
+msgstr "Vlakke tabbladstijl (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:270
+msgid "Select the Underline option to enhance your tabs with flat underline positioned below the tab navigation for a clean and modern look."
+msgstr "Selecteer de optie Onderstreping om je tabbladen te voorzien van een vlakke onderstreping onder de tabbladnavigatie, voor een strakke en moderne uitstraling."
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:281
+msgid "Underline"
+msgstr "Onderstreping"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:290
+msgid "Responsive Screen"
+msgstr "Responsief scherm"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:315
+msgid "Choose how your tabs behave on small screens, such as mobile devices. You can select \"Full Width\" to maintain the current layout or \"Accordion\" to switch to a collapsible format, ensuring the best user experience on mobile."
+msgstr "Kies hoe je tabbladen zich gedragen op kleine schermen, zoals mobiele apparaten. Selecteer \"Volledige breedte\" om de huidige lay-out te behouden of \"Accordeon\" om over te schakelen naar een inklapbare weergave, voor de beste gebruikerservaring op mobiel."
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:339
+msgid "Description Animation"
+msgstr "Animatie beschrijving"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:345
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:348
+msgid "Animation"
+msgstr "Animatie"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:349
+msgid "You can select animation to enhance your tab with over 50+ fascinating animations to add dynamic and eye-catching effects to your content."
+msgstr "Kies een animatie om je tabblad te verrijken met meer dan 50 boeiende animaties voor dynamische en opvallende effecten in je inhoud."
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:362
+msgid "Animation Style"
+msgstr "Animatiestijl"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:365
+msgid "fadeIn"
+msgstr "fadeIn"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:366
+msgid "fadeInDown"
+msgstr "fadeInDown"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:367
+msgid "fadeInLeft (Pro)"
+msgstr "fadeInLeft (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:368
+msgid "fadeInRight (Pro)"
+msgstr "fadeInRight (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:369
+msgid "fadeInUp (Pro)"
+msgstr "fadeInUp (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:370
+msgid "fadeInDownBig (Pro)"
+msgstr "fadeInDownBig (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:371
+msgid "fadeInLeftBig (Pro)"
+msgstr "fadeInLeftBig (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:372
+msgid "fadeInRightBig (Pro)"
+msgstr "fadeInRightBig (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:373
+msgid "fadeInUpBig (Pro)"
+msgstr "fadeInUpBig (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:374
+msgid "zoomIn (Pro)"
+msgstr "zoomIn (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:375
+msgid "zoomInDown (Pro)"
+msgstr "zoomInDown (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:376
+msgid "zoomInLeft (Pro)"
+msgstr "zoomInLeft (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:377
+msgid "zoomInRight (Pro)"
+msgstr "zoomInRight (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:378
+msgid "zoomInUp (Pro)"
+msgstr "zoomInUp (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:379
+msgid "zoomOut (Pro)"
+msgstr "zoomOut (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:380
+msgid "slideInDown (Pro)"
+msgstr "slideInDown (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:381
+msgid "slideInLeft (Pro)"
+msgstr "slideInLeft (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:382
+msgid "slideInRight (Pro)"
+msgstr "slideInRight (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:383
+msgid "slideInUp (Pro)"
+msgstr "slideInUp (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:384
+msgid "flip (Pro)"
+msgstr "flip (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:385
+msgid "flipInX (Pro)"
+msgstr "flipInX (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:386
+msgid "flipInY (Pro)"
+msgstr "flipInY (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:387
+msgid "bounce (Pro)"
+msgstr "bounce (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:388
+msgid "bounceIn (Pro)"
+msgstr "bounceIn (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:389
+msgid "bounceInLeft (Pro)"
+msgstr "bounceInLeft (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:390
+msgid "bounceInRight (Pro)"
+msgstr "bounceInRight (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:391
+msgid "bounceInUp (Pro)"
+msgstr "bounceInUp (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:392
+msgid "bounceInDown (Pro)"
+msgstr "bounceInDown (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:393
+msgid "rotateIn (Pro)"
+msgstr "rotateIn (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:394
+msgid "rotateInDownLeft (Pro)"
+msgstr "rotateInDownLeft (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:395
+msgid "rotateInDownRight (Pro)"
+msgstr "rotateInDownRight (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:396
+msgid "rotateInUpLeft (Pro)"
+msgstr "rotateInUpLeft (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:397
+msgid "rotateInUpRight (Pro)"
+msgstr "rotateInUpRight (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:398
+msgid "backInDown (Pro)"
+msgstr "backInDown (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:399
+msgid "backInLeft (Pro)"
+msgstr "backInLeft (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:400
+msgid "flash (Pro)"
+msgstr "flash (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:401
+msgid "pulse (Pro)"
+msgstr "pulse (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:402
+msgid "shake (Pro)"
+msgstr "shake (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:403
+msgid "swing (Pro)"
+msgstr "swing (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:404
+msgid "tada (Pro)"
+msgstr "tada (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:405
+msgid "wobble (Pro)"
+msgstr "wobble (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:406
+msgid "rubberBand (Pro)"
+msgstr "rubberBand (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:407
+msgid "heartBeat (Pro)"
+msgstr "heartBeat (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:408
+msgid "jello (Pro)"
+msgstr "jello (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:409
+msgid "headShake (Pro)"
+msgstr "headShake (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:410
+msgid "lightSpeedIn (Pro)"
+msgstr "lightSpeedIn (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:411
+msgid "jackInTheBox (Pro)"
+msgstr "jackInTheBox (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:412
+msgid "rollIn (Pro)"
+msgstr "rollIn (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:420
+msgid "Transition Delay"
+msgstr "Overgangsvertraging"
+
+#. translators: 1: start strong tag 2: close strong tag 3: start link and bold tag, 4: close tag.
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:432
+#, php-format
+msgid "To unlock %1$s50+ elegant Tabs Animations%2$s settings, %3$sUpgrade to Pro!%4$s"
+msgstr "Wil je de instellingen voor %1$s50+ elegante tabbladanimaties%2$s ontgrendelen? %3$sUpgrade naar Pro!%4$s"
+
+#. translators: 1: start link and blod tag, 2: close tag.
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:451
+#, php-format
+msgid "To unlock the following essential Tabs Icon options, %1$sUpgrade to Pro!%2$s"
+msgstr "Wil je de volgende essentiële opties voor tabbladpictogrammen ontgrendelen? %1$sUpgrade naar Pro!%2$s"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:472
+msgid "Icon Size"
+msgstr "Pictogramgrootte"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:494
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:495
+msgid "Space Between Title and Icon"
+msgstr "Ruimte tussen titel en pictogram"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:517
+msgid "Icon Color"
+msgstr "Pictogramkleur"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:539
+msgid "Icon Position"
+msgstr "Pictogrampositie"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:542
+msgid "Icon Position (Pro)"
+msgstr "Pictogrampositie (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:543
+msgid "This option allows you to specify the position of icons within your tab interface. You can place icons to the Top, Right, Bottom and Left of tab's title."
+msgstr "Met deze optie bepaal je de positie van pictogrammen in je tabbladinterface. Je kunt pictogrammen boven, rechts, onder en links van de titel van het tabblad plaatsen."
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:568
+msgid "Image & Video Gallery"
+msgstr "Afbeeldingen- en videogalerij"
+
+#. translators: 1: start link and blod tag, 2: close tag.
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:577
+#, php-format
+msgid "Unlock Image & Video Gallery Tabs with lightbox features & more— %1$sUpgrade to Pro!%2$s"
+msgstr "Ontgrendel tabbladen met afbeeldingen- en videogalerij met lightbox en meer— %1$sUpgrade naar Pro!%2$s"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:588
+msgid "Layout Preset"
+msgstr "Lay-outvoorinstelling"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:590
+msgid "Grid"
+msgstr "Raster"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:591
+msgid "Masonry"
+msgstr "Masonry"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:600
+msgid "Columns"
+msgstr "Kolommen"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:615
+msgid "Space Between"
+msgstr "Tussenruimte"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:630
+msgid "Caption"
+msgstr "Bijschrift"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:641
+msgid "Image Gallery Lightbox"
+msgstr "Lightbox afbeeldingengalerij"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:652
+msgid "Video Play Mode"
+msgstr "Afspeelmodus video"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:654
+msgid "Inline"
+msgstr "Inline"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:655
+msgid "Lightbox"
+msgstr "Lightbox"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:34
+msgid "Tabs Settings"
+msgstr "Tabbladinstellingen"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:46
+msgid "Choose a layout from five individual layout styles to customize how your tabs are displayed in the frontend."
+msgstr "Kies een lay-out uit vijf afzonderlijke lay-outstijlen om aan te passen hoe je tabbladen aan de voorkant worden weergegeven."
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:53
+msgid "Horizontal Top"
+msgstr "Horizontaal boven"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:59
+msgid "Horizontal Bottom"
+msgstr "Horizontaal onder"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:76
+msgid "Tabs Carousel"
+msgstr "Tabbladcarrousel"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:93
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:130
+msgid "Choose where you want your tabs to appear – at the top, right, bottom, or left of your content, allowing you to customize their position to best suit your layout and design."
+msgstr "Kies waar je tabbladen moeten verschijnen – boven, rechts, onder of links van je inhoud, zodat je hun positie optimaal afstemt op je lay-out en ontwerp."
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:164
+msgid "Set an event to switch between tabs with AutoPlay (Pro), On Click, or Mouse Hover."
+msgstr "Stel een gebeurtenis in om tussen tabbladen te wisselen: automatisch afspelen (Pro), bij klikken of bij mouseover."
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:177
+msgid "Space Between Tabs"
+msgstr "Ruimte tussen tabbladen"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:178
+msgid "Margin between Tabs"
+msgstr "Marge tussen tabbladen"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:193
+msgid "Anchor Link for Tabs"
+msgstr "Ankerlink voor tabbladen"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:202
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:206
+msgid "Link Type"
+msgstr "Linktype"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:207
+msgid "Tab ID - Adds the tab's unique ID to the URL. i.e. https://example.com/#tab-id"
+msgstr "Tabblad-ID - voegt de unieke ID van het tabblad toe aan de URL, bijv. https://example.com/#tab-id"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:208
+msgid "Tab Title - Adds a URL-friendly version of the tab title (slug) to the URL. i.e. https://example.com/#tab-title-xx"
+msgstr "Tabbladtitel - voegt een URL-vriendelijke versie van de tabbladtitel (slug) toe aan de URL, bijv. https://example.com/#tab-title-xx"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:211
+msgid "Tab ID"
+msgstr "Tabblad-ID"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:212
+msgid "Tab Title"
+msgstr "Tabbladtitel"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:46
+msgid "Tabs Source Type"
+msgstr "Brontype tabbladen"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:50
+msgid "Post"
+msgstr "Bericht"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:58
+msgid "Tabs Content"
+msgstr "Tabbladinhoud"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:61
+msgid "Item :"
+msgstr "Item :"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:77
+msgid "Make it Deep-Linking"
+msgstr "Deeplink maken"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:80
+msgid "Make it Deep-Linking (Pro)"
+msgstr "Deeplink maken (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:81
+msgid "Check to enable the ability to associate a direct link or URL with a specific tab"
+msgstr "Vink aan om een directe link of URL aan een specifiek tabblad te kunnen koppelen"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:120
+msgid "Post Type"
+msgstr "Berichttype"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:124
+msgid "Select Post Type"
+msgstr "Berichttype selecteren"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:133
+msgid "Filter Posts"
+msgstr "Berichten filteren"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:136
+msgid "Taxonomy (Pro)"
+msgstr "Taxonomie (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:137
+msgid "Specific Posts (Pro)"
+msgstr "Specifieke berichten (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:146
+msgid "Order by"
+msgstr "Sorteren op"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:175
+msgid "Number of total posts to display. Default value is 6."
+msgstr "Totaal aantal berichten om weer te geven. Standaardwaarde is 6."
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:57
+msgid "Load Tabs Section Title Font"
+msgstr "Lettertype titel tabbladsectie laden"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:145
+msgid "Load Subtitle Font"
+msgstr "Lettertype ondertitel laden"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:186
+msgid "How To Use"
+msgstr "Gebruiksaanwijzing"
+
+#: src/Modules/WPTabs/Admin/Configs/Metabox.php:46
+msgid "Live Preview"
+msgstr "Live voorbeeld"
+
+#: src/Modules/WPTabs/Admin/Configs/Metabox.php:87
+msgid "Shortcode Section"
+msgstr "Shortcodesectie"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/Additional.php:37
+msgid "Additional CSS"
+msgstr "Extra CSS"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/Additional.php:43
+msgid "Custom CSS"
+msgstr "Aangepaste CSS"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/Advanced.php:36
+msgid "Advanced Controls"
+msgstr "Geavanceerde besturingselementen"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/Advanced.php:42
+msgid "Clean-up Data on Deletion"
+msgstr "Gegevens opruimen bij verwijderen"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/Advanced.php:43
+msgid "Check this box if you would like Smart Tabs to completely remove all of its data when the plugin is deleted."
+msgstr "Vink dit vakje aan als je wilt dat Smart Tabs al zijn gegevens volledig verwijdert wanneer de plugin wordt verwijderd."
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/Advanced.php:52
+msgid "Disable this option if your website does not have a WooCommerce store. In this case, the product tabs functionality will not be loaded, keeping your admin panel optimized and faster."
+msgstr "Schakel deze optie uit als je website geen WooCommerce-winkel heeft. In dat geval wordt de functionaliteit voor producttabbladen niet geladen, zodat je beheerpaneel geoptimaliseerd en sneller blijft."
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/UpgradeToPro.php:37
+msgid "UPGRADE TO PRO"
+msgstr "UPGRADE NAAR PRO"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:33
+msgid "Woo Tab Group"
+msgstr "Woo-tabbladgroep"
+
+#. translators: %s is the link to the Woo Product Tabs generator page.
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:40
+#, php-format
+msgid "⚠️ Note: We've introduced a new and powerful %s feature that gives you full control to create and customize individual tabs per product — with advanced options, flexible layouts, and complete content freedom. Your existing Woo Tabs Group settings will continue to work as before. However, we recommend switching to the new Woo Product Tabs style to take advantage of all the new capabilities."
+msgstr "⚠️ Let op: we hebben een nieuwe, krachtige functie %s geïntroduceerd die je volledige controle geeft om afzonderlijke tabbladen per product te maken en aan te passen — met geavanceerde opties, flexibele lay-outs en volledige vrijheid in inhoud. Je bestaande instellingen voor Woo-tabbladgroepen blijven werken zoals voorheen. We raden je echter aan over te stappen op de nieuwe stijl Woo-producttabbladen om van alle nieuwe mogelijkheden te profiteren."
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:44
+msgid "Woo Product Tabs"
+msgstr "Woo-producttabbladen"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:51
+msgid "WooCommerce Additional Tabs"
+msgstr "Extra WooCommerce-tabbladen"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:65
+msgid "Display Tabs on"
+msgstr "Tabbladen tonen op"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:68
+msgid "Category"
+msgstr "Categorie"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:77
+msgid "Specific Product(s)"
+msgstr "Specifieke product(en)"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:92
+msgid "Choose Product"
+msgstr "Product kiezen"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:99
+msgid "Category Term(s)"
+msgstr "Categorieterm(en)"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:104
+msgid "Choose term(s)"
+msgstr "Term(en) kiezen"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:114
+msgid "Select Tabs Group(s)"
+msgstr "Tabbladgroep(en) selecteren"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:122
+msgid "Select tabs group(s)"
+msgstr "Tabbladgroep(en) selecteren"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:132
+msgid "Tabs Priority"
+msgstr "Prioriteit tabbladen"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:39
+#: src/Modules/WPTabs/Admin/TabsPostType.php:51
+msgid "Tab Groups"
+msgstr "Tabbladgroepen"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:42
+msgid "Add New Tab Group"
+msgstr "Nieuwe tabbladgroep toevoegen"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:43
+msgid "Edit Tab Group"
+msgstr "Tabbladgroep bewerken"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:44
+msgid "New Tab Group"
+msgstr "Nieuwe tabbladgroep"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:45
+msgid "View Tab Group"
+msgstr "Tabbladgroep bekijken"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:46
+msgid "Search Tabs"
+msgstr "Tabbladen zoeken"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:47
+msgid "No Tab Group found."
+msgstr "Geen tabbladgroep gevonden."
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:48
+msgid "No Tab Group found in trash."
+msgstr "Geen tabbladgroep gevonden in prullenbak."
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:137
+#: src/Modules/WPTabs/Admin/TabsPostType.php:140
+msgid "Tabs updated."
+msgstr "Tabbladen bijgewerkt."
+
+#. translators: %s: post ID.
+#: src/Modules/WPTabs/Admin/TabsPostType.php:143
+#, php-format
+msgid "Tabs restored to revision from %s"
+msgstr "Tabbladen hersteld naar revisie van %s"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:146
+msgid "Tabs published."
+msgstr "Tabbladen gepubliceerd."
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:147
+msgid "Tabs saved."
+msgstr "Tabbladen opgeslagen."
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:148
+msgid "Tabs submitted."
+msgstr "Tabbladen ingediend."
+
+#. translators: 1: start strong tag, 2: date time, 3: close strong tag.
+#: src/Modules/WPTabs/Admin/TabsPostType.php:151
+#, php-format
+msgid "Tabs scheduled for: %1$s %2$s %3$s."
+msgstr "Tabbladen gepland voor: %1$s %2$s %3$s."
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:156
+msgid "Tabs draft updated."
+msgstr "Concept van tabbladen bijgewerkt."
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:169
+msgid "Name"
+msgstr "Naam"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:170
+msgid "Shortcode"
+msgstr "Shortcode"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:185
+msgid "copy the shortcode"
+msgstr "kopieer de shortcode"
+
+#: src/Modules/WPTabs/Frontend/partials/tab-post/post-meta.php:20
+msgid "By "
+msgstr "Door "
+
+#: src/Modules/WPTabs/Frontend/partials/tab-post/post-meta.php:22
+msgid "On "
+msgstr "Op "
+
+#: src/Integration/GutenbergBlock/build/index.js:1
+#: src/Integration/GutenbergBlock/src/shortcode/dynamicShortcode.js:13
+msgid "-- Select a tabs group --"
+msgstr "-- Selecteer een tabbladgroep --"
+
+#: src/Integration/GutenbergBlock/build/index.js:1
+#: src/Integration/GutenbergBlock/src/index.js:27
+msgid "Use Smart Tabs to insert a tabs group in your page"
+msgstr "Gebruik Smart Tabs om een tabbladgroep in je pagina in te voegen"
+
+#: src/Integration/GutenbergBlock/build/index.js:1
+#: src/Integration/GutenbergBlock/src/index.js:129
+msgid "No shortcode found."
+msgstr "Geen shortcode gevonden."
+
+#: src/Integration/GutenbergBlock/build/index.js:1
+#: src/Integration/GutenbergBlock/src/index.js:132
+msgid "Create a shortcode now!"
+msgstr "Maak nu een shortcode!"
+
+#: src/Integration/GutenbergBlock/build/index.js:1
+#: src/Integration/GutenbergBlock/src/index.js:159
+msgid "Select a tabs group"
+msgstr "Selecteer een tabbladgroep"
+
+#~ msgid "Tabs Alignemnt"
+#~ msgstr "Uitlijning tabbladen"
+
+#~ msgid " updated."
+#~ msgstr " bijgewerkt."
+
+#~ msgid "Refund Policy"
+#~ msgstr "Restitutiebeleid"

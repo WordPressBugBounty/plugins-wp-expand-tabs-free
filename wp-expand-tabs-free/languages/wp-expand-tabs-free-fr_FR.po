@@ -1,0 +1,3439 @@
+# Copyright (C) 2026 ShapedPlugin LLC
+# This file is distributed under the GPL-2.0+.
+msgid ""
+msgstr ""
+"Project-Id-Version: Smart Tabs – Custom Product Tabs for WooCommerce & Tabs Builder 3.1.9\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wp-expand-tabs-free\n"
+"POT-Creation-Date: 2026-11-17T04:23:15+00:00\n"
+"PO-Revision-Date: 2026-11-17T00:00:00+00:00\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: support@shapedplugin.com\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: wp-expand-tabs-free\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. Plugin Name of the plugin
+#: plugin-main.php
+msgid "Smart Tabs – Custom Product Tabs for WooCommerce & Tabs Builder"
+msgstr "Smart Tabs – Onglets produits personnalisés pour WooCommerce et créateur d’onglets"
+
+#. Plugin URI of the plugin
+#: plugin-main.php
+msgid "https://wptabs.com/?ref=1"
+msgstr "https://wptabs.com/?ref=1"
+
+#. Description of the plugin
+#: plugin-main.php
+msgid "Smart Tabs (formerly WP Tabs) is a powerful, highly customizable plugin to build and manage WooCommerce Product Tabs and WordPress Tabs — perfect for store owners, agencies, and developers alike."
+msgstr "Smart Tabs (anciennement WP Tabs) est une extension puissante et hautement personnalisable pour créer et gérer des onglets produits WooCommerce et des onglets WordPress, idéale pour les propriétaires de boutique, les agences et les développeurs."
+
+#. Author of the plugin
+#: plugin-main.php
+msgid "ShapedPlugin LLC"
+msgstr "ShapedPlugin LLC"
+
+#. Author URI of the plugin
+#: plugin-main.php
+msgid "https://shapedplugin.com/"
+msgstr "https://shapedplugin.com/"
+
+#: src/Core/AdminMenus/AdminMenus.php:108
+#: src/Core/AdminMenus/AdminMenus.php:115 src/Core/AdminMenus/help-page.php:654
+#: src/Core/AdminMenus/help-page.php:655
+#: src/Integration/ElementorAddons/Widgets/ShortcodeWidget.php:55
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:37
+#: src/Modules/WPTabs/Admin/Configs/Metabox.php:67
+#: src/Modules/WPTabs/Admin/TabsPostType.php:50
+#: src/Integration/GutenbergBlock/build/index.js:1
+#: src/Integration/GutenbergBlock/src/index.js:26
+#: src/Integration/GutenbergBlock/src/index.js:126
+#: src/Integration/GutenbergBlock/src/index.js:157
+msgid "Smart Tabs"
+msgstr "Smart Tabs"
+
+#: src/Core/AdminMenus/AdminMenus.php:109 src/Core/AdminMenus/help-page.php:56
+msgid "Recommended"
+msgstr "Recommandées"
+
+#: src/Core/AdminMenus/AdminMenus.php:116
+msgid "Lite vs Pro"
+msgstr "Lite vs Pro"
+
+#: src/Core/AdminMenus/AdminMenus.php:122
+msgid "Smart Tabs Help"
+msgstr "Aide de Smart Tabs"
+
+#: src/Core/AdminMenus/AdminMenus.php:123
+#: src/Lib/CSFramework/fields/heading/heading.php:48
+msgid "Get Help"
+msgstr "Obtenir de l’aide"
+
+#: src/Core/AdminMenus/AdminMenus.php:133
+#: src/Core/AdminMenus/AdminMenus.php:136
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:582
+msgid "Upgrade to Pro"
+msgstr "Passer à Pro"
+
+#: src/Core/AdminMenus/AdminMenus.php:249
+msgid "Active"
+msgstr "Active"
+
+#: src/Core/AdminMenus/AdminMenus.php:254
+msgid "Activate"
+msgstr "Activer"
+
+#: src/Core/AdminMenus/AdminMenus.php:261
+msgid "Install Now"
+msgstr "Installer maintenant"
+
+#: src/Core/AdminMenus/AdminMenus.php:267
+msgid "More Details"
+msgstr "Plus de détails"
+
+#. translators: %s: plugin author link.
+#: src/Core/AdminMenus/AdminMenus.php:276
+#, php-format
+msgid "By %s"
+msgstr "Par %s"
+
+#: src/Core/AdminMenus/AdminMenus.php:302
+msgid "Version:"
+msgstr "Version :"
+
+#. translators: %s: number of active installations.
+#: src/Core/AdminMenus/AdminMenus.php:313
+#, php-format
+msgid "%s+ Active Installations"
+msgstr "Plus de %s installations actives"
+
+#: src/Core/AdminMenus/AdminMenus.php:322
+msgid "Last Updated:"
+msgstr "Dernière mise à jour :"
+
+#. translators: %s: human-readable time difference, e.g. "2 days".
+#: src/Core/AdminMenus/AdminMenus.php:325
+#, php-format
+msgid "%s ago"
+msgstr "il y a %s"
+
+#: src/Core/AdminMenus/AdminMenus.php:438
+#: src/Modules/WPTabs/Admin/Configs/Settings.php:40
+#: src/Modules/WPTabs/Admin/Configs/Settings.php:52
+msgid "Settings"
+msgstr "Réglages"
+
+#: src/Core/AdminMenus/AdminMenus.php:440
+msgid "Go Pro!"
+msgstr "Passez à Pro !"
+
+#. translators: 1: start strong tag, 2: close strong tag, 3: start a tag, 4: close a tag.
+#: src/Core/AdminMenus/AdminMenus.php:460
+#, php-format
+msgid "Enjoying %1$sSmart Tabs?%2$s Please rate us %3$sWordPress.org%4$s. Your positive feedback will help us grow more. Thank you! 😊"
+msgstr "Vous appréciez %1$sSmart Tabs ?%2$s Merci de nous noter sur %3$sWordPress.org%4$s. Vos avis positifs nous aident à progresser. Merci ! 😊"
+
+#. translators: 1: plugin name in bold, 2: opening upgrade link and bold tags, 3: closing bold and link tags.
+#: src/Core/AdminMenus/help-page.php:31
+#, php-format
+msgid "You’re currently using %1$s. To access additional features, consider %2$supgrading to Pro!%3$s"
+msgstr "Vous utilisez actuellement %1$s. Pour accéder à des fonctionnalités supplémentaires, envisagez %2$sde passer à la version Pro !%3$s"
+
+#: src/Core/AdminMenus/help-page.php:32
+msgid "Smart Tabs Lite"
+msgstr "Smart Tabs Lite"
+
+#: src/Core/AdminMenus/help-page.php:55
+msgid "Get Started"
+msgstr "Commencer"
+
+#: src/Core/AdminMenus/help-page.php:57
+msgid "Lite Vs Pro"
+msgstr "Lite vs Pro"
+
+#: src/Core/AdminMenus/help-page.php:58
+msgid "About Us"
+msgstr "À propos de nous"
+
+#: src/Core/AdminMenus/help-page.php:71
+msgid "Welcome to Smart Tabs!"
+msgstr "Bienvenue dans Smart Tabs !"
+
+#: src/Core/AdminMenus/help-page.php:72
+msgid "Thank you for installing Smart Tabs! This video will help you get started with the plugin. Enjoy!"
+msgstr "Merci d’avoir installé Smart Tabs ! Cette vidéo vous aidera à prendre en main l’extension. Bonne découverte !"
+
+#: src/Core/AdminMenus/help-page.php:78
+msgid "Add Product Tabs"
+msgstr "Ajouter des onglets produits"
+
+#: src/Core/AdminMenus/help-page.php:79
+msgid "Or"
+msgstr "Ou"
+
+#: src/Core/AdminMenus/help-page.php:83
+msgid "Create Tab Group"
+msgstr "Créer un groupe d’onglets"
+
+#: src/Core/AdminMenus/help-page.php:84 src/Core/AdminMenus/help-page.php:575
+msgid "Explore Smart Tabs"
+msgstr "Découvrir Smart Tabs"
+
+#: src/Core/AdminMenus/help-page.php:90
+#: src/Lib/CSFramework/fields/heading/heading.php:48
+msgid "Documentation"
+msgstr "Documentation"
+
+#: src/Core/AdminMenus/help-page.php:92
+msgid "Explore Smart Tabs plugin capabilities in our enriched documentation."
+msgstr "Découvrez les possibilités de l’extension Smart Tabs dans notre documentation détaillée."
+
+#: src/Core/AdminMenus/help-page.php:93
+msgid "Browse Now"
+msgstr "Parcourir"
+
+#: src/Core/AdminMenus/help-page.php:97
+msgid "Technical Support"
+msgstr "Support technique"
+
+#: src/Core/AdminMenus/help-page.php:99
+msgid "For personalized assistance, reach out to our skilled support team for prompt help."
+msgstr "Pour une assistance personnalisée, contactez notre équipe de support qualifiée pour une aide rapide."
+
+#: src/Core/AdminMenus/help-page.php:100
+msgid "Ask Now"
+msgstr "Poser une question"
+
+#: src/Core/AdminMenus/help-page.php:104
+msgid "Join The Community"
+msgstr "Rejoindre la communauté"
+
+#: src/Core/AdminMenus/help-page.php:106
+msgid "Join the official ShapedPlugin community to share your experiences, thoughts, and ideas."
+msgstr "Rejoignez la communauté officielle ShapedPlugin pour partager vos expériences, vos réflexions et vos idées."
+
+#: src/Core/AdminMenus/help-page.php:107
+msgid "Join Now"
+msgstr "Rejoindre"
+
+#: src/Core/AdminMenus/help-page.php:118
+msgid "Lite vs Pro Comparison"
+msgstr "Comparatif Lite vs Pro"
+
+#: src/Core/AdminMenus/help-page.php:119 src/Core/AdminMenus/help-page.php:468
+msgid "Upgrade to Pro Now!"
+msgstr "Passez à la version Pro maintenant !"
+
+#: src/Core/AdminMenus/help-page.php:125
+msgid "FEATURES"
+msgstr "FONCTIONNALITÉS"
+
+#: src/Core/AdminMenus/help-page.php:126
+msgid "Lite"
+msgstr "Lite"
+
+#: src/Core/AdminMenus/help-page.php:127
+msgid "PRO"
+msgstr "PRO"
+
+#: src/Core/AdminMenus/help-page.php:130
+msgid "WooCommerce Product Tabs"
+msgstr "Onglets produits WooCommerce"
+
+#: src/Core/AdminMenus/help-page.php:135
+msgid "Product Tab Layouts & Templates"
+msgstr "Mises en page et modèles d’onglets produits"
+
+#: src/Core/AdminMenus/help-page.php:141
+msgid "Vertical Tabs"
+msgstr "Onglets verticaux"
+
+#: src/Core/AdminMenus/help-page.php:147
+msgid "Accordion Layout 🔥"
+msgstr "Mise en page accordéon 🔥"
+
+#. translators: 1: opening strong tag, 2: closing strong tag, 3: 'more' link
+#: src/Core/AdminMenus/help-page.php:156
+#, php-format
+msgid "%1$sCustom Product Tab Types%2$s (Size Chart, Shipping, Image Gallery, Videos, FAQs, Forms, Downloads, Map/Location, and much more)"
+msgstr "%1$sTypes d’onglets produits personnalisés%2$s (guide des tailles, livraison, galerie d’images, vidéos, FAQ, formulaires, téléchargements, carte/emplacement, et bien plus)"
+
+#: src/Core/AdminMenus/help-page.php:166
+msgid "Display a Tab for All Products"
+msgstr "Afficher un onglet pour tous les produits"
+
+#. translators: 1: opening strong tag, 2: closing strong tag
+#: src/Core/AdminMenus/help-page.php:175
+#, php-format
+msgid "Display a Tab for %1$sSpecific Products, Categories%2$s, or %3$sBrands%4$s 🔥"
+msgstr "Afficher un onglet pour %1$sdes produits, catégories%2$s ou %3$smarques%4$s spécifiques 🔥"
+
+#: src/Core/AdminMenus/help-page.php:188
+msgid "Exclude a Product Tab from Specific Products"
+msgstr "Exclure un onglet produit de produits spécifiques"
+
+#. translators: 1: opening strong tag, 2: closing strong tag
+#: src/Core/AdminMenus/help-page.php:197
+#, php-format
+msgid "%1$sOverride/Edit%2$s Tab Content Per Product 🔥"
+msgstr "%1$sRemplacer/modifier%2$s le contenu de l’onglet par produit 🔥"
+
+#: src/Core/AdminMenus/help-page.php:208
+msgid "Custom Icons for Tab Names"
+msgstr "Icônes personnalisées pour les noms d’onglets"
+
+#. translators: 1: opening strong tag, 2: closing strong tag
+#: src/Core/AdminMenus/help-page.php:217
+#, php-format
+msgid "Tab Position: %1$sBelow Product Summary 🔥%2$s"
+msgstr "Position des onglets : %1$ssous le résumé du produit 🔥%2$s"
+
+#: src/Core/AdminMenus/help-page.php:228
+msgid "Tab Navigation Trigger (Click or Mouseover)"
+msgstr "Déclencheur de navigation des onglets (clic ou survol)"
+
+#: src/Core/AdminMenus/help-page.php:233
+msgid "Custom Spacing Between Tabs"
+msgstr "Espacement personnalisé entre les onglets"
+
+#: src/Core/AdminMenus/help-page.php:238
+msgid "Custom Tab Open by Default (Initial Tab Open) 🔥"
+msgstr "Choix de l’onglet ouvert par défaut (onglet initial) 🔥"
+
+#: src/Core/AdminMenus/help-page.php:243 src/Core/AdminMenus/help-page.php:403
+msgid "Custom Height for Tab Content Area"
+msgstr "Hauteur personnalisée de la zone de contenu des onglets"
+
+#: src/Core/AdminMenus/help-page.php:248
+msgid "Multiple Tab Line Positions, Styles & Backgrounds"
+msgstr "Positions, styles et arrière-plans multiples de la ligne des onglets"
+
+#: src/Core/AdminMenus/help-page.php:253
+msgid "Custom Space Between Tabs & Description"
+msgstr "Espace personnalisé entre les onglets et la description"
+
+#: src/Core/AdminMenus/help-page.php:260
+msgid "Horizontal Tabs Styles"
+msgstr "Styles d’onglets horizontaux"
+
+#: src/Core/AdminMenus/help-page.php:267
+msgid "Vertical Tabs Styles"
+msgstr "Styles d’onglets verticaux"
+
+#: src/Core/AdminMenus/help-page.php:275
+msgid "Add Image Gallery Tabs with Lightbox"
+msgstr "Ajouter des onglets galerie d’images avec lightbox"
+
+#: src/Core/AdminMenus/help-page.php:281
+msgid "Add Video Gallery Tabs with Lightbox (Self-Hosted, YouTube, etc.)"
+msgstr "Ajouter des onglets galerie vidéo avec lightbox (auto-hébergées, YouTube, etc.)"
+
+#: src/Core/AdminMenus/help-page.php:286
+msgid "Full Styling Controls – Highly Customizable"
+msgstr "Contrôles de style complets – hautement personnalisable"
+
+#: src/Core/AdminMenus/help-page.php:291
+msgid "Advanced Typography (1500+ Google Fonts)"
+msgstr "Typographie avancée (plus de 1500 polices Google Fonts)"
+
+#: src/Core/AdminMenus/help-page.php:296
+msgid "Auto Switch Tabs to Accordion on Mobile 🔥"
+msgstr "Passage automatique des onglets en accordéon sur mobile 🔥"
+
+#: src/Core/AdminMenus/help-page.php:301
+msgid "Custom Email Address for Contact Form Submissions"
+msgstr "Adresse e-mail personnalisée pour les envois du formulaire de contact"
+
+#: src/Core/AdminMenus/help-page.php:306
+msgid "Disable Default Tab Styles"
+msgstr "Désactiver les styles d’onglets par défaut"
+
+#: src/Core/AdminMenus/help-page.php:311
+msgid "Rename Default WooCommerce Tabs (Description, Additional Info, Reviews)."
+msgstr "Renommer les onglets WooCommerce par défaut (Description, Informations complémentaires, Avis)."
+
+#: src/Core/AdminMenus/help-page.php:316
+msgid "Replace Default Related Products with Custom, Specific, Best-Selling, or On-Sale Products."
+msgstr "Remplacer les produits similaires par défaut par des produits personnalisés, spécifiques, les meilleures ventes ou les produits en promotion."
+
+#: src/Core/AdminMenus/help-page.php:322
+msgid "WordPress Tabs"
+msgstr "Onglets WordPress"
+
+#: src/Core/AdminMenus/help-page.php:327
+msgid "Beautiful, Responsive Tab Layouts"
+msgstr "Mises en page d’onglets élégantes et responsives"
+
+#: src/Core/AdminMenus/help-page.php:332
+msgid "Tabs Carousel (Scrollable, Variable Width & Infinite Loop)"
+msgstr "Carrousel d’onglets (défilant, largeur variable et boucle infinie)"
+
+#: src/Core/AdminMenus/help-page.php:337
+msgid "Flexible Content Types (Text, Image & Video Gallery)"
+msgstr "Types de contenu flexibles (texte, galerie d’images et de vidéos)"
+
+#: src/Core/AdminMenus/help-page.php:338
+msgid "Text Only"
+msgstr "Texte uniquement"
+
+#: src/Core/AdminMenus/help-page.php:342
+msgid "Supports All Content (HTML, Shortcodes, Images, Videos, Audio, etc.)"
+msgstr "Prend en charge tout contenu (HTML, codes courts, images, vidéos, audio, etc.)"
+
+#: src/Core/AdminMenus/help-page.php:347
+msgid "Create Tabs from Any Post Type, Page, or Taxonomy"
+msgstr "Créer des onglets à partir de n’importe quel type de publication, page ou taxonomie"
+
+#: src/Core/AdminMenus/help-page.php:352
+msgid "Unlimited Multi-level/Nested Tabs"
+msgstr "Onglets imbriqués/multiniveaux illimités"
+
+#: src/Core/AdminMenus/help-page.php:357
+msgid "Font Awesome Tab Icons Library or Image Icons"
+msgstr "Bibliothèque d’icônes Font Awesome ou icônes image pour les onglets"
+
+#: src/Core/AdminMenus/help-page.php:362
+msgid "Tab Icon Styling (Size, Color, Position)"
+msgstr "Style des icônes d’onglet (taille, couleur, position)"
+
+#: src/Core/AdminMenus/help-page.php:367
+msgid "Add Subtitles to Tabs"
+msgstr "Ajouter des sous-titres aux onglets"
+
+#: src/Core/AdminMenus/help-page.php:372
+msgid "Deep Linking / Custom Linking"
+msgstr "Liens profonds / liens personnalisés"
+
+#: src/Core/AdminMenus/help-page.php:377
+msgid "Rich Text Editor"
+msgstr "Éditeur de texte enrichi"
+
+#: src/Core/AdminMenus/help-page.php:382
+msgid "Make Specific Tabs Inactive"
+msgstr "Rendre certains onglets inactifs"
+
+#: src/Core/AdminMenus/help-page.php:388
+msgid "Tab Triggers (Click, Mouseover, AutoPlay)"
+msgstr "Déclencheurs d’onglets (clic, survol, lecture automatique)"
+
+#. translators: %s: number of types.
+#: src/Core/AdminMenus/help-page.php:389 src/Core/AdminMenus/help-page.php:390
+#, php-format
+msgid "%s type"
+msgid_plural "%s types"
+msgstr[0] "%s type"
+msgstr[1] "%s types"
+
+#: src/Core/AdminMenus/help-page.php:393
+msgid "Custom Tab Open by Default 🔥"
+msgstr "Choix de l’onglet ouvert par défaut 🔥"
+
+#: src/Core/AdminMenus/help-page.php:398
+msgid "Spacing Between Tabs & Description, and Padding"
+msgstr "Espacement entre les onglets et la description, et marge interne"
+
+#: src/Core/AdminMenus/help-page.php:408
+msgid "Custom HTML Tag Support for Tab Titles"
+msgstr "Prise en charge de balises HTML personnalisées pour les titres d’onglets"
+
+#: src/Core/AdminMenus/help-page.php:413
+msgid "Active Tab Arrow to Content"
+msgstr "Flèche de l’onglet actif vers le contenu"
+
+#: src/Core/AdminMenus/help-page.php:418
+msgid "Active Tab Indicator Styles"
+msgstr "Styles d’indicateur de l’onglet actif"
+
+#: src/Core/AdminMenus/help-page.php:423
+msgid "Hide Tabs Hash (#) from Browser URL"
+msgstr "Masquer le hash (#) des onglets dans l’URL du navigateur"
+
+#: src/Core/AdminMenus/help-page.php:428
+msgid "Tab Animations"
+msgstr "Animations des onglets"
+
+#: src/Core/AdminMenus/help-page.php:433
+msgid "Full Styling + Advanced Typography (1500+ Google Fonts)"
+msgstr "Style complet + typographie avancée (plus de 1500 polices Google Fonts)"
+
+#: src/Core/AdminMenus/help-page.php:438
+msgid "Import/Export Tab Groups"
+msgstr "Importer/exporter des groupes d’onglets"
+
+#: src/Core/AdminMenus/help-page.php:443
+msgid "All Premium Features & Enhancements"
+msgstr "Toutes les fonctionnalités et améliorations Premium"
+
+#: src/Core/AdminMenus/help-page.php:448
+msgid "Priority Human Support"
+msgstr "Support humain prioritaire"
+
+#: src/Core/AdminMenus/help-page.php:455
+msgid "Upgrade to PRO & Enjoy Advanced Features!"
+msgstr "Passez à la version PRO et profitez des fonctionnalités avancées !"
+
+#. translators: %1$s Opening <b> tag, %2$s Closing <b> tag
+#: src/Core/AdminMenus/help-page.php:460
+#, php-format
+msgid "Already, %1$s15000+%2$s people are using Smart Tabs on their websites to create beautiful showcase, why won't you!"
+msgstr "Déjà %1$splus de 15000%2$s personnes utilisent Smart Tabs sur leur site pour créer de superbes présentations, pourquoi pas vous !"
+
+#. translators: 1: opening "Refund Policy" link tag, 2: closing link tag.
+#: src/Core/AdminMenus/help-page.php:471
+#, php-format
+msgid "14-Day No-Questions-Asked %1$sRefund Policy%2$s"
+msgstr "%1$sPolitique de remboursement%2$s de 14 jours sans justification"
+
+#: src/Core/AdminMenus/help-page.php:474
+msgid "See All Features"
+msgstr "Voir toutes les fonctionnalités"
+
+#: src/Core/AdminMenus/help-page.php:475
+msgid "Pro Live Demo"
+msgstr "Démo Pro en direct"
+
+#: src/Core/AdminMenus/help-page.php:482
+msgid "NO NEED TO TAKE OUR WORD FOR IT"
+msgstr "INUTILE DE NOUS CROIRE SUR PAROLE"
+
+#: src/Core/AdminMenus/help-page.php:485
+msgid "Our Users Love Smart Tabs Pro!"
+msgstr "Nos utilisateurs adorent Smart Tabs Pro !"
+
+#: src/Core/AdminMenus/help-page.php:491
+msgid "I’ve tried 3 other Gallery / Carousel plugins and this one is by far the easiest, lightweight and does exactly what I want! I had a minor glitch and support was very quick to fix it. Very happy and highly rec..."
+msgstr "J’ai essayé 3 autres extensions de galerie/carrousel et celle-ci est de loin la plus simple, la plus légère, et elle fait exactement ce que je veux ! J’ai eu un petit souci et le support l’a corrigé très rapidement. Très satisfait et je recommande vivem..."
+
+#: src/Core/AdminMenus/help-page.php:498
+msgid "Joyce van den Berg"
+msgstr "Joyce van den Berg"
+
+#: src/Core/AdminMenus/help-page.php:500 src/Core/AdminMenus/help-page.php:516
+#: src/Core/AdminMenus/help-page.php:532
+msgid "★★★★★"
+msgstr "★★★★★"
+
+#: src/Core/AdminMenus/help-page.php:507
+msgid "The plugin works great and is a great addition to my site. The support has been tremendously! Fast and easy! They even helped with JS errors from other plugins. THANKS!..."
+msgstr "L’extension fonctionne très bien et apporte beaucoup à mon site. Le support a été formidable ! Rapide et simple ! Ils m’ont même aidé avec des erreurs JS venant d’autres extensions. MERCI !..."
+
+#: src/Core/AdminMenus/help-page.php:514
+msgid "Sksposcho"
+msgstr "Sksposcho"
+
+#: src/Core/AdminMenus/help-page.php:523
+msgid "The new WP-Tabs is a tab menu for people who love more features. First of all you have to be playful when creating the tabs. If – then the Pro Version includes the things that make creating them reall..."
+msgstr "Le nouveau WP-Tabs est un menu à onglets pour ceux qui aiment avoir plus de fonctionnalités. D’abord, il faut aimer expérimenter en créant les onglets. Et la version Pro inclut tout ce qui rend leur création vraim..."
+
+#: src/Core/AdminMenus/help-page.php:530
+msgid "Wegerl"
+msgstr "Wegerl"
+
+#: src/Core/AdminMenus/help-page.php:545
+msgid "Enhance your Website with our Free Robust Plugins"
+msgstr "Améliorez votre site avec nos extensions gratuites et robustes"
+
+#: src/Core/AdminMenus/help-page.php:561
+msgid "A Highly Customizable WordPress Tabs plugin from the Smart Tabs Team, ShapedPlugin, LLC"
+msgstr "Une extension d’onglets WordPress hautement personnalisable par l’équipe Smart Tabs, ShapedPlugin, LLC"
+
+#. translators: %1$s Opening <p> tag, %2$s Opening <b> tag, %3$s Closing <b> tag, %4$s Closing <p> tag
+#: src/Core/AdminMenus/help-page.php:565
+#, php-format
+msgid "%1$sAt %2$sShapedPlugin LLC%3$s, we have been looking for the best way to display WordPress content in a clean, organized tabbed navigation. Unfortunately, we couldn't find any suitable plugin that met our needs. Hence, we set a simple goal: to develop a responsive and drag & drop tabs builder plugin for WordPress with many customization options.%4$s"
+msgstr "%1$sChez %2$sShapedPlugin LLC%3$s, nous cherchions la meilleure façon d’afficher du contenu WordPress dans une navigation par onglets claire et organisée. Malheureusement, nous n’avons trouvé aucune extension adaptée à nos besoins. Nous nous sommes donc fixé un objectif simple : développer une extension WordPress responsive de création d’onglets par glisser-déposer, avec de nombreuses options de personnalisation.%4$s"
+
+#: src/Core/AdminMenus/help-page.php:573
+msgid "The Smart Tabs plugin provides a convenient way to create visually appealing Tabs sections and WooCommerce custom tabs. Check it out now and experience the difference!"
+msgstr "L’extension Smart Tabs offre un moyen pratique de créer des sections d’onglets attrayantes et des onglets personnalisés WooCommerce. Essayez-la dès maintenant et constatez la différence !"
+
+#: src/Core/AdminMenus/help-page.php:576
+msgid "More About Us"
+msgstr "En savoir plus sur nous"
+
+#: src/Core/AdminMenus/help-page.php:581
+msgid "Team ShapedPlugin LLC at WordCamp Sylhet"
+msgstr "L’équipe ShapedPlugin LLC au WordCamp Sylhet"
+
+#: src/Core/AdminMenus/help-page.php:596
+msgid "Upgrade your Website with our High-quality Plugins!"
+msgstr "Améliorez votre site avec nos extensions de haute qualité !"
+
+#: src/Core/AdminMenus/help-page.php:601
+msgid "WP Carousel"
+msgstr "WP Carousel"
+
+#: src/Core/AdminMenus/help-page.php:602
+msgid "The most powerful and user-friendly multi-purpose carousel, slider, & gallery plugin for WordPress."
+msgstr "L’extension de carrousel, slider et galerie polyvalente la plus puissante et la plus simple à utiliser pour WordPress."
+
+#: src/Core/AdminMenus/help-page.php:607
+msgid "Real Testimonials"
+msgstr "Real Testimonials"
+
+#: src/Core/AdminMenus/help-page.php:608
+msgid "Simply collect, manage, and display Testimonials on your website and boost conversions."
+msgstr "Collectez, gérez et affichez simplement des témoignages sur votre site et augmentez vos conversions."
+
+#: src/Core/AdminMenus/help-page.php:613
+msgid "Smart Post"
+msgstr "Smart Post"
+
+#: src/Core/AdminMenus/help-page.php:614
+msgid "Filter and display posts (any post types), pages, taxonomy, custom taxonomy, and custom field, in beautiful layouts."
+msgstr "Filtrez et affichez des publications (tout type de publication), des pages, des taxonomies, des taxonomies personnalisées et des champs personnalisés dans de superbes mises en page."
+
+#: src/Core/AdminMenus/help-page.php:619
+msgid "Product Slider for WooCommerce"
+msgstr "Product Slider for WooCommerce"
+
+#: src/Core/AdminMenus/help-page.php:620
+msgid "Boost sales by interactive product Slider, Grid, and Table in your WooCommerce website or store."
+msgstr "Boostez vos ventes grâce à des sliders, grilles et tableaux de produits interactifs sur votre site ou boutique WooCommerce."
+
+#: src/Core/AdminMenus/help-page.php:625
+msgid "WooGallery"
+msgstr "WooGallery"
+
+#: src/Core/AdminMenus/help-page.php:626
+msgid "Product gallery slider and additional variation images gallery for WooCommerce and boost your sales."
+msgstr "Slider de galerie produit et galerie d’images de variations supplémentaires pour WooCommerce afin de booster vos ventes."
+
+#: src/Core/AdminMenus/help-page.php:631
+msgid "Smart Team"
+msgstr "Smart Team"
+
+#: src/Core/AdminMenus/help-page.php:632
+msgid "Display your team members smartly who are at the heart of your company or organization!"
+msgstr "Présentez intelligemment les membres de votre équipe qui sont au cœur de votre entreprise ou organisation !"
+
+#: src/Core/AdminMenus/help-page.php:636 src/Core/AdminMenus/help-page.php:637
+msgid "Logo Carousel"
+msgstr "Logo Carousel"
+
+#: src/Core/AdminMenus/help-page.php:638
+msgid "Showcase a group of logo images with Title, Description, Tooltips, Links, and Popup as a grid or in a carousel."
+msgstr "Présentez un groupe de logos avec titre, description, infobulles, liens et popup sous forme de grille ou de carrousel."
+
+#: src/Core/AdminMenus/help-page.php:642 src/Core/AdminMenus/help-page.php:643
+msgid "Easy Accordion"
+msgstr "Easy Accordion"
+
+#: src/Core/AdminMenus/help-page.php:644
+msgid "Minimize customer support by offering comprehensive FAQs and increasing conversions."
+msgstr "Réduisez le support client en proposant des FAQ complètes et augmentez vos conversions."
+
+#: src/Core/AdminMenus/help-page.php:648 src/Core/AdminMenus/help-page.php:649
+msgid "WooCategory"
+msgstr "WooCategory"
+
+#: src/Core/AdminMenus/help-page.php:650
+msgid "Display by filtering the list of categories aesthetically and boosting sales."
+msgstr "Affichez la liste des catégories de façon esthétique avec filtrage et boostez vos ventes."
+
+#: src/Core/AdminMenus/help-page.php:656
+msgid "Display tabbed content smartly & quickly on your WordPress site without coding skills."
+msgstr "Affichez du contenu en onglets intelligemment et rapidement sur votre site WordPress sans compétences en code."
+
+#: src/Core/AdminMenus/help-page.php:660 src/Core/AdminMenus/help-page.php:661
+msgid "Location Weather"
+msgstr "Location Weather"
+
+#: src/Core/AdminMenus/help-page.php:662
+msgid "Best WordPress Weather Forecast plugin to Show Current Temperature & Weather, Daily & Hourly, Detailed Forecast up to 16 Days, and Weather Map."
+msgstr "La meilleure extension WordPress de prévisions météo pour afficher la température et la météo actuelles, les prévisions quotidiennes et horaires, des prévisions détaillées jusqu’à 16 jours et une carte météo."
+
+#: src/Core/AdminMenus/help-page.php:666 src/Core/AdminMenus/help-page.php:667
+msgid "Smart Brands for WooCommerce"
+msgstr "Smart Brands for WooCommerce"
+
+#: src/Core/AdminMenus/help-page.php:668
+msgid "Smart Brands for WooCommerce Pro helps you display product brands in an attractive way on your online store."
+msgstr "Smart Brands for WooCommerce Pro vous aide à afficher les marques de produits de manière attrayante sur votre boutique en ligne."
+
+#: src/Core/AdminMenus/help-page.php:683
+msgid "Made With"
+msgstr "Fait avec"
+
+#. translators: %1$s Opening <a> tag, %2$s Closing <a> tag
+#: src/Core/AdminMenus/help-page.php:686
+#, php-format
+msgid "By the %1$sShapedPlugin LLC%2$s Team"
+msgstr "par l’équipe %1$sShapedPlugin LLC%2$s"
+
+#: src/Core/AdminMenus/help-page.php:692
+msgid "Get connected with"
+msgstr "Restez connecté avec"
+
+#. translators: %s: plugin name in bold.
+#: src/Core/Notices/Review.php:79
+#, php-format
+msgid "Enjoying %s?"
+msgstr "Vous appréciez %s ?"
+
+#. translators: 1: plugin name in bold, 2: WordPress.org review link.
+#: src/Core/Notices/Review.php:84
+#, php-format
+msgid "We hope you had a wonderful experience using %1$s. Please take a moment to leave a review on %2$s. Your positive review will help us improve. Thank you! 😊"
+msgstr "Nous espérons que vous avez apprécié %1$s. Prenez un instant pour laisser un avis sur %2$s. Votre avis positif nous aidera à nous améliorer. Merci ! 😊"
+
+#: src/Core/Notices/Review.php:91
+msgid "Ok, you deserve ★★★★★"
+msgstr "D’accord, vous méritez ★★★★★"
+
+#: src/Core/Notices/Review.php:92
+msgid "Nope, maybe later"
+msgstr "Non, peut-être plus tard"
+
+#: src/Core/Notices/Review.php:94
+msgid "Never show again"
+msgstr "Ne plus afficher"
+
+#: src/Core/Tools/ImportExport.php:115
+msgid "You do not have permission to export."
+msgstr "Vous n’avez pas l’autorisation d’exporter."
+
+#: src/Core/Tools/ImportExport.php:284
+#: src/Lib/CSFramework/functions/actions.php:30
+msgid "Error: Nonce verification has failed. Please try again."
+msgstr "Erreur : la vérification du nonce a échoué. Veuillez réessayer."
+
+#: src/Core/Tools/ImportExport.php:289
+msgid "You do not have permission to import."
+msgstr "Vous n’avez pas l’autorisation d’importer."
+
+#: src/Core/Tools/ImportExport.php:298
+msgid "Nothing to import."
+msgstr "Rien à importer."
+
+#: src/Core/Tools/ImportExport.php:313
+msgid "Invalid JSON data."
+msgstr "Données JSON non valides."
+
+#: src/Core/Tools/ImportExport.php:323
+msgid "Invalid shortcode data structure."
+msgstr "Structure des données du code court non valide."
+
+#: src/Core/Tools/ToolsConfigs.php:37 src/Core/Tools/ToolsConfigs.php:49
+msgid "Tools"
+msgstr "Outils"
+
+#: src/Core/Tools/ToolsConfigs.php:57
+msgid "Export"
+msgstr "Exporter"
+
+#: src/Core/Tools/ToolsConfigs.php:64
+msgid "Choose What To Export"
+msgstr "Choisissez quoi exporter"
+
+#: src/Core/Tools/ToolsConfigs.php:67
+msgid "All Product Tabs"
+msgstr "Tous les onglets produits"
+
+#: src/Core/Tools/ToolsConfigs.php:68
+msgid "All Tab Groups"
+msgstr "Tous les groupes d’onglets"
+
+#: src/Core/Tools/ToolsConfigs.php:69
+msgid "Selected Tab Group(s)"
+msgstr "Groupe(s) d’onglets sélectionné(s)"
+
+#: src/Core/Tools/ToolsConfigs.php:82
+msgid "Choose group(s)"
+msgstr "Choisir des groupes"
+
+#: src/Core/Tools/ToolsConfigs.php:104
+msgid "Import"
+msgstr "Importer"
+
+#: src/Core/Tools/ToolsConfigs.php:110
+msgid "Allow Iframe/Script Tags"
+msgstr "Autoriser les balises iframe/script"
+
+#: src/Core/Tools/ToolsConfigs.php:111
+msgid "Enabling this option, you are allowing to import the tabs which contains iframe, script or embed tags"
+msgstr "En activant cette option, vous autorisez l’importation d’onglets contenant des balises iframe, script ou embed"
+
+#: src/Core/Tools/ToolsConfigs.php:117
+msgid "Import JSON File To Upload"
+msgstr "Fichier JSON à téléverser pour l’importation"
+
+#: src/Integration/ElementorAddons/Widgets/ShortcodeWidget.php:132
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:87
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:96
+msgid "Content"
+msgstr "Contenu"
+
+#: src/Integration/ElementorAddons/Widgets/ShortcodeWidget.php:140
+msgid "Smart Tabs Shortcode(s)"
+msgstr "Code(s) court(s) Smart Tabs"
+
+#: src/Integration/ElementorAddons/Widgets/ShortcodeWidget.php:164
+msgid "Select a shortcode"
+msgstr "Sélectionner un code court"
+
+#: src/Integration/ElementorAddons/Widgets/ShortcodeWidget.php:176
+msgid "This tabs group is not published."
+msgstr "Ce groupe d’onglets n’est pas publié."
+
+#: src/Integration/GutenbergBlock/Gutenberg_Block_Init.php:191
+msgid "Edit View"
+msgstr "Modifier la vue"
+
+#: src/Integration/TabsWidget.php:28
+msgid "Create and display tabs"
+msgstr "Créer et afficher des onglets"
+
+#: src/Integration/TabsWidget.php:79
+msgid "Title:"
+msgstr "Titre :"
+
+#: src/Integration/TabsWidget.php:83
+msgid "Tab Groups:"
+msgstr "Groupes d’onglets :"
+
+#: src/Lib/CSFramework/Classes/metabox.class.php:352
+#: src/Lib/CSFramework/Classes/options.class.php:864
+msgid "No option provided by developer."
+msgstr "Aucune option fournie par le développeur."
+
+#: src/Lib/CSFramework/Classes/metabox.class.php:361
+msgid "Show Preview"
+msgstr "Afficher l’aperçu"
+
+#: src/Lib/CSFramework/Classes/metabox.class.php:368
+msgid "Restore"
+msgstr "Restaurer"
+
+#: src/Lib/CSFramework/Classes/metabox.class.php:369
+msgid "update post for restore"
+msgstr "mettre à jour la publication pour la restauration"
+
+#: src/Lib/CSFramework/Classes/metabox.class.php:369
+msgid "Cancel"
+msgstr "Annuler"
+
+#: src/Lib/CSFramework/Classes/options.class.php:330
+msgid "Error while saving."
+msgstr "Erreur lors de l’enregistrement."
+
+#: src/Lib/CSFramework/Classes/options.class.php:470
+msgid "Default options restored."
+msgstr "Options par défaut restaurées."
+
+#: src/Lib/CSFramework/Classes/options.class.php:483
+msgid "Default options restored for only this section."
+msgstr "Options par défaut restaurées pour cette section uniquement."
+
+#: src/Lib/CSFramework/Classes/options.class.php:548
+msgid "Settings saved."
+msgstr "Réglages enregistrés."
+
+#: src/Lib/CSFramework/Classes/options.class.php:759
+msgid "show all options"
+msgstr "afficher toutes les options"
+
+#: src/Lib/CSFramework/Classes/options.class.php:761
+msgid "Search option(s)"
+msgstr "Rechercher des options"
+
+#: src/Lib/CSFramework/Classes/options.class.php:764
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:414
+msgid "Save Settings"
+msgstr "Enregistrer les réglages"
+
+#: src/Lib/CSFramework/Classes/options.class.php:764
+msgid "Saving..."
+msgstr "Enregistrement…"
+
+#: src/Lib/CSFramework/Classes/options.class.php:765
+msgid "Reset Tab"
+msgstr "Réinitialiser l’onglet"
+
+#: src/Lib/CSFramework/Classes/options.class.php:765
+msgid "Are you sure to reset all the settings of this tab?"
+msgstr "Voulez-vous vraiment réinitialiser tous les réglages de cet onglet ?"
+
+#: src/Lib/CSFramework/Classes/options.class.php:766
+msgid "Reset All"
+msgstr "Tout réinitialiser"
+
+#: src/Lib/CSFramework/Classes/options.class.php:766
+msgid "Are you sure to reset all options?"
+msgstr "Voulez-vous vraiment réinitialiser toutes les options ?"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:399
+msgid "Are you sure?"
+msgstr "Confirmez-vous ?"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:400
+msgid "Restoring options."
+msgstr "Restauration des options."
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:401
+msgid "Importing options."
+msgstr "Importation des options."
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:404
+#, php-format
+msgid "Please enter %s or more characters"
+msgstr "Veuillez saisir au moins %s caractères"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:405
+msgid "Searching..."
+msgstr "Recherche en cours…"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:406
+msgid "No results match"
+msgstr "Aucun résultat"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:409
+msgid "Exported successfully!"
+msgstr "Exportation réussie !"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:410
+msgid "No tabs group selected."
+msgstr "Aucun groupe d’onglets sélectionné."
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:411
+msgid "Imported successfully!"
+msgstr "Importation réussie !"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:412
+msgid "Something went wrong!"
+msgstr "Une erreur s’est produite !"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:413
+msgid "No exported json file chosen."
+msgstr "Aucun fichier JSON exporté sélectionné."
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:415
+msgid "Changes Saved"
+msgstr "Modifications enregistrées"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:416
+msgid "Order saving failed."
+msgstr "Échec de l’enregistrement de l’ordre."
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:417
+msgid "Tab enabled successfully"
+msgstr "Onglet activé avec succès"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:418
+msgid "Tab disabled successfully"
+msgstr "Onglet désactivé avec succès"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:487
+msgid "Unlock the Full Potential of Your Product Tabs with Pro"
+msgstr "Libérez tout le potentiel de vos onglets produits avec Pro"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:488
+msgid "Upgrade to Pro and unlock powerful features that take your product pages to the next level – boosting engagement and sales, all managed in one place."
+msgstr "Passez à la version Pro et débloquez des fonctionnalités puissantes qui font passer vos pages produits au niveau supérieur, pour plus d’engagement et de ventes, le tout géré au même endroit."
+
+#. translators: 1, 2, 3: linked layout names.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:493
+#, php-format
+msgid "6+ Product Tab Layouts (%1$s, %2$s, %3$s, etc.)"
+msgstr "Plus de 6 mises en page d’onglets produits (%1$s, %2$s, %3$s, etc.)"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:494
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:89
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:48
+msgid "Horizontal"
+msgstr "Horizontale"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:495
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:90
+msgid "Vertical"
+msgstr "Verticale"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:496
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:91
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:336
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:65
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:321
+msgid "Accordion"
+msgstr "Accordéon"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:498
+msgid "Override/Edit Tab Content Per Product"
+msgstr "Remplacer/modifier le contenu de l’onglet par produit"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:501
+#, php-format
+msgid "Create %1$sGlobal Tabs%2$s for All Products or Selected Categories"
+msgstr "Créer des %1$songlets globaux%2$s pour tous les produits ou des catégories choisies"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:505
+msgid "Show Tabs for Specific Products, Categories, Tags, Brands, SKUs, etc."
+msgstr "Afficher des onglets pour des produits, catégories, étiquettes, marques, SKU spécifiques, etc."
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:508
+#, php-format
+msgid "Add %1$sImage Gallery%2$s Tabs with Lightbox"
+msgstr "Ajouter des onglets %1$sgalerie d’images%2$s avec lightbox"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:514
+#, php-format
+msgid "Add %1$sVideo Gallery%2$s Tabs with Lightbox (Self-Hosted, YouTube, etc.)"
+msgstr "Ajouter des onglets %1$sgalerie vidéo%2$s avec lightbox (auto-hébergées, YouTube, etc.)"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:520
+#, php-format
+msgid "Add %1$sFAQ Tabs%2$s to Answer Common Questions"
+msgstr "Ajouter des %1$songlets FAQ%2$s pour répondre aux questions fréquentes"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:526
+#, php-format
+msgid "Add %1$sDownload Tabs%2$s for PDFs, Manuals, etc."
+msgstr "Ajouter des %1$songlets de téléchargement%2$s pour les PDF, manuels, etc."
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:532
+#, php-format
+msgid "Add Google %1$sMap Tabs%2$s for Store Address & Pickup Points"
+msgstr "Ajouter des %1$songlets de carte%2$s Google pour l’adresse du magasin et les points de retrait"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:538
+#, php-format
+msgid "Add %1$sContact Form%2$s Tabs to Get Customer Queries"
+msgstr "Ajouter des onglets %1$sformulaire de contact%2$s pour recevoir les demandes des clients"
+
+#. translators: 1-5: linked tab style names.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:546
+#, php-format
+msgid "5 Horizontal Tabs Styles (%1$s, %2$s, %3$s, %4$s, %5$s, etc.)"
+msgstr "5 styles d’onglets horizontaux (%1$s, %2$s, %3$s, %4$s, %5$s, etc.)"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:547
+msgid "Bottom Line"
+msgstr "Ligne en bas"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:548
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:53
+msgid "Top Line"
+msgstr "Ligne en haut"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:549
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:557
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:59
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:92
+msgid "Classic"
+msgstr "Classique"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:550
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:558
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:65
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:98
+msgid "Button"
+msgstr "Bouton"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:551
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:559
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:71
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:104
+msgid "Rounded"
+msgstr "Arrondi"
+
+#. translators: 1-4: linked tab style names.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:555
+#, php-format
+msgid "4 Vertical Tabs Styles (%1$s, %2$s, %3$s, %4$s, etc.)"
+msgstr "4 styles d’onglets verticaux (%1$s, %2$s, %3$s, %4$s, etc.)"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:556
+#: src/Lib/CSFramework/fields/typography/typography.php:162
+#: src/Lib/CSFramework/fields/typography/typography.php:177
+#: src/Lib/CSFramework/fields/typography/typography.php:190
+#: src/Lib/CSFramework/fields/typography/typography.php:207
+#: src/Lib/CSFramework/fields/typography/typography.php:227
+#: src/Lib/CSFramework/fields/typography/typography.php:245
+#: src/Lib/CSFramework/fields/typography/typography.php:264
+#: src/Lib/CSFramework/fields/typography/typography.php:287
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:48
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:87
+msgid "Default"
+msgstr "Par défaut"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:563
+#, php-format
+msgid "Add Tab %1$sIcon from Library%2$s or Upload Custom"
+msgstr "Ajouter une %1$sicône d’onglet depuis la bibliothèque%2$s ou en téléverser une"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:567
+msgid "Reorder Tabs Easily with Drag & Drop"
+msgstr "Réorganiser facilement les onglets par glisser-déposer"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:568
+msgid "Rename Default WooCommerce Tabs (Description, Additional Info, Reviews)"
+msgstr "Renommer les onglets WooCommerce par défaut (Description, Informations complémentaires, Avis)"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:571
+#, php-format
+msgid "%1$sDisable or Edit Default WooCommerce Tabs%2$s"
+msgstr "%1$sDésactiver ou modifier les onglets WooCommerce par défaut%2$s"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:575
+msgid "Replace or Hide Default Related Products with Custom, Specific, Best-Selling, or On-Sale Products."
+msgstr "Remplacer ou masquer les produits similaires par défaut par des produits personnalisés, spécifiques, les meilleures ventes ou les produits en promotion."
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:576
+msgid "Works great with Elementor and Divi single product templates"
+msgstr "Fonctionne parfaitement avec les modèles de produit unique Elementor et Divi"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:577
+msgid "200+ Customizable Options to Match Your Store Style"
+msgstr "Plus de 200 options personnalisables pour s’adapter au style de votre boutique"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:578
+msgid "Dedicated customer support from our top-tier team and much more."
+msgstr "Un support client dédié par notre équipe d’excellence, et bien plus."
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:604
+#, php-format
+msgid "Ooops! This field type (%s) can not be used here, yet."
+msgstr "Oups ! Ce type de champ (%s) ne peut pas encore être utilisé ici."
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:683
+msgid "This field class is not available!"
+msgstr "Cette classe de champ n’est pas disponible !"
+
+#: src/Lib/CSFramework/Classes/SP_CSFramework.php:686
+msgid "This type is not found!"
+msgstr "Ce type est introuvable !"
+
+#: src/Lib/CSFramework/fields/background/background.php:66
+msgid "No background selected"
+msgstr "Aucun arrière-plan sélectionné"
+
+#: src/Lib/CSFramework/fields/background/background.php:98
+msgid "From"
+msgstr "De"
+
+#: src/Lib/CSFramework/fields/background/background.php:121
+msgid "To"
+msgstr "À"
+
+#: src/Lib/CSFramework/fields/background/background.php:144
+msgid "Direction"
+msgstr "Direction"
+
+#: src/Lib/CSFramework/fields/background/background.php:151
+msgid "&#8659; top to bottom"
+msgstr "&#8659; de haut en bas"
+
+#: src/Lib/CSFramework/fields/background/background.php:152
+msgid "&#8658; left to right"
+msgstr "&#8658; de gauche à droite"
+
+#: src/Lib/CSFramework/fields/background/background.php:153
+msgid "&#8664; corner top to right"
+msgstr "&#8664; coin haut vers la droite"
+
+#: src/Lib/CSFramework/fields/background/background.php:154
+msgid "&#8665; corner top to left"
+msgstr "&#8665; coin haut vers la gauche"
+
+#: src/Lib/CSFramework/fields/background/background.php:205
+msgid "Background Position"
+msgstr "Position de l’arrière-plan"
+
+#: src/Lib/CSFramework/fields/background/background.php:206
+msgid "Left Top"
+msgstr "Gauche haut"
+
+#: src/Lib/CSFramework/fields/background/background.php:207
+msgid "Left Center"
+msgstr "Gauche centre"
+
+#: src/Lib/CSFramework/fields/background/background.php:208
+msgid "Left Bottom"
+msgstr "Gauche bas"
+
+#: src/Lib/CSFramework/fields/background/background.php:209
+msgid "Center Top"
+msgstr "Centre haut"
+
+#: src/Lib/CSFramework/fields/background/background.php:210
+msgid "Center Center"
+msgstr "Centre centre"
+
+#: src/Lib/CSFramework/fields/background/background.php:211
+msgid "Center Bottom"
+msgstr "Centre bas"
+
+#: src/Lib/CSFramework/fields/background/background.php:212
+msgid "Right Top"
+msgstr "Droite haut"
+
+#: src/Lib/CSFramework/fields/background/background.php:213
+msgid "Right Center"
+msgstr "Droite centre"
+
+#: src/Lib/CSFramework/fields/background/background.php:214
+msgid "Right Bottom"
+msgstr "Droite bas"
+
+#: src/Lib/CSFramework/fields/background/background.php:233
+msgid "Background Repeat"
+msgstr "Répétition de l’arrière-plan"
+
+#: src/Lib/CSFramework/fields/background/background.php:234
+msgid "Repeat"
+msgstr "Répéter"
+
+#: src/Lib/CSFramework/fields/background/background.php:235
+msgid "No Repeat"
+msgstr "Ne pas répéter"
+
+#: src/Lib/CSFramework/fields/background/background.php:236
+msgid "Repeat Horizontally"
+msgstr "Répéter horizontalement"
+
+#: src/Lib/CSFramework/fields/background/background.php:237
+msgid "Repeat Vertically"
+msgstr "Répéter verticalement"
+
+#: src/Lib/CSFramework/fields/background/background.php:255
+msgid "Background Attachment"
+msgstr "Défilement de l’arrière-plan"
+
+#: src/Lib/CSFramework/fields/background/background.php:256
+msgid "Scroll"
+msgstr "Défilement"
+
+#: src/Lib/CSFramework/fields/background/background.php:257
+msgid "Fixed"
+msgstr "Fixe"
+
+#: src/Lib/CSFramework/fields/background/background.php:275
+msgid "Background Size"
+msgstr "Taille de l’arrière-plan"
+
+#: src/Lib/CSFramework/fields/background/background.php:276
+msgid "Cover"
+msgstr "Couvrir"
+
+#: src/Lib/CSFramework/fields/background/background.php:277
+msgid "Contain"
+msgstr "Contenir"
+
+#: src/Lib/CSFramework/fields/background/background.php:295
+msgid "Background Origin"
+msgstr "Origine de l’arrière-plan"
+
+#: src/Lib/CSFramework/fields/background/background.php:296
+#: src/Lib/CSFramework/fields/background/background.php:319
+msgid "Padding Box"
+msgstr "Boîte de marge interne"
+
+#: src/Lib/CSFramework/fields/background/background.php:297
+#: src/Lib/CSFramework/fields/background/background.php:318
+msgid "Border Box"
+msgstr "Boîte de bordure"
+
+#: src/Lib/CSFramework/fields/background/background.php:298
+#: src/Lib/CSFramework/fields/background/background.php:320
+msgid "Content Box"
+msgstr "Boîte de contenu"
+
+#: src/Lib/CSFramework/fields/background/background.php:317
+msgid "Background Clip"
+msgstr "Découpage de l’arrière-plan"
+
+#: src/Lib/CSFramework/fields/background/background.php:339
+msgid "Background Blend Mode"
+msgstr "Mode de fusion de l’arrière-plan"
+
+#: src/Lib/CSFramework/fields/background/background.php:340
+#: src/Lib/CSFramework/fields/typography/typography.php:240
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:247
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:277
+msgid "Normal"
+msgstr "Normal"
+
+#: src/Lib/CSFramework/fields/background/background.php:341
+msgid "Multiply"
+msgstr "Produit"
+
+#: src/Lib/CSFramework/fields/background/background.php:342
+msgid "Screen"
+msgstr "Superposition"
+
+#: src/Lib/CSFramework/fields/background/background.php:343
+msgid "Overlay"
+msgstr "Incrustation"
+
+#: src/Lib/CSFramework/fields/background/background.php:344
+msgid "Darken"
+msgstr "Assombrir"
+
+#: src/Lib/CSFramework/fields/background/background.php:345
+msgid "Lighten"
+msgstr "Éclaircir"
+
+#: src/Lib/CSFramework/fields/background/background.php:346
+msgid "Color Dodge"
+msgstr "Densité couleur -"
+
+#: src/Lib/CSFramework/fields/background/background.php:347
+msgid "Saturation"
+msgstr "Saturation"
+
+#: src/Lib/CSFramework/fields/background/background.php:348
+#: src/Lib/CSFramework/fields/border/border.php:162
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:133
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:149
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:519
+msgid "Color"
+msgstr "Couleur"
+
+#: src/Lib/CSFramework/fields/background/background.php:349
+msgid "Luminosity"
+msgstr "Luminosité"
+
+#: src/Lib/CSFramework/fields/border/border.php:53
+#: src/Lib/CSFramework/fields/spacing/spacing.php:53
+msgid "top"
+msgstr "haut"
+
+#: src/Lib/CSFramework/fields/border/border.php:54
+#: src/Lib/CSFramework/fields/spacing/spacing.php:54
+msgid "right"
+msgstr "droite"
+
+#: src/Lib/CSFramework/fields/border/border.php:55
+#: src/Lib/CSFramework/fields/spacing/spacing.php:55
+msgid "bottom"
+msgstr "bas"
+
+#: src/Lib/CSFramework/fields/border/border.php:56
+#: src/Lib/CSFramework/fields/spacing/spacing.php:56
+msgid "left"
+msgstr "gauche"
+
+#: src/Lib/CSFramework/fields/border/border.php:57
+#: src/Lib/CSFramework/fields/column/column.php:59
+#: src/Lib/CSFramework/fields/spacing/spacing.php:57
+msgid "all"
+msgstr "tous"
+
+#: src/Lib/CSFramework/fields/border/border.php:83
+#: src/Lib/CSFramework/fields/typography/typography.php:278
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:77
+msgid "Solid"
+msgstr "Pleine"
+
+#: src/Lib/CSFramework/fields/border/border.php:84
+#: src/Lib/CSFramework/fields/typography/typography.php:281
+msgid "Dashed"
+msgstr "Tirets"
+
+#: src/Lib/CSFramework/fields/border/border.php:85
+#: src/Lib/CSFramework/fields/typography/typography.php:280
+msgid "Dotted"
+msgstr "Pointillés"
+
+#: src/Lib/CSFramework/fields/border/border.php:86
+#: src/Lib/CSFramework/fields/typography/typography.php:279
+msgid "Double"
+msgstr "Double"
+
+#: src/Lib/CSFramework/fields/border/border.php:87
+msgid "Inset"
+msgstr "En creux"
+
+#: src/Lib/CSFramework/fields/border/border.php:88
+msgid "Outset"
+msgstr "En relief"
+
+#: src/Lib/CSFramework/fields/border/border.php:89
+msgid "Groove"
+msgstr "Rainure"
+
+#: src/Lib/CSFramework/fields/border/border.php:90
+msgid "ridge"
+msgstr "crête"
+
+#: src/Lib/CSFramework/fields/border/border.php:91
+#: src/Lib/CSFramework/fields/typography/typography.php:258
+#: src/Lib/CSFramework/fields/typography/typography.php:277
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:225
+msgid "None"
+msgstr "Aucun"
+
+#: src/Lib/CSFramework/fields/border/border.php:107
+msgid "Width"
+msgstr "Largeur"
+
+#: src/Lib/CSFramework/fields/border/border.php:144
+#: src/Modules/ProductTabs/Admin/Configs/Settings.php:39
+#: src/Modules/ProductTabs/Admin/UI/TabNavigation.php:85
+msgid "Style"
+msgstr "Style"
+
+#: src/Lib/CSFramework/fields/border/border.php:172
+msgid "Radius"
+msgstr "Rayon"
+
+#: src/Lib/CSFramework/fields/button_set/button_set.php:87
+#: src/Lib/CSFramework/fields/checkbox/checkbox.php:94
+#: src/Lib/CSFramework/fields/radio/radio.php:93
+#: src/Lib/CSFramework/fields/select/select.php:146
+msgid "No data provided for this option type."
+msgstr "Aucune donnée fournie pour ce type d’option."
+
+#: src/Lib/CSFramework/fields/column/column.php:54
+msgid "Large Desktop"
+msgstr "Grand écran"
+
+#: src/Lib/CSFramework/fields/column/column.php:55
+msgid "Desktop"
+msgstr "Ordinateur"
+
+#: src/Lib/CSFramework/fields/column/column.php:56
+msgid "Small Desktop"
+msgstr "Petit écran"
+
+#: src/Lib/CSFramework/fields/column/column.php:57
+msgid "Tablet"
+msgstr "Tablette"
+
+#: src/Lib/CSFramework/fields/column/column.php:58
+msgid "Mobile"
+msgstr "Mobile"
+
+#: src/Lib/CSFramework/fields/group/group.php:53
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:63
+#: src/Modules/WPTabs/Admin/TabsPostType.php:41
+msgid "Add New"
+msgstr "Ajouter"
+
+#: src/Lib/CSFramework/fields/group/group.php:66
+msgid "Error: Nested field id can not be same with another nested field id."
+msgstr "Erreur : l’ID d’un champ imbriqué ne peut pas être identique à celui d’un autre champ imbriqué."
+
+#: src/Lib/CSFramework/fields/group/group.php:78
+#: src/Lib/CSFramework/fields/group/group.php:118
+msgid "Are you sure to delete this item?"
+msgstr "Voulez-vous vraiment supprimer cet élément ?"
+
+#. translators: %s: maximum number of items.
+#: src/Lib/CSFramework/fields/group/group.php:151
+#, php-format
+msgid "You can not add more than %s"
+msgstr "Vous ne pouvez pas ajouter plus de %s"
+
+#. translators: %s: minimum number of items.
+#: src/Lib/CSFramework/fields/group/group.php:152
+#, php-format
+msgid "You can not remove less than %s"
+msgstr "Vous ne pouvez pas descendre en dessous de %s"
+
+#: src/Lib/CSFramework/fields/heading/heading.php:48
+msgid "Check out our documentation and more information about what you can do with the Smart Tabs."
+msgstr "Consultez notre documentation et plus d’informations sur ce que vous pouvez faire avec Smart Tabs."
+
+#: src/Lib/CSFramework/fields/heading/heading.php:48
+msgid "Browse Docs"
+msgstr "Consulter la documentation"
+
+#: src/Lib/CSFramework/fields/heading/heading.php:48
+msgid "Need Help or Missing a Feature?"
+msgstr "Besoin d’aide ou d’une fonctionnalité manquante ?"
+
+#: src/Lib/CSFramework/fields/heading/heading.php:48
+msgid "Feel free to get help from our friendly support team or request a new feature if needed. We appreciate your suggestions to make the plugin better."
+msgstr "N’hésitez pas à solliciter notre équipe de support ou à demander une nouvelle fonctionnalité si besoin. Vos suggestions nous aident à améliorer l’extension."
+
+#: src/Lib/CSFramework/fields/heading/heading.php:48
+msgid "Request a Feature"
+msgstr "Demander une fonctionnalité"
+
+#: src/Lib/CSFramework/fields/map/map.php:60
+msgid "Search..."
+msgstr "Rechercher…"
+
+#: src/Lib/CSFramework/fields/map/map.php:61
+msgid "Latitude"
+msgstr "Latitude"
+
+#: src/Lib/CSFramework/fields/map/map.php:62
+msgid "Longitude"
+msgstr "Longitude"
+
+#: src/Lib/CSFramework/fields/map/map.php:93
+msgid "Address"
+msgstr "Adresse"
+
+#: src/Lib/CSFramework/fields/media/media.php:53
+msgid "Upload"
+msgstr "Téléverser"
+
+#: src/Lib/CSFramework/fields/media/media.php:54
+msgid "Remove"
+msgstr "Retirer"
+
+#: src/Lib/CSFramework/fields/media/media.php:88
+msgid "No media selected"
+msgstr "Aucun média sélectionné"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:50
+msgid "To display the Tabs, copy and paste this shortcode into your post, page, custom post, or block editor."
+msgstr "Pour afficher les onglets, copiez-collez ce code court dans votre article, page, publication personnalisée ou éditeur de blocs."
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:52
+#, php-format
+msgid "%1$sLearn how%2$s to include it in your template file."
+msgstr "%1$sDécouvrez comment%2$s l’inclure dans votre fichier de modèle."
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:55
+#: src/Modules/WPTabs/Admin/TabsPostType.php:185
+msgid "Shortcode Copied to Clipboard!"
+msgstr "Code court copié dans le presse-papiers !"
+
+#. translators: 1: start span tag, 2: close tag.
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:61
+#, php-format
+msgid "Unlock Full Potential with %1$sPRO%2$s"
+msgstr "Libérez tout le potentiel avec %1$sPRO%2$s"
+
+#. translators: 1: start bold tag, 2: close tag.
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:68
+msgid "Boost Engagement & Sales with Pro WordPress + WooCommerce Tabs."
+msgstr "Boostez l’engagement et les ventes avec les onglets WordPress + WooCommerce Pro."
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:76
+msgid "20+ Tab Layouts & Positions"
+msgstr "Plus de 20 mises en page et positions d’onglets"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:77
+msgid "Image Gallery Tabs (Lightbox)"
+msgstr "Onglets galerie d’images (lightbox)"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:78
+msgid "Video Gallery Tabs (Lightbox)"
+msgstr "Onglets galerie vidéo (lightbox)"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:79
+msgid "Tabs from Post Type & Taxonomy"
+msgstr "Onglets à partir de types de publication et taxonomies"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:80
+msgid "Vertical & Multi-Level Tabs"
+msgstr "Onglets verticaux et multiniveaux"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:81
+msgid "Scrollable Tabs, and more"
+msgstr "Onglets défilants, et plus"
+
+#. translators: 1: Horizontal demo link, 2: Vertical demo link, 3: Accordion demo link
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:88
+#, php-format
+msgid "6+ Product Tab Layouts (%1$s, %2$s, %3$s)"
+msgstr "Plus de 6 mises en page d’onglets produits (%1$s, %2$s, %3$s)"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:94
+msgid "Override/Edit Product Tabs"
+msgstr "Remplacer/modifier les onglets produits"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:95
+msgid "Global Tabs & Show Tabs by Product, Category, Tag, Brand..."
+msgstr "Onglets globaux et affichage par produit, catégorie, étiquette, marque..."
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:96
+msgid "Product Image Gallery, Video, FAQs, Download, Map, Contact Tabs, etc."
+msgstr "Onglets galerie d’images produit, vidéo, FAQ, téléchargement, carte, contact, etc."
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:97
+msgid "Tab Icons (Library/Upload Custom)"
+msgstr "Icônes d’onglets (bibliothèque/téléversement)"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:98
+msgid "Drag & Drop Tabs Reorder"
+msgstr "Réorganisation des onglets par glisser-déposer"
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:99
+msgid "Rename Default Tabs, and more."
+msgstr "Renommer les onglets par défaut, et plus."
+
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:105
+msgid "Upgrade to Pro Now"
+msgstr "Passer à la version Pro maintenant"
+
+#. translators: 1: opening strong tag, 2: closing strong tag.
+#: src/Lib/CSFramework/fields/shortcode/shortcode.php:113
+#, php-format
+msgid "Smart Tabs integrates seamlessly with Gutenberg, Classic Editor, %1$sElementor,%2$s Divi, Bricks, Beaver, Oxygen, WPBakery Builder, etc."
+msgstr "Smart Tabs s’intègre parfaitement à Gutenberg, l’éditeur classique, %1$sElementor,%2$s Divi, Bricks, Beaver, Oxygen, WPBakery Builder, etc."
+
+#: src/Lib/CSFramework/fields/spacing/spacing.php:58
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:164
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:297
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:251
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:554
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:137
+msgid "Top"
+msgstr "Haut"
+
+#: src/Lib/CSFramework/fields/spacing/spacing.php:59
+#: src/Lib/CSFramework/fields/typography/typography.php:222
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:102
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:558
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:105
+msgid "Right"
+msgstr "Droite"
+
+#: src/Lib/CSFramework/fields/spacing/spacing.php:60
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:255
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:145
+msgid "Bottom"
+msgstr "Bas"
+
+#: src/Lib/CSFramework/fields/spacing/spacing.php:61
+#: src/Lib/CSFramework/fields/typography/typography.php:220
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:92
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:550
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:100
+msgid "Left"
+msgstr "Gauche"
+
+#: src/Lib/CSFramework/fields/switcher/switcher.php:46
+msgid "On"
+msgstr "Oui"
+
+#: src/Lib/CSFramework/fields/switcher/switcher.php:47
+msgid "Off"
+msgstr "Non"
+
+#: src/Lib/CSFramework/fields/textarea/textarea.php:71
+msgid "Add Shortcode"
+msgstr "Ajouter un code court"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:131
+msgid "Font Family"
+msgstr "Famille de police"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:133
+msgid "Select a font"
+msgstr "Sélectionner une police"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:141
+msgid "Backup Font Family"
+msgstr "Famille de police de secours"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:174
+msgid "Font Style"
+msgstr "Style de police"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:189
+#: src/Lib/CSFramework/fields/typography/typography.php:190
+msgid "Load Extra Styles"
+msgstr "Charger des styles supplémentaires"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:204
+msgid "Subset"
+msgstr "Sous-ensemble"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:215
+msgid "Text Align"
+msgstr "Alignement du texte"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:219
+msgid "Inherit"
+msgstr "Hériter"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:221
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:97
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:110
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:141
+msgid "Center"
+msgstr "Centre"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:223
+msgid "Justify"
+msgstr "Justifié"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:224
+msgid "Initial"
+msgstr "Initial"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:236
+msgid "Font Variant"
+msgstr "Variante de police"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:241
+msgid "Small Caps"
+msgstr "Petites capitales"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:242
+msgid "All Small Caps"
+msgstr "Tout en petites capitales"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:254
+msgid "Text Transform"
+msgstr "Transformation du texte"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:259
+msgid "Capitalize"
+msgstr "Première lettre en majuscule"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:260
+msgid "Uppercase"
+msgstr "Majuscules"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:261
+msgid "Lowercase"
+msgstr "Minuscules"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:273
+msgid "Text Decoration"
+msgstr "Décoration du texte"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:282
+msgid "Wavy"
+msgstr "Ondulé"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:283
+msgid "Overline"
+msgstr "Surligné"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:284
+msgid "Line-through"
+msgstr "Barré"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:300
+msgid "Font Size"
+msgstr "Taille de police"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:312
+msgid "Line Height"
+msgstr "Hauteur de ligne"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:324
+msgid "Letter Spacing"
+msgstr "Espacement des lettres"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:336
+msgid "Word Spacing"
+msgstr "Espacement des mots"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:352
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:268
+msgid "Font Color"
+msgstr "Couleur de police"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:364
+msgid "Font Hover Color"
+msgstr "Couleur de police au survol"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:376
+msgid "Font Active Color"
+msgstr "Couleur de police active"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:391
+msgid "Custom Style"
+msgstr "Style personnalisé"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:399
+msgid "Margin Bottom"
+msgstr "Marge basse"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:476
+msgid "Custom Web Fonts"
+msgstr "Polices web personnalisées"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:482
+msgid "Safe Web Fonts"
+msgstr "Polices web sûres"
+
+#: src/Lib/CSFramework/fields/typography/typography.php:505
+msgid "Google Web Fonts (Pro)"
+msgstr "Polices Google Web Fonts (Pro)"
+
+#: src/Lib/CSFramework/functions/actions.php:34
+msgid "Error: Missing request arguments."
+msgstr "Erreur : arguments de requête manquants."
+
+#: src/Lib/CSFramework/functions/actions.php:40
+msgid "You do not have required permissions to access."
+msgstr "Vous n’avez pas les autorisations nécessaires pour y accéder."
+
+#: src/Lib/CSFramework/functions/validate.php:27
+#: src/Lib/CSFramework/functions/validate.php:96
+msgid "Please write a valid email address!"
+msgstr "Veuillez saisir une adresse e-mail valide !"
+
+#: src/Lib/CSFramework/functions/validate.php:44
+#: src/Lib/CSFramework/functions/validate.php:118
+msgid "Please write a numeric data!"
+msgstr "Veuillez saisir une valeur numérique !"
+
+#: src/Lib/CSFramework/functions/validate.php:61
+#: src/Lib/CSFramework/functions/validate.php:139
+msgid "Error! This field is required!"
+msgstr "Erreur ! Ce champ est obligatoire !"
+
+#: src/Lib/CSFramework/functions/validate.php:78
+#: src/Lib/CSFramework/functions/validate.php:160
+msgid "Please write a valid url!"
+msgstr "Veuillez saisir une URL valide !"
+
+#. translators: %s: Number of tabs updated.
+#: src/Modules/ProductTabs/Admin/AdminSupport.php:175
+#, php-format
+msgid "%s tab updated."
+msgid_plural "%s tabs updated."
+msgstr[0] "%s onglet mis à jour."
+msgstr[1] "%s onglets mis à jour."
+
+#. translators: %s: Number of tabs not updated because someone else is editing.
+#: src/Modules/ProductTabs/Admin/AdminSupport.php:177
+#, php-format
+msgid "%s tab not updated, someone is editing it."
+msgid_plural "%s tabs not updated, someone is editing them."
+msgstr[0] "%s onglet non mis à jour, quelqu’un est en train de le modifier."
+msgstr[1] "%s onglets non mis à jour, quelqu’un est en train de les modifier."
+
+#. translators: %s: Number of tabs permanently deleted.
+#: src/Modules/ProductTabs/Admin/AdminSupport.php:179
+#, php-format
+msgid "%s tab permanently deleted."
+msgid_plural "%s tabs permanently deleted."
+msgstr[0] "%s onglet supprimé définitivement."
+msgstr[1] "%s onglets supprimés définitivement."
+
+#. translators: %s: Number of tabs moved to the Trash.
+#: src/Modules/ProductTabs/Admin/AdminSupport.php:181
+#, php-format
+msgid "%s tab moved to the Trash."
+msgid_plural "%s tabs moved to the Trash."
+msgstr[0] "%s onglet déplacé dans la corbeille."
+msgstr[1] "%s onglets déplacés dans la corbeille."
+
+#. translators: %s: Number of tabs restored from the Trash.
+#: src/Modules/ProductTabs/Admin/AdminSupport.php:183
+#, php-format
+msgid "%s tab restored from the Trash."
+msgid_plural "%s tabs restored from the Trash."
+msgstr[0] "%s onglet restauré depuis la corbeille."
+msgstr[1] "%s onglets restaurés depuis la corbeille."
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:39
+msgid "Section Settings"
+msgstr "Réglages de la section"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:44
+msgid "Product Tabs on Mobile Device"
+msgstr "Onglets produits sur mobile"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:46
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:66
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:183
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:345
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:357
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:50
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:194
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:206
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:330
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:463
+msgid "Show"
+msgstr "Voir"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:47
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:67
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:184
+#: src/Modules/ProductTabs/Admin/Configs/product-tabs-panel.php:40
+#: src/Modules/ProductTabs/Admin/Configs/product-tabs-panel.php:98
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:346
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:358
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:51
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:195
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:207
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:331
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:464
+msgid "Hide"
+msgstr "Cacher"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:53
+msgid "Use Theme's Product Tab Style"
+msgstr "Utiliser le style d’onglets produits du thème"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:54
+msgid "Enable to prevent the plugin's default tab styling to maintain complete control over your product tabs' appearance. This option is ideal when using custom themes or when you prefer to style your tabs exclusively through your own CSS rules."
+msgstr "Activez cette option pour désactiver le style d’onglets par défaut de l’extension et garder un contrôle total sur l’apparence de vos onglets produits. Cette option est idéale si vous utilisez un thème personnalisé ou préférez styliser vos onglets uniquement avec vos propres règles CSS."
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:56
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:161
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:172
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:146
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:156
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:199
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:353
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:631
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:642
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:194
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:221
+#: src/Modules/WPTabs/Admin/Configs/Settings/Advanced.php:50
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:53
+msgid "Enabled"
+msgstr "Activé"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:57
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:162
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:173
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:147
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:157
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:200
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:354
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:632
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:643
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:195
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:222
+#: src/Modules/WPTabs/Admin/Configs/Settings/Advanced.php:51
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:54
+msgid "Disabled"
+msgstr "Désactivé"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:63
+msgid "WooCommerce Default Related Products"
+msgstr "Produits similaires par défaut de WooCommerce"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:65
+msgid "Hide WooCommerce’s default related products section on single product page. Recommended when using custom product tabs (e.g., Related, Specific, Best Selling, On Sale, or Latest products) to prevent duplication."
+msgstr "Masquez la section des produits similaires par défaut de WooCommerce sur la page produit. Recommandé si vous utilisez des onglets produits personnalisés (par ex. produits similaires, spécifiques, meilleures ventes, en promotion ou les plus récents) pour éviter les doublons."
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:78
+msgid "Override WooCommerce Default Tabs"
+msgstr "Remplacer les onglets WooCommerce par défaut"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:81
+#: src/Modules/ProductTabs/Admin/Configs/product-tabs-panel.php:19
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:106
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Typography.php:90
+#: src/Modules/ProductTabs/Admin/WooCommerce/DefaultTabsSeeder.php:54
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:110
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:125
+msgid "Description"
+msgstr "Description"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:94
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:123
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:144
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:68
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:71
+msgid "Tab Name"
+msgstr "Nom de l’onglet"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:95
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:124
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:145
+msgid "Leave it empty to show default tabs name."
+msgstr "Laissez vide pour afficher le nom par défaut des onglets."
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:101
+msgid "Add Icon"
+msgstr "Ajouter une icône"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:110
+#: src/Modules/ProductTabs/Admin/Configs/product-tabs-panel.php:20
+#: src/Modules/ProductTabs/Admin/WooCommerce/DefaultTabsSeeder.php:55
+msgid "Additional Information"
+msgstr "Informations complémentaires"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:131
+#: src/Modules/ProductTabs/Admin/Configs/product-tabs-panel.php:21
+#: src/Modules/ProductTabs/Admin/WooCommerce/DefaultTabsSeeder.php:56
+msgid "Reviews"
+msgstr "Avis"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:158
+msgid "Search in Tab Content"
+msgstr "Rechercher dans le contenu des onglets"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:159
+msgid "Allow customers to find products by matching keywords from product tab titles and their content in search results."
+msgstr "Permettez aux clients de trouver des produits grâce aux mots-clés des titres et du contenu des onglets produits dans les résultats de recherche."
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:169
+msgid "Add Custom Tab from Product Edit Page"
+msgstr "Ajouter un onglet personnalisé depuis la page de modification du produit"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:170
+msgid "Enable to create product-specific custom tabs from the product edit page."
+msgstr "Activez cette option pour créer des onglets personnalisés propres à chaque produit depuis la page de modification du produit."
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:180
+msgid "WooCommerce Default Tab Heading"
+msgstr "Titre des onglets WooCommerce par défaut"
+
+#: src/Modules/ProductTabs/Admin/Configs/Advanced.php:181
+msgid "Hide repeated tab headings (e.g., Description, Additional Information, & Reviews) displayed inside the tab content."
+msgstr "Masquez les titres d’onglets répétés (par ex. Description, Informations complémentaires et Avis) affichés dans le contenu des onglets."
+
+#: src/Modules/ProductTabs/Admin/Configs/product-tabs-panel.php:67
+msgid "(No Title)"
+msgstr "(Sans titre)"
+
+#: src/Modules/ProductTabs/Admin/Configs/product-tabs-panel.php:93
+msgid "Override"
+msgstr "Remplacer"
+
+#: src/Modules/ProductTabs/Admin/Configs/product-tabs-panel.php:127
+msgid "Want to add custom tab content types, such as Image Gallery, Videos, FAQs, Downloads, Map, or Forms — and override/edit them per product?"
+msgstr "Vous souhaitez ajouter des types de contenu d’onglet personnalisés, comme galerie d’images, vidéos, FAQ, téléchargements, carte ou formulaires, et les remplacer/modifier par produit ?"
+
+#: src/Modules/ProductTabs/Admin/Configs/product-tabs-panel.php:128
+msgid "Upgrade to Pro!"
+msgstr "Passez à Pro !"
+
+#: src/Modules/ProductTabs/Admin/Configs/Settings.php:51
+msgid "Product Tabs Style"
+msgstr "Style des onglets produits"
+
+#: src/Modules/ProductTabs/Admin/Configs/Settings.php:72
+#: src/Modules/ProductTabs/Admin/Configs/Settings.php:84
+#: src/Modules/ProductTabs/Admin/UI/TabNavigation.php:87
+msgid "Advanced"
+msgstr "Avancé"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:76
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:224
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:92
+msgid "Tab Content Type"
+msgstr "Type de contenu de l’onglet"
+
+#. translators: 1: opening "Pro!" link tag, 2: closing link tag.
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:79
+#, php-format
+msgid "Access More Powerful Tab Content Types in %1$sPro!%2$s"
+msgstr "Accédez à des types de contenu d’onglet plus puissants dans la version %1$sPro !%2$s"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:92
+msgid "Products"
+msgstr "Produits"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:118
+msgid "Filter Products"
+msgstr "Filtrer les produits"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:121
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:135
+msgid "Latest"
+msgstr "Les plus récents"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:122
+msgid "Related"
+msgstr "Similaires"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:123
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:189
+msgid "Specific Products (Pro)"
+msgstr "Produits spécifiques (Pro)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:124
+msgid "On Sale (Pro)"
+msgstr "En promotion (Pro)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:125
+msgid "Best Selling (Pro)"
+msgstr "Meilleures ventes (Pro)"
+
+#. translators: 1: opening link tag to the Advanced settings page, 2: closing link tag.
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:129
+#, php-format
+msgid "Hide WooCommerce default related products %1$shere%2$s."
+msgstr "Masquez %1$sici%2$s les produits similaires par défaut de WooCommerce."
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:141
+msgid "Order By"
+msgstr "Trier par"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:143
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:148
+msgid "ID"
+msgstr "ID"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:144
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:149
+#: src/Modules/WPTabs/Admin/TabsPostType.php:171
+msgid "Date"
+msgstr "Date"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:145
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:150
+msgid "Random"
+msgstr "Aléatoire"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:146
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:151
+msgid "Title"
+msgstr "Titre"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:147
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:152
+msgid "Modified"
+msgstr "Date de modification"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:148
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:153
+msgid "Menu Order"
+msgstr "Ordre du menu"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:149
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:154
+msgid "Drag & Drop"
+msgstr "Glisser-déposer"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:157
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:162
+msgid "Order"
+msgstr "Ordre"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:159
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:164
+msgid "Ascending"
+msgstr "Croissant"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:160
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:165
+msgid "Descending"
+msgstr "Décroissant"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:168
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:173
+msgid "Limit"
+msgstr "Limite"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:169
+msgid "Number of total posts to display. Default value is 8."
+msgstr "Nombre total de publications à afficher. La valeur par défaut est 8."
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:182
+msgid "Show Tab in"
+msgstr "Afficher l’onglet dans"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:184
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:304
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:340
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:67
+msgid "All Products"
+msgstr "Tous les produits"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:185
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:313
+msgid "Brands"
+msgstr "Marques"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:186
+msgid "Categories (Pro)"
+msgstr "Catégories (Pro)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:187
+msgid "Tags (Pro)"
+msgstr "Étiquettes (Pro)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:188
+msgid "SKU (Pro)"
+msgstr "SKU (Pro)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:190
+msgid "Product Visibility (Pro)"
+msgstr "Visibilité du produit (Pro)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:191
+msgid "Product Shipping Classes (Pro)"
+msgstr "Classes de livraison (Pro)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:192
+msgid "Product Colors (Pro)"
+msgstr "Couleurs du produit (Pro)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:193
+msgid "Product Sizes (Pro)"
+msgstr "Tailles du produit (Pro)"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:202
+msgid "Choose Brands"
+msgstr "Choisir des marques"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:208
+msgid "Choose Brand(s)"
+msgstr "Choisir une ou des marques"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:218
+msgid "Exclude"
+msgstr "Exclure"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:225
+msgid "Specific"
+msgstr "Spécifiques"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:241
+msgid "Choose Product(s)"
+msgstr "Choisir un ou des produits"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:247
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:252
+msgid "Override this tab in each product"
+msgstr "Remplacer cet onglet dans chaque produit"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:253
+msgid "Enable this option to override the default behavior and customize this tab’s visibility for specific products."
+msgstr "Activez cette option pour remplacer le comportement par défaut et personnaliser la visibilité de cet onglet pour des produits spécifiques."
+
+#. translators: 1: start link and strong tag, 2: close link and strong tag, 3: start strong tag, 4: close strong tag. 5: start link and strong tag, 6: close link and strong tag.
+#: src/Modules/ProductTabs/Admin/Configs/TabMeta.php:264
+#, php-format
+msgid "Add unlimited custom tabs with any content to boost engagement and sales — %1$sUpgrade to Pro!%2$s"
+msgstr "Ajoutez un nombre illimité d’onglets personnalisés avec n’importe quel contenu pour booster l’engagement et les ventes — %1$sPassez à Pro !%2$s"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:37
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:35
+msgid "Display Settings"
+msgstr "Réglages d’affichage"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:44
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:83
+msgid "Tabs Style"
+msgstr "Style des onglets"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:116
+msgid "Spacing Between Tabs"
+msgstr "Espacement entre les onglets"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:117
+msgid "Spacing between Tabs"
+msgstr "Espacement entre les onglets"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:131
+msgid "Tabs Name Color"
+msgstr "Couleur du nom des onglets"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:134
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:150
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:520
+msgid "Active Color"
+msgstr "Couleur active"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:135
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:151
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:521
+msgid "Hover Color"
+msgstr "Couleur au survol"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:147
+msgid "Tabs Name Background"
+msgstr "Arrière-plan du nom des onglets"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:162
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:163
+msgid "Tabs Name Padding"
+msgstr "Marge interne du nom des onglets"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:177
+msgid "Tabs Bottom Line"
+msgstr "Ligne inférieure des onglets"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:190
+msgid "Tabs Vertical Line"
+msgstr "Ligne verticale des onglets"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:203
+msgid "Active Tab Line"
+msgstr "Ligne de l’onglet actif"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:218
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:203
+msgid "Active Tab Indicator Arrow"
+msgstr "Flèche indicatrice de l’onglet actif"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:244
+msgid "Tabs Description"
+msgstr "Description des onglets"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:249
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:250
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:216
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:217
+msgid "Space Between Tabs and Description"
+msgstr "Espace entre les onglets et la description"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:266
+msgid "Description Color"
+msgstr "Couleur de la description"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:269
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:88
+msgid "Background"
+msgstr "Arrière-plan"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:280
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:168
+msgid "Description Border"
+msgstr "Bordure de la description"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:295
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:296
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:155
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:156
+msgid "Description Padding"
+msgstr "Marge interne de la description"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:309
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:296
+msgid "When Screen Width is Less Than"
+msgstr "Lorsque la largeur d’écran est inférieure à"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:323
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:311
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:314
+msgid "Tabs Mode on Small Screen"
+msgstr "Mode des onglets sur petit écran"
+
+#. translators: 1: start div tag, 2: close div tag, 3: start div tag, 4: start anchor tag, 5: close anchor tag, 6: start anchor tag, 7: close anchor tag
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:326
+#, php-format
+msgid "%1$sTabs Mode on Small Screen%2$sChoose how your tabs behave on small screens, such as mobile devices. You can select \"Full Width\" to maintain the current layout or \"Accordion\" to switch to a collapsible format, ensuring the best user experience on mobile.%3$sOpen Docs%4$sOpen Live Demo%5$s"
+msgstr "%1$sMode des onglets sur petit écran%2$sChoisissez le comportement de vos onglets sur les petits écrans, comme les appareils mobiles. Sélectionnez « Pleine largeur » pour conserver la mise en page actuelle ou « Accordéon » pour passer à un format repliable, afin d’offrir la meilleure expérience sur mobile.%3$sOuvrir la doc%4$sVoir la démo%5$s"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:334
+msgid "Same as Desktop"
+msgstr "Comme sur ordinateur"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:335
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:320
+msgid "Full Width"
+msgstr "Pleine largeur"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:343
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:328
+msgid "Expand and Collapse Icon"
+msgstr "Icône de dépliage et de repliage"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Display.php:355
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:442
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:461
+msgid "Tabs Icon"
+msgstr "Icône des onglets"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:37
+msgid "General Settings"
+msgstr "Réglages généraux"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:44
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:41
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:45
+msgid "Tabs Layout"
+msgstr "Mise en page des onglets"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:53
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:65
+msgid "Vertical Right"
+msgstr "Verticale à droite"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:58
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:70
+msgid "Vertical Left"
+msgstr "Verticale à gauche"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:71
+msgid "Below Summary"
+msgstr "Sous le résumé"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:77
+msgid "Accordion Below"
+msgstr "Accordéon en dessous"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:88
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:88
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:92
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:126
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:129
+msgid "Tabs Alignment"
+msgstr "Alignement des onglets"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:107
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:115
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:149
+msgid "Justified"
+msgstr "Justifié"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:118
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:159
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:163
+msgid "Activator Event"
+msgstr "Événement déclencheur"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:120
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:169
+msgid "On Click"
+msgstr "Au clic"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:121
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:170
+msgid "Mouseover"
+msgstr "Survol"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:130
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:133
+msgid "AutoPlay Delay Time"
+msgstr "Délai de lecture automatique"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:134
+msgid "Set autoplay delay or interval time. The amount of time to delay between automatically cycling to the next tab. e.g. 1000 milliseconds(ms) = 1 second."
+msgstr "Définissez le délai ou l’intervalle de lecture automatique, c’est-à-dire le temps d’attente avant le passage automatique à l’onglet suivant. Ex. : 1000 millisecondes (ms) = 1 seconde."
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:145
+msgid "Pause on Hover"
+msgstr "Pause au survol"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:155
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:220
+msgid "Preloader"
+msgstr "Préchargeur"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:166
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:167
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:232
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:233
+msgid "Content Height"
+msgstr "Hauteur du contenu"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:167
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:75
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:204
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:241
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:271
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:316
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:350
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:544
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:47
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:94
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:131
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:165
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:233
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:82
+msgid "Open Docs"
+msgstr "Ouvrir la doc"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:167
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:75
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:204
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:242
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:272
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:317
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:351
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:545
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:48
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:95
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:132
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:166
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:233
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:83
+msgid "Live Demo"
+msgstr "Démo en direct"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:170
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:235
+msgid "Auto"
+msgstr "Auto"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:171
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:236
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:49
+msgid "Custom"
+msgstr "Personnalisée"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:181
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:182
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:245
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:246
+msgid "Initial Open Tab"
+msgstr "Onglet ouvert au départ"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:191
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:194
+msgid "Tab Hash Anchor at URL"
+msgstr "Ancre hash de l’onglet dans l’URL"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:195
+msgid "Choose how the tab’s hash appears in the URL for SEO-friendly slugs and shareable links."
+msgstr "Choisissez comment le hash de l’onglet apparaît dans l’URL pour des slugs optimisés SEO et des liens partageables."
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:196
+msgid "Tab Slug – Uses the tab’s slug (e.g., #overview)."
+msgstr "Slug de l’onglet – utilise le slug de l’onglet (par ex. #overview)."
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:197
+msgid "Tab Slug with ID – Combines slug and ID (e.g., #overview-12)."
+msgstr "Slug de l’onglet avec ID – combine le slug et l’ID (par ex. #overview-12)."
+
+#. translators: 1: start link and strong tag, 2: close link and strong tag, 3: start strong tag, 4: close strong tag. 5: start link and strong tag, 6: close link and strong tag.
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/General.php:211
+#, php-format
+msgid "Highlight Product Info Perfectly with More Beautiful & Customizable Tabs Layouts to Boost Sales — %1$sUpgrade to Pro!%2$s"
+msgstr "Mettez parfaitement en valeur les infos produit avec des mises en page d’onglets plus belles et personnalisables pour booster les ventes — %1$sPassez à Pro !%2$s"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Typography.php:37
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:36
+msgid "Typography"
+msgstr "Typographie"
+
+#. translators: 1: start link and bold tag, 2: close tag 3: start bold tag 4: close bold tag.
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Typography.php:45
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:45
+#, php-format
+msgid "Access 1500+ Google Fonts & Advanced Typography Options — %1$sUpgrade to Pro!%2$s"
+msgstr "Accédez à plus de 1500 polices Google Fonts et à des options de typographie avancées — %1$sPassez à Pro !%2$s"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Typography.php:57
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:87
+msgid "Enable Google Fonts for Tab Name"
+msgstr "Activer Google Fonts pour le nom de l’onglet"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Typography.php:63
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:223
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:93
+msgid "Tabs Name"
+msgstr "Nom des onglets"
+
+#: src/Modules/ProductTabs/Admin/Configs/TabStyle/Typography.php:84
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:119
+msgid "Enable Google Fonts for Tab Description"
+msgstr "Activer Google Fonts pour la description de l’onglet"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:61
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:72
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:73
+#: src/Modules/ProductTabs/Admin/UI/TabNavigation.php:83
+#: src/Modules/ProductTabs/Admin/WooCommerce/WooIntegration.php:57
+#: src/Modules/WPTabs/Admin/Configs/Settings/Advanced.php:49
+msgid "Product Tabs"
+msgstr "Onglets produits"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:62
+#: src/Modules/WPTabs/Admin/TabsPostType.php:40
+msgid "Tabs"
+msgstr "Onglets"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:64
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:59
+msgid "+ Add New Tab"
+msgstr "+ Ajouter un onglet"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:65
+msgid "Edit Tab"
+msgstr "Modifier l’onglet"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:66
+msgid "New Tab"
+msgstr "Nouvel onglet"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:67
+msgid "View Tab"
+msgstr "Voir l’onglet"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:68
+msgid "Search"
+msgstr "Rechercher"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:69
+msgid "No tabs found."
+msgstr "Aucun onglet trouvé."
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:70
+msgid "No tabs found in trash."
+msgstr "Aucun onglet trouvé dans la corbeille."
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:71
+#: src/Modules/WPTabs/Admin/TabsPostType.php:49
+msgid "Parent Item:"
+msgstr "Élément parent :"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:73
+msgid "NEW!"
+msgstr "NOUVEAU !"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:142
+msgid "Product tab updated."
+msgstr "Onglet produit mis à jour."
+
+#. translators: %s: Revision date and time.
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:144
+#, php-format
+msgid "Product tab restored to revision from %s."
+msgstr "Onglet produit restauré à la révision du %s."
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:145
+msgid "Product tab published."
+msgstr "Onglet produit publié."
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:146
+msgid "Product tab saved."
+msgstr "Onglet produit enregistré."
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:147
+msgid "Product tab submitted."
+msgstr "Onglet produit soumis."
+
+#. translators: %s: Scheduled date and time.
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:149
+#, php-format
+msgid "Product tab scheduled for: <strong>%1$s</strong>."
+msgstr "Onglet produit planifié pour le : <strong>%1$s</strong>."
+
+#. translators: %s: Scheduled date and time.
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:149
+msgid "M j, Y @ G:i"
+msgstr "j M Y à G\\hi"
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:150
+msgid "Product tab draft updated."
+msgstr "Brouillon de l’onglet produit mis à jour."
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:151
+msgid "tab moved to the Trash."
+msgstr "onglet déplacé dans la corbeille."
+
+#: src/Modules/ProductTabs/Admin/ProductTabsCPT.php:152
+msgid "tab restored from the Trash."
+msgstr "onglet restauré depuis la corbeille."
+
+#: src/Modules/ProductTabs/Admin/SaveHooks.php:70
+msgid "Save Tab"
+msgstr "Enregistrer l’onglet"
+
+#: src/Modules/ProductTabs/Admin/SaveHooks.php:440
+msgid "You do not have permission to order tabs."
+msgstr "Vous n’avez pas l’autorisation de réorganiser les onglets."
+
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:225
+msgid "Show Tab In"
+msgstr "Afficher l’onglet dans"
+
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:226
+msgid "Enable/Disable"
+msgstr "Activer/Désactiver"
+
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:307
+msgid "Categories"
+msgstr "Catégories"
+
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:310
+msgid "Tags"
+msgstr "Étiquettes"
+
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:316
+msgid "SKU"
+msgstr "SKU"
+
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:319
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:69
+msgid "Specific Products"
+msgstr "Produits spécifiques"
+
+#: src/Modules/ProductTabs/Admin/UI/AdminTableHooks.php:352
+msgid "Brand"
+msgstr "Marque"
+
+#. translators: %1$s and %2$s are HTML links
+#: src/Modules/ProductTabs/Admin/UI/Notices.php:84
+#, php-format
+msgid "You must install and activate the %1$sWooCommerce%2$s plugin to run the <strong>Product Tabs</strong> smoothly in Smart Tabs. Don’t need it? Just disable the %3$sProduct Tabs%4$s option to hide this notice."
+msgstr "Vous devez installer et activer l’extension %1$sWooCommerce%2$s pour faire fonctionner correctement les <strong>onglets produits</strong> dans Smart Tabs. Vous n’en avez pas besoin ? Désactivez simplement l’option %3$sOnglets produits%4$s pour masquer cette notification."
+
+#: src/Modules/ProductTabs/Frontend/Frontend.php:376
+msgid "Tab content unavailable."
+msgstr "Contenu de l’onglet indisponible."
+
+#: src/Modules/ProductTabs/Frontend/Frontend.php:425
+msgid "Unsupported override tab type."
+msgstr "Type d’onglet de remplacement non pris en charge."
+
+#: src/Modules/ProductTabs/Frontend/Frontend.php:449
+msgid "No content available."
+msgstr "Aucun contenu disponible."
+
+#: src/Modules/ProductTabs/Frontend/Frontend.php:523
+msgid "No products found."
+msgstr "Aucun produit trouvé."
+
+#: src/Modules/WPTabs/Admin/Admin.php:72
+msgid "No tabs to duplicate has been supplied!"
+msgstr "Aucun onglet à dupliquer n’a été fourni !"
+
+#: src/Modules/WPTabs/Admin/Admin.php:89
+msgid "No shortcode to duplicate has been supplied!"
+msgstr "Aucun code court à dupliquer n’a été fourni !"
+
+#. translators: %s: original tab group ID.
+#: src/Modules/WPTabs/Admin/Admin.php:158
+#, php-format
+msgid "Tabs creation failed, could not find original tabs: %s"
+msgstr "Échec de la création des onglets, onglets d’origine introuvables : %s"
+
+#: src/Modules/WPTabs/Admin/Admin.php:176
+msgid "Duplicate"
+msgstr "Dupliquer"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:42
+msgid "Tabs Name & Description"
+msgstr "Nom et description des onglets"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:48
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:64
+msgid "Tabs Section Title"
+msgstr "Titre de la section d’onglets"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:58
+msgid "Tab Name HTML Tag"
+msgstr "Balise HTML du nom de l’onglet"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:74
+msgid "Tab Name BG Color Type"
+msgstr "Type de couleur d’arrière-plan du nom"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:75
+msgid "Title Background Color Type"
+msgstr "Type de couleur d’arrière-plan du titre"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:78
+msgid "Gradient"
+msgstr "Dégradé"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:85
+msgid "Tab Name BG Color"
+msgstr "Couleur d’arrière-plan du nom"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:89
+msgid "Active BG"
+msgstr "Arrière-plan actif"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:90
+msgid "Hover BG"
+msgstr "Arrière-plan au survol"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:102
+msgid "Gradient Color"
+msgstr "Couleur en dégradé"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:120
+msgid "Tab Name Padding"
+msgstr "Marge interne du nom de l’onglet"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:122
+msgid "Title Padding"
+msgstr "Marge interne du titre"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:135
+msgid "Border"
+msgstr "Bordure"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:149
+msgid "Description Background Color"
+msgstr "Couleur d’arrière-plan de la description"
+
+#. translators: 1: start bold tag 2: close bold tag 3: start link and bold tag, 4: close tag.
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:182
+#, php-format
+msgid "Unlock additional settings for Tab Name & Description — %1$sUpgrade to Pro!%2$s"
+msgstr "Débloquez des réglages supplémentaires pour le nom et la description des onglets — %1$sPassez à Pro !%2$s"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:192
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:151
+msgid "Tabs Subtitle"
+msgstr "Sous-titre des onglets"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:204
+msgid "Active Tab Indicator Arrow (Pro)"
+msgstr "Flèche indicatrice de l’onglet actif (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:236
+msgid "Active Tab Style"
+msgstr "Style de l’onglet actif"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:239
+msgid "Active Tab Style (Pro)"
+msgstr "Style de l’onglet actif (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:240
+msgid "Choose how the currently selected tab looks. You can add a line to the Top or Bottom of tab's title to make it stand out."
+msgstr "Choisissez l’apparence de l’onglet sélectionné. Vous pouvez ajouter une ligne en haut ou en bas du titre de l’onglet pour le faire ressortir."
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:266
+msgid "Flat Tab Style"
+msgstr "Style d’onglet plat"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:269
+msgid "Flat Tab Style (Pro)"
+msgstr "Style d’onglet plat (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:270
+msgid "Select the Underline option to enhance your tabs with flat underline positioned below the tab navigation for a clean and modern look."
+msgstr "Sélectionnez l’option Soulignement pour ajouter à vos onglets un soulignement plat sous la navigation des onglets, pour un rendu net et moderne."
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:281
+msgid "Underline"
+msgstr "Soulignement"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:290
+msgid "Responsive Screen"
+msgstr "Écran responsive"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:315
+msgid "Choose how your tabs behave on small screens, such as mobile devices. You can select \"Full Width\" to maintain the current layout or \"Accordion\" to switch to a collapsible format, ensuring the best user experience on mobile."
+msgstr "Choisissez le comportement de vos onglets sur les petits écrans, comme les appareils mobiles. Sélectionnez « Pleine largeur » pour conserver la mise en page actuelle ou « Accordéon » pour passer à un format repliable, afin d’offrir la meilleure expérience sur mobile."
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:339
+msgid "Description Animation"
+msgstr "Animation de la description"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:345
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:348
+msgid "Animation"
+msgstr "Animation"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:349
+msgid "You can select animation to enhance your tab with over 50+ fascinating animations to add dynamic and eye-catching effects to your content."
+msgstr "Choisissez parmi plus de 50 animations captivantes pour ajouter des effets dynamiques et accrocheurs au contenu de vos onglets."
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:362
+msgid "Animation Style"
+msgstr "Style d’animation"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:365
+msgid "fadeIn"
+msgstr "fadeIn"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:366
+msgid "fadeInDown"
+msgstr "fadeInDown"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:367
+msgid "fadeInLeft (Pro)"
+msgstr "fadeInLeft (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:368
+msgid "fadeInRight (Pro)"
+msgstr "fadeInRight (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:369
+msgid "fadeInUp (Pro)"
+msgstr "fadeInUp (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:370
+msgid "fadeInDownBig (Pro)"
+msgstr "fadeInDownBig (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:371
+msgid "fadeInLeftBig (Pro)"
+msgstr "fadeInLeftBig (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:372
+msgid "fadeInRightBig (Pro)"
+msgstr "fadeInRightBig (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:373
+msgid "fadeInUpBig (Pro)"
+msgstr "fadeInUpBig (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:374
+msgid "zoomIn (Pro)"
+msgstr "zoomIn (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:375
+msgid "zoomInDown (Pro)"
+msgstr "zoomInDown (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:376
+msgid "zoomInLeft (Pro)"
+msgstr "zoomInLeft (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:377
+msgid "zoomInRight (Pro)"
+msgstr "zoomInRight (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:378
+msgid "zoomInUp (Pro)"
+msgstr "zoomInUp (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:379
+msgid "zoomOut (Pro)"
+msgstr "zoomOut (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:380
+msgid "slideInDown (Pro)"
+msgstr "slideInDown (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:381
+msgid "slideInLeft (Pro)"
+msgstr "slideInLeft (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:382
+msgid "slideInRight (Pro)"
+msgstr "slideInRight (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:383
+msgid "slideInUp (Pro)"
+msgstr "slideInUp (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:384
+msgid "flip (Pro)"
+msgstr "flip (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:385
+msgid "flipInX (Pro)"
+msgstr "flipInX (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:386
+msgid "flipInY (Pro)"
+msgstr "flipInY (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:387
+msgid "bounce (Pro)"
+msgstr "bounce (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:388
+msgid "bounceIn (Pro)"
+msgstr "bounceIn (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:389
+msgid "bounceInLeft (Pro)"
+msgstr "bounceInLeft (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:390
+msgid "bounceInRight (Pro)"
+msgstr "bounceInRight (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:391
+msgid "bounceInUp (Pro)"
+msgstr "bounceInUp (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:392
+msgid "bounceInDown (Pro)"
+msgstr "bounceInDown (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:393
+msgid "rotateIn (Pro)"
+msgstr "rotateIn (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:394
+msgid "rotateInDownLeft (Pro)"
+msgstr "rotateInDownLeft (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:395
+msgid "rotateInDownRight (Pro)"
+msgstr "rotateInDownRight (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:396
+msgid "rotateInUpLeft (Pro)"
+msgstr "rotateInUpLeft (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:397
+msgid "rotateInUpRight (Pro)"
+msgstr "rotateInUpRight (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:398
+msgid "backInDown (Pro)"
+msgstr "backInDown (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:399
+msgid "backInLeft (Pro)"
+msgstr "backInLeft (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:400
+msgid "flash (Pro)"
+msgstr "flash (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:401
+msgid "pulse (Pro)"
+msgstr "pulse (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:402
+msgid "shake (Pro)"
+msgstr "shake (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:403
+msgid "swing (Pro)"
+msgstr "swing (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:404
+msgid "tada (Pro)"
+msgstr "tada (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:405
+msgid "wobble (Pro)"
+msgstr "wobble (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:406
+msgid "rubberBand (Pro)"
+msgstr "rubberBand (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:407
+msgid "heartBeat (Pro)"
+msgstr "heartBeat (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:408
+msgid "jello (Pro)"
+msgstr "jello (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:409
+msgid "headShake (Pro)"
+msgstr "headShake (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:410
+msgid "lightSpeedIn (Pro)"
+msgstr "lightSpeedIn (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:411
+msgid "jackInTheBox (Pro)"
+msgstr "jackInTheBox (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:412
+msgid "rollIn (Pro)"
+msgstr "rollIn (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:420
+msgid "Transition Delay"
+msgstr "Délai de transition"
+
+#. translators: 1: start strong tag 2: close strong tag 3: start link and bold tag, 4: close tag.
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:432
+#, php-format
+msgid "To unlock %1$s50+ elegant Tabs Animations%2$s settings, %3$sUpgrade to Pro!%4$s"
+msgstr "Pour débloquer les réglages de %1$splus de 50 animations d’onglets élégantes%2$s, %3$spassez à Pro !%4$s"
+
+#. translators: 1: start link and blod tag, 2: close tag.
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:451
+#, php-format
+msgid "To unlock the following essential Tabs Icon options, %1$sUpgrade to Pro!%2$s"
+msgstr "Pour débloquer les options essentielles suivantes pour l’icône des onglets, %1$spassez à Pro !%2$s"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:472
+msgid "Icon Size"
+msgstr "Taille de l’icône"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:494
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:495
+msgid "Space Between Title and Icon"
+msgstr "Espace entre le titre et l’icône"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:517
+msgid "Icon Color"
+msgstr "Couleur de l’icône"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:539
+msgid "Icon Position"
+msgstr "Position de l’icône"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:542
+msgid "Icon Position (Pro)"
+msgstr "Position de l’icône (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:543
+msgid "This option allows you to specify the position of icons within your tab interface. You can place icons to the Top, Right, Bottom and Left of tab's title."
+msgstr "Cette option vous permet de définir la position des icônes dans vos onglets. Vous pouvez placer les icônes en haut, à droite, en bas ou à gauche du titre de l’onglet."
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:568
+msgid "Image & Video Gallery"
+msgstr "Galerie d’images et de vidéos"
+
+#. translators: 1: start link and blod tag, 2: close tag.
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:577
+#, php-format
+msgid "Unlock Image & Video Gallery Tabs with lightbox features & more— %1$sUpgrade to Pro!%2$s"
+msgstr "Débloquez les onglets galerie d’images et de vidéos avec lightbox et plus encore — %1$sPassez à Pro !%2$s"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:588
+msgid "Layout Preset"
+msgstr "Modèle de mise en page"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:590
+msgid "Grid"
+msgstr "Grille"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:591
+msgid "Masonry"
+msgstr "Maçonnerie"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:600
+msgid "Columns"
+msgstr "Colonnes"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:615
+msgid "Space Between"
+msgstr "Espacement"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:630
+msgid "Caption"
+msgstr "Légende"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:641
+msgid "Image Gallery Lightbox"
+msgstr "Lightbox de la galerie d’images"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:652
+msgid "Video Play Mode"
+msgstr "Mode de lecture vidéo"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:654
+msgid "Inline"
+msgstr "Intégré"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Display.php:655
+msgid "Lightbox"
+msgstr "Lightbox"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:34
+msgid "Tabs Settings"
+msgstr "Réglages des onglets"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:46
+msgid "Choose a layout from five individual layout styles to customize how your tabs are displayed in the frontend."
+msgstr "Choisissez parmi cinq styles de mise en page pour personnaliser l’affichage de vos onglets sur le site."
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:53
+msgid "Horizontal Top"
+msgstr "Horizontale en haut"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:59
+msgid "Horizontal Bottom"
+msgstr "Horizontale en bas"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:76
+msgid "Tabs Carousel"
+msgstr "Carrousel d’onglets"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:93
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:130
+msgid "Choose where you want your tabs to appear – at the top, right, bottom, or left of your content, allowing you to customize their position to best suit your layout and design."
+msgstr "Choisissez où afficher vos onglets – en haut, à droite, en bas ou à gauche de votre contenu – afin d’adapter leur position à votre mise en page et à votre design."
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:164
+msgid "Set an event to switch between tabs with AutoPlay (Pro), On Click, or Mouse Hover."
+msgstr "Définissez l’événement qui change d’onglet : lecture automatique (Pro), au clic ou au survol de la souris."
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:177
+msgid "Space Between Tabs"
+msgstr "Espace entre les onglets"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:178
+msgid "Margin between Tabs"
+msgstr "Marge entre les onglets"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:193
+msgid "Anchor Link for Tabs"
+msgstr "Lien d’ancre pour les onglets"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:202
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:206
+msgid "Link Type"
+msgstr "Type de lien"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:207
+msgid "Tab ID - Adds the tab's unique ID to the URL. i.e. https://example.com/#tab-id"
+msgstr "ID de l’onglet – ajoute l’ID unique de l’onglet à l’URL, par ex. https://example.com/#tab-id"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:208
+msgid "Tab Title - Adds a URL-friendly version of the tab title (slug) to the URL. i.e. https://example.com/#tab-title-xx"
+msgstr "Titre de l’onglet – ajoute une version du titre de l’onglet adaptée aux URL (slug) à l’URL, par ex. https://example.com/#tab-title-xx"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:211
+msgid "Tab ID"
+msgstr "ID de l’onglet"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/General.php:212
+msgid "Tab Title"
+msgstr "Titre de l’onglet"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:46
+msgid "Tabs Source Type"
+msgstr "Type de source des onglets"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:50
+msgid "Post"
+msgstr "Publication"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:58
+msgid "Tabs Content"
+msgstr "Contenu des onglets"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:61
+msgid "Item :"
+msgstr "Élément :"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:77
+msgid "Make it Deep-Linking"
+msgstr "Activer le lien profond"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:80
+msgid "Make it Deep-Linking (Pro)"
+msgstr "Activer le lien profond (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:81
+msgid "Check to enable the ability to associate a direct link or URL with a specific tab"
+msgstr "Cochez pour permettre d’associer un lien direct ou une URL à un onglet spécifique"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:120
+msgid "Post Type"
+msgstr "Type de publication"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:124
+msgid "Select Post Type"
+msgstr "Sélectionner un type de publication"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:133
+msgid "Filter Posts"
+msgstr "Filtrer les publications"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:136
+msgid "Taxonomy (Pro)"
+msgstr "Taxonomie (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:137
+msgid "Specific Posts (Pro)"
+msgstr "Publications spécifiques (Pro)"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:146
+msgid "Order by"
+msgstr "Trier par"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/TabsSource.php:175
+msgid "Number of total posts to display. Default value is 6."
+msgstr "Nombre total de publications à afficher. La valeur par défaut est 6."
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:57
+msgid "Load Tabs Section Title Font"
+msgstr "Charger la police du titre de la section d’onglets"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:145
+msgid "Load Subtitle Font"
+msgstr "Charger la police du sous-titre"
+
+#: src/Modules/WPTabs/Admin/Configs/Generator/Typography.php:186
+msgid "How To Use"
+msgstr "Mode d’emploi"
+
+#: src/Modules/WPTabs/Admin/Configs/Metabox.php:46
+msgid "Live Preview"
+msgstr "Aperçu en direct"
+
+#: src/Modules/WPTabs/Admin/Configs/Metabox.php:87
+msgid "Shortcode Section"
+msgstr "Section du code court"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/Additional.php:37
+msgid "Additional CSS"
+msgstr "CSS supplémentaire"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/Additional.php:43
+msgid "Custom CSS"
+msgstr "CSS personnalisé"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/Advanced.php:36
+msgid "Advanced Controls"
+msgstr "Réglages avancés"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/Advanced.php:42
+msgid "Clean-up Data on Deletion"
+msgstr "Nettoyer les données à la suppression"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/Advanced.php:43
+msgid "Check this box if you would like Smart Tabs to completely remove all of its data when the plugin is deleted."
+msgstr "Cochez cette case si vous souhaitez que Smart Tabs supprime toutes ses données lors de la suppression de l’extension."
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/Advanced.php:52
+msgid "Disable this option if your website does not have a WooCommerce store. In this case, the product tabs functionality will not be loaded, keeping your admin panel optimized and faster."
+msgstr "Désactivez cette option si votre site n’a pas de boutique WooCommerce. Dans ce cas, la fonctionnalité des onglets produits ne sera pas chargée, ce qui garde votre administration optimisée et plus rapide."
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/UpgradeToPro.php:37
+msgid "UPGRADE TO PRO"
+msgstr "PASSER À PRO"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:33
+msgid "Woo Tab Group"
+msgstr "Groupe d’onglets Woo"
+
+#. translators: %s is the link to the Woo Product Tabs generator page.
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:40
+#, php-format
+msgid "⚠️ Note: We've introduced a new and powerful %s feature that gives you full control to create and customize individual tabs per product — with advanced options, flexible layouts, and complete content freedom. Your existing Woo Tabs Group settings will continue to work as before. However, we recommend switching to the new Woo Product Tabs style to take advantage of all the new capabilities."
+msgstr "⚠️ Remarque : nous avons introduit une nouvelle fonctionnalité puissante, %s, qui vous donne un contrôle total pour créer et personnaliser des onglets individuels par produit, avec des options avancées, des mises en page flexibles et une liberté totale sur le contenu. Vos réglages existants de groupes d’onglets Woo continueront de fonctionner comme avant. Nous vous recommandons toutefois de passer au nouveau style Woo Product Tabs pour profiter de toutes les nouvelles possibilités."
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:44
+msgid "Woo Product Tabs"
+msgstr "Onglets produits Woo"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:51
+msgid "WooCommerce Additional Tabs"
+msgstr "Onglets supplémentaires WooCommerce"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:65
+msgid "Display Tabs on"
+msgstr "Afficher les onglets sur"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:68
+msgid "Category"
+msgstr "Catégorie"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:77
+msgid "Specific Product(s)"
+msgstr "Produit(s) spécifique(s)"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:92
+msgid "Choose Product"
+msgstr "Choisir un produit"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:99
+msgid "Category Term(s)"
+msgstr "Terme(s) de catégorie"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:104
+msgid "Choose term(s)"
+msgstr "Choisir des termes"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:114
+msgid "Select Tabs Group(s)"
+msgstr "Sélectionner des groupes d’onglets"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:122
+msgid "Select tabs group(s)"
+msgstr "Sélectionner des groupes d’onglets"
+
+#: src/Modules/WPTabs/Admin/Configs/Settings/WooTabsGroup.php:132
+msgid "Tabs Priority"
+msgstr "Priorité des onglets"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:39
+#: src/Modules/WPTabs/Admin/TabsPostType.php:51
+msgid "Tab Groups"
+msgstr "Groupes d’onglets"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:42
+msgid "Add New Tab Group"
+msgstr "Ajouter un groupe d’onglets"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:43
+msgid "Edit Tab Group"
+msgstr "Modifier le groupe d’onglets"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:44
+msgid "New Tab Group"
+msgstr "Nouveau groupe d’onglets"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:45
+msgid "View Tab Group"
+msgstr "Voir le groupe d’onglets"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:46
+msgid "Search Tabs"
+msgstr "Rechercher des onglets"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:47
+msgid "No Tab Group found."
+msgstr "Aucun groupe d’onglets trouvé."
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:48
+msgid "No Tab Group found in trash."
+msgstr "Aucun groupe d’onglets trouvé dans la corbeille."
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:137
+#: src/Modules/WPTabs/Admin/TabsPostType.php:140
+msgid "Tabs updated."
+msgstr "Onglets mis à jour."
+
+#. translators: %s: post ID.
+#: src/Modules/WPTabs/Admin/TabsPostType.php:143
+#, php-format
+msgid "Tabs restored to revision from %s"
+msgstr "Onglets restaurés à la révision du %s"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:146
+msgid "Tabs published."
+msgstr "Onglets publiés."
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:147
+msgid "Tabs saved."
+msgstr "Onglets enregistrés."
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:148
+msgid "Tabs submitted."
+msgstr "Onglets soumis."
+
+#. translators: 1: start strong tag, 2: date time, 3: close strong tag.
+#: src/Modules/WPTabs/Admin/TabsPostType.php:151
+#, php-format
+msgid "Tabs scheduled for: %1$s %2$s %3$s."
+msgstr "Onglets planifiés pour le : %1$s %2$s %3$s."
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:156
+msgid "Tabs draft updated."
+msgstr "Brouillon des onglets mis à jour."
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:169
+msgid "Name"
+msgstr "Nom"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:170
+msgid "Shortcode"
+msgstr "Code court"
+
+#: src/Modules/WPTabs/Admin/TabsPostType.php:185
+msgid "copy the shortcode"
+msgstr "copiez le code court"
+
+#: src/Modules/WPTabs/Frontend/partials/tab-post/post-meta.php:20
+msgid "By "
+msgstr "Par "
+
+#: src/Modules/WPTabs/Frontend/partials/tab-post/post-meta.php:22
+msgid "On "
+msgstr "Le "
+
+#: src/Integration/GutenbergBlock/build/index.js:1
+#: src/Integration/GutenbergBlock/src/shortcode/dynamicShortcode.js:13
+msgid "-- Select a tabs group --"
+msgstr "-- Sélectionner un groupe d’onglets --"
+
+#: src/Integration/GutenbergBlock/build/index.js:1
+#: src/Integration/GutenbergBlock/src/index.js:27
+msgid "Use Smart Tabs to insert a tabs group in your page"
+msgstr "Utilisez Smart Tabs pour insérer un groupe d’onglets dans votre page"
+
+#: src/Integration/GutenbergBlock/build/index.js:1
+#: src/Integration/GutenbergBlock/src/index.js:129
+msgid "No shortcode found."
+msgstr "Aucun code court trouvé."
+
+#: src/Integration/GutenbergBlock/build/index.js:1
+#: src/Integration/GutenbergBlock/src/index.js:132
+msgid "Create a shortcode now!"
+msgstr "Créez un code court maintenant !"
+
+#: src/Integration/GutenbergBlock/build/index.js:1
+#: src/Integration/GutenbergBlock/src/index.js:159
+msgid "Select a tabs group"
+msgstr "Sélectionner un groupe d’onglets"
+
+#~ msgid "Tabs Alignemnt"
+#~ msgstr "Alignement des onglets"
+
+#~ msgid " updated."
+#~ msgstr " mis à jour."
+
+#~ msgid "Refund Policy"
+#~ msgstr "Politique de remboursement"

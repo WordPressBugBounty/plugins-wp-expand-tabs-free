@@ -79,6 +79,8 @@ class TabsPostType {
 					</g>
 					</svg>'
 				),
+				'map_meta_cap'        => true,
+				'capabilities'        => array( 'create_posts' => $capability ),
 				'rewrite'             => false,
 				'query_var'           => false,
 				'imported'            => true,
@@ -135,7 +137,7 @@ class TabsPostType {
 			1  => sprintf( esc_html__( 'Tabs updated.', 'wp-expand-tabs-free' ) ),
 			2  => '',
 			3  => '',
-			4  => esc_html__( ' updated.', 'wp-expand-tabs-free' ),
+			4  => esc_html__( 'Tabs updated.', 'wp-expand-tabs-free' ),
 			5  => $revision_id ? sprintf(
 				/* translators: %s: post ID. */
 				esc_html__( 'Tabs restored to revision from %s', 'wp-expand-tabs-free' ),
@@ -180,7 +182,7 @@ class TabsPostType {
 	public function custom_column( $column, $post_id ) {
 		switch ( $column ) {
 			case 'shortcode':
-				echo '<div class="sp_tab-after-copy-text"><i class="fa fa-check-circle"></i>  Shortcode  Copied to Clipboard! </div><input title="copy the shortcode" style="width: 150px; padding: 6px; text-align: center; cursor: pointer;" type="text" onClick="this.select();" readonly="readonly" value="[wptabs id=&quot;' . esc_attr( $post_id ) . '&quot;]"/>';
+				echo '<div class="sp_tab-after-copy-text"><i class="fa fa-check-circle"></i>  ' . esc_html__( 'Shortcode Copied to Clipboard!', 'wp-expand-tabs-free' ) . ' </div><input title="' . esc_attr__( 'copy the shortcode', 'wp-expand-tabs-free' ) . '" style="width: 150px; padding: 6px; text-align: center; cursor: pointer;" type="text" onClick="this.select();" readonly="readonly" value="[wptabs id=&quot;' . esc_attr( $post_id ) . '&quot;]"/>';
 				break;
 			default:
 				echo '';

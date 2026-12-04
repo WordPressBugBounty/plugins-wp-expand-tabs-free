@@ -67,7 +67,7 @@ class SaveHooks {
 				echo '<input type="hidden" name="post_status" value="publish">';
 				echo '<button type="submit" class="sp-product-tabs-save-button" id="sp-save-tab-button">
 				<span class="sp_tab-spinner-icon" style="display:none;"></span>
-				<span class="sp_tab-button-label">Save Tab</span>
+				<span class="sp_tab-button-label">' . esc_html__( 'Save Tab', 'wp-expand-tabs-free' ) . '</span>
 				</button>';
 			},
 			'sp_products_tabs',
