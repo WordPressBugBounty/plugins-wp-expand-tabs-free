@@ -3,7 +3,7 @@ Contributors: shapedplugin, khalilu, rubel_miah, shamimmiashuhagh
 Tags: WooCommerce product tabs, WooCommerce custom product tabs, WooCommerce tabs plugin, product tabs, tabs
 Requires at least: 5.3
 Tested up to: 7.2
-Stable tag: 3.2.0
+Stable tag: 3.2.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -235,6 +235,9 @@ The WordPress codex contains <a href="https://codex.wordpress.org/Managing_Plugi
 
 
 == Changelog ==
+
+= 3.2.1 - Dec 09, 2026 =
+* Fixed: Links in tab content no longer break with extra quotes after saving a tab group on WordPress 7.2.
 
 = 3.2.0 - Dec 04, 2026 =
 * New: German, Spanish, French, Italian, Japanese, and Dutch translations, so the plugin's admin screens and block appear in your site's language.

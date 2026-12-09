@@ -52,7 +52,7 @@ final class Constants {
 	/**
 	 * Plugin version.
 	 */
-	public const VERSION = '3.2.0';
+	public const VERSION = '3.2.1';
 
 	/**
 	 * Product item slug.
